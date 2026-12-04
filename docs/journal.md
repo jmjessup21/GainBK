@@ -1,0 +1,71 @@
+# GainBK shared journal, source index and AI log
+
+One living file. Keep entries short and link to evidence. Times are Central (CT).
+Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
+
+**Honest timeline note:** the course schedule ran Sept 30 to Dec 4, but GainBK's concept brief and build both happened on Dec 4, 2026 onward. Every entry below uses its real date.
+
+## Build log
+
+### 2026-12-04 · Concept brief (Part 1)
+- **Who and work:** Jackson wrote the GainBK concept brief: problem (stale fan-made Sporcle keys), scope, success criteria, test plan.
+- **Evidence:** `Ball Knowledge Concept Brief` (Claude Doc); Sporcle example quiz still "current as of 11/7/2009".
+- **AI use and judgment:** Claude researched sources and drafted the brief. Jackson verified and edited it. *(Jackson: add one thing you changed or rejected.)*
+- **Decision/next:** Start with NBA only: 3 templates, 10 quizzes.
+
+### 2026-12-04 · Build v0.1 · commit `8ad39c2`
+- **Who and work:** Jackson (with Claude Code) built the first playable prototype: 10 NBA quizzes (4 Finals MVP decades, 3 MVP-voting top 10s, 3 career-leader top 10s), timed play, team shown beside each blank, nickname/last-name matching, review mode, source and as-of date on every quiz, anonymous on-device test log.
+- **Evidence:** commit `8ad39c2`; `docs/test-logs/2026-12-04-matching-v0.1.md`.
+- **Observation/test:** Automated matching test: 662/666 correct answers accepted (99.4%, target ≥95%) but 7/420 wrong answers accepted (1.7%, target <1%). Failures: "Kareem Abdul Jabbar" (no hyphen) rejected; "Shai Gilgeous Alexander" rejected; "James" accepted as LeBron; "Gary Payton II" accepted as Gary Payton; "Isaiah Thomas" accepted as Isiah Thomas.
+- **AI use and judgment:** Claude drafted `data/aliases.json`. The test showed one AI-drafted alias was wrong: "Isaiah Thomas" is a different NBA player from Isiah Thomas. Removed.
+- **Decision/next:** Fix matching before any tester sees it (iteration decision 1, below).
+
+### 2026-12-04 · Build v0.2 · commit `490685a`
+- **Who and work:** Fixed the matcher: hyphens/spaces compare equal, "II" suffixes kept, bare "James/Thomas/Paul/Johnson" refused, bad alias removed.
+- **Evidence:** commit `490685a`; `docs/test-logs/2026-12-04-matching-v0.2.md`.
+- **Observation/test:** 664/664 correct accepted (100%), 0/420 wrong accepted (0%). **Limit:** this test uses spellings I wrote; real fans will type things I didn't think of. Tester round still needed.
+- **Open question:** In a 1990 Finals MVP quiz, a fan typing "Isaiah Thomas" almost certainly means Isiah. Accepting it there may be right. Watch for it in testing.
+- **Decision/next:** Cross-check all keys against a second source; all 10 quizzes stay labeled "Draft key" until then.
+
+<!-- Add new entries above this line, newest last. Template:
+### YYYY-MM-DD · Build vX.Y · commit `abc1234`
+- **Who and work:**
+- **Evidence:**
+- **Observation/test:**
+- **AI use and judgment:**
+- **Decision/next:**
+-->
+
+## Iteration decisions (evidence-based)
+
+1. **Matching rules, v0.1 → v0.2 (Dec 4).** *Evidence:* first matching test failed the <1% wrong-answer target (1.7%) and rejected hyphen variants. *Decision:* change normalization, keep suffixes, refuse ambiguous last names, remove a wrong AI alias. *Consequence:* 0% wrong accepted, 100% correct accepted on the automated set; the AI alias list is now treated as a draft that tests must confirm.
+2. *(Pending: from the key cross-check or tester round. Record the real result here; do not invent one.)*
+
+## AI log
+
+| Date | Phase | Tool | Task and prompt excerpt | Output | Human judgment | Result / evidence |
+|---|---|---|---|---|---|---|
+| 12-04 | Research, planning | Claude | "Find sources on Sporcle quiz staleness and open NBA/NFL data; draft a concept brief" | Sources + brief draft | Jackson verified links and edited | Concept brief |
+| 12-04 | Build | Claude Code | "Build the smallest viable version from the concept brief: NBA only, 3 templates, 10 quizzes" | Web game, scripts, data files | Jackson reviewed the plan and chose a private GitHub repo for dated commits | `8ad39c2` |
+| 12-04 | Build (data) | Claude Code | Draft nickname/alias list | `data/aliases.json` | Test caught a wrong alias (Isaiah ≠ Isiah Thomas); removed | `490685a` |
+| 12-04 | Build (data) | Claude Code | Draft MVP-voting top 10s (2002, 2016, 2023) and career-leader seeds from memory | 6 draft keys | **Not trusted**: labeled "Draft key" until hand-checked against a second source | `data/second_source/` |
+| 12-04 | Test | Claude Code | "Write a test that measures accepted correct answers and accepted wrong answers" | `tests/test_matcher.js` | Test cases are AI-written; real testers needed to confirm | test logs |
+
+## Source index
+See the concept brief for sources 1–9. Added:
+10. HoopGoat quizzes, https://www.hoopgoat.com/quizzes. Format reference.
+11. NBA.com Finals MVP history, https://www.nba.com/news/history-finals-mvp-award-winners. Second source for Finals MVP quizzes.
+12. NBA.com all-time leaders, https://www.nba.com/stats/alltime-leaders. Second source for career leaders.
+
+## Documentary capture index
+Name files `YYYY-MM-DD_short-description.ext`. Mark ★ for sizzle-worthy moments.
+
+| Date | File | What it shows | Stage | ★ |
+|---|---|---|---|---|
+| 12-04 | *(screen recording of the 2009 Sporcle quiz)* | The stale-key problem | Concept | ★ |
+| 12-04 | *(screen recording: first playthrough of v0.1)* | Prototype working | Early prototype | ★ |
+| 12-04 | *(screenshot: matching test v0.1 failing)* | First failed test | Test | |
+| 12-04 | *(screenshot: matching test v0.2 passing)* | Fix works | Iteration | ★ |
+
+## Contributions
+All work by Jackson, with AI assistance logged above. Evidence: Git history (commits authored as Jackson, co-authored with Claude), test logs, recordings in the capture index.
