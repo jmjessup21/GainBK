@@ -35,8 +35,10 @@ for (const q of quizzes) {
       const last = parts[parts.length - 1];
       const hit = M.match(v, answers).includes(a.name);
       // A bare last name may be refused on purpose when two answers share it.
+      // or when the last name is also a common first name (e.g. "James").
       const lastNameClash = v.trim().toLowerCase() === last.toLowerCase() &&
-        answers.some(o => o.name !== a.name && o.name.split(" ").slice(-1)[0] === last);
+        (answers.some(o => o.name !== a.name && o.name.split(" ").slice(-1)[0] === last) ||
+         ["james", "thomas", "paul", "johnson"].includes(last.toLowerCase()));
       if (hit || lastNameClash) ok++; else missed.push(`${q.id}: "${v}" for ${a.name}`);
     }
   }

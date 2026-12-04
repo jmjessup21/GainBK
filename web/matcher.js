@@ -1,26 +1,34 @@
 // GainBK answer matcher. Works in the browser (window.GainBKMatcher) and in Node (module.exports).
 (function (root) {
+  // Lowercase, strip accents and punctuation, and drop spaces, so "Abdul-Jabbar",
+  // "Abdul Jabbar" and "abduljabbar" compare equal. Suffixes like "II" are kept on
+  // purpose: Gary Payton II is a different player from Gary Payton.
   function normalize(s) {
     return String(s || "")
-      .normalize("NFD").replace(/[̀-ͯ]/g, "")   // strip accents: Jokić -> Jokic
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")   // Jokić -> Jokic
       .toLowerCase()
-      .replace(/[’'`.\-]/g, "")                           // O'Neal -> oneal, Shai Gilgeous-Alexander
-      .replace(/[^a-z0-9 ]+/g, " ")
-      .replace(/\b(jr|sr|ii|iii|iv)\b/g, "")
-      .replace(/\s+/g, " ")
-      .trim();
+      .replace(/[^a-z0-9]+/g, "");
   }
+
+  // Last names that are also common first names. A bare "James" could mean LeBron
+  // James, James Harden or James Worthy, so it is never accepted on its own.
+  const AMBIGUOUS_LAST = new Set(["james", "thomas", "paul", "johnson"].map(normalize));
 
   // Every accepted form for one answer: full name, aliases, and the last name
   // (last name only if no other answer in the same quiz shares it).
+  function lastToken(name) {
+    const parts = String(name).replace(/\b(Jr|Sr|II|III|IV)\.?$/i, "").trim().split(/\s+/);
+    return parts.length > 1 ? parts[parts.length - 1] : "";
+  }
+
   function acceptedForms(answer, allAnswers) {
     const forms = new Set([normalize(answer.name)]);
+    // "Jaren Jackson Jr." also accepts "Jaren Jackson" (suffix dropped on the answer side only).
+    forms.add(normalize(answer.name.replace(/\s+(Jr|Sr)\.?$/i, "")));
     (answer.aliases || []).forEach(a => forms.add(normalize(a)));
-    const parts = normalize(answer.name).split(" ");
-    const last = parts[parts.length - 1];
-    if (parts.length > 1 && answer.allowLastName !== false) {
-      const clash = allAnswers.some(o => o.name !== answer.name &&
-        normalize(o.name).split(" ").slice(-1)[0] === last);
+    const last = normalize(lastToken(answer.name));
+    if (last && answer.allowLastName !== false && !AMBIGUOUS_LAST.has(last)) {
+      const clash = allAnswers.some(o => o.name !== answer.name && normalize(lastToken(o.name)) === last);
       if (!clash) forms.add(last);
     }
     forms.delete("");
