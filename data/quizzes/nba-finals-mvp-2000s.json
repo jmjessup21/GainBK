@@ -1,0 +1,70 @@
+{
+  "id": "nba-finals-mvp-2000s",
+  "league": "NBA",
+  "template": "champions",
+  "title": "NBA Finals MVPs of the 2000s",
+  "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
+  "timeLimitSec": 240,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered (concept brief: awards are hand-entered)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "NBA.com Finals MVP history",
+    "url": "https://www.nba.com/news/history-finals-mvp-award-winners"
+  },
+  "slots": [
+    {
+      "label": "2000",
+      "team": "Los Angeles Lakers",
+      "answer": "Shaquille O'Neal"
+    },
+    {
+      "label": "2001",
+      "team": "Los Angeles Lakers",
+      "answer": "Shaquille O'Neal"
+    },
+    {
+      "label": "2002",
+      "team": "Los Angeles Lakers",
+      "answer": "Shaquille O'Neal"
+    },
+    {
+      "label": "2003",
+      "team": "San Antonio Spurs",
+      "answer": "Tim Duncan"
+    },
+    {
+      "label": "2004",
+      "team": "Detroit Pistons",
+      "answer": "Chauncey Billups"
+    },
+    {
+      "label": "2005",
+      "team": "San Antonio Spurs",
+      "answer": "Tim Duncan"
+    },
+    {
+      "label": "2006",
+      "team": "Miami Heat",
+      "answer": "Dwyane Wade"
+    },
+    {
+      "label": "2007",
+      "team": "San Antonio Spurs",
+      "answer": "Tony Parker"
+    },
+    {
+      "label": "2008",
+      "team": "Boston Celtics",
+      "answer": "Paul Pierce"
+    },
+    {
+      "label": "2009",
+      "team": "Los Angeles Lakers",
+      "answer": "Kobe Bryant"
+    }
+  ]
+}

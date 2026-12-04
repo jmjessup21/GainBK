@@ -1,0 +1,70 @@
+{
+  "id": "nba-finals-mvp-1990s",
+  "league": "NBA",
+  "template": "champions",
+  "title": "NBA Finals MVPs of the 1990s",
+  "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
+  "timeLimitSec": 240,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered (concept brief: awards are hand-entered)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "NBA.com Finals MVP history",
+    "url": "https://www.nba.com/news/history-finals-mvp-award-winners"
+  },
+  "slots": [
+    {
+      "label": "1990",
+      "team": "Detroit Pistons",
+      "answer": "Isiah Thomas"
+    },
+    {
+      "label": "1991",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1992",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1993",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1994",
+      "team": "Houston Rockets",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "1995",
+      "team": "Houston Rockets",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "1996",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1997",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1998",
+      "team": "Chicago Bulls",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "1999",
+      "team": "San Antonio Spurs",
+      "answer": "Tim Duncan"
+    }
+  ]
+}

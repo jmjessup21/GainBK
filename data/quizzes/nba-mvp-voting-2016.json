@@ -1,0 +1,70 @@
+{
+  "id": "nba-mvp-voting-2016",
+  "league": "NBA",
+  "template": "award-voting",
+  "title": "2015-16 NBA MVP voting: top 10",
+  "prompt": "Name the top 10 finishers in MVP voting. Each blank shows the finish and the player's team that season.",
+  "timeLimitSec": 180,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered draft (AI-assisted, unverified)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "Basketball-Reference awards voting (manual check only)",
+    "url": "https://www.basketball-reference.com/awards/awards_2016.html"
+  },
+  "slots": [
+    {
+      "label": "#1",
+      "team": "Golden State Warriors",
+      "answer": "Stephen Curry"
+    },
+    {
+      "label": "#2",
+      "team": "San Antonio Spurs",
+      "answer": "Kawhi Leonard"
+    },
+    {
+      "label": "#3",
+      "team": "Cleveland Cavaliers",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "#4",
+      "team": "Oklahoma City Thunder",
+      "answer": "Russell Westbrook"
+    },
+    {
+      "label": "#5",
+      "team": "Oklahoma City Thunder",
+      "answer": "Kevin Durant"
+    },
+    {
+      "label": "#6",
+      "team": "Los Angeles Clippers",
+      "answer": "Chris Paul"
+    },
+    {
+      "label": "#7",
+      "team": "Golden State Warriors",
+      "answer": "Draymond Green"
+    },
+    {
+      "label": "#8",
+      "team": "Portland Trail Blazers",
+      "answer": "Damian Lillard"
+    },
+    {
+      "label": "#9",
+      "team": "Houston Rockets",
+      "answer": "James Harden"
+    },
+    {
+      "label": "#10",
+      "team": "Toronto Raptors",
+      "answer": "Kyle Lowry"
+    }
+  ]
+}

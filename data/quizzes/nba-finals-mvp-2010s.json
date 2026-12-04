@@ -1,0 +1,70 @@
+{
+  "id": "nba-finals-mvp-2010s",
+  "league": "NBA",
+  "template": "champions",
+  "title": "NBA Finals MVPs of the 2010s",
+  "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
+  "timeLimitSec": 240,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered (concept brief: awards are hand-entered)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "NBA.com Finals MVP history",
+    "url": "https://www.nba.com/news/history-finals-mvp-award-winners"
+  },
+  "slots": [
+    {
+      "label": "2010",
+      "team": "Los Angeles Lakers",
+      "answer": "Kobe Bryant"
+    },
+    {
+      "label": "2011",
+      "team": "Dallas Mavericks",
+      "answer": "Dirk Nowitzki"
+    },
+    {
+      "label": "2012",
+      "team": "Miami Heat",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "2013",
+      "team": "Miami Heat",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "2014",
+      "team": "San Antonio Spurs",
+      "answer": "Kawhi Leonard"
+    },
+    {
+      "label": "2015",
+      "team": "Golden State Warriors",
+      "answer": "Andre Iguodala"
+    },
+    {
+      "label": "2016",
+      "team": "Cleveland Cavaliers",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "2017",
+      "team": "Golden State Warriors",
+      "answer": "Kevin Durant"
+    },
+    {
+      "label": "2018",
+      "team": "Golden State Warriors",
+      "answer": "Kevin Durant"
+    },
+    {
+      "label": "2019",
+      "team": "Toronto Raptors",
+      "answer": "Kawhi Leonard"
+    }
+  ]
+}

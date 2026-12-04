@@ -1,0 +1,70 @@
+{
+  "id": "nba-mvp-voting-2023",
+  "league": "NBA",
+  "template": "award-voting",
+  "title": "2022-23 NBA MVP voting: top 10",
+  "prompt": "Name the top 10 finishers in MVP voting. Each blank shows the finish and the player's team that season.",
+  "timeLimitSec": 180,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered draft (AI-assisted, unverified)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "Basketball-Reference awards voting (manual check only)",
+    "url": "https://www.basketball-reference.com/awards/awards_2023.html"
+  },
+  "slots": [
+    {
+      "label": "#1",
+      "team": "Philadelphia 76ers",
+      "answer": "Joel Embiid"
+    },
+    {
+      "label": "#2",
+      "team": "Denver Nuggets",
+      "answer": "Nikola Jokić"
+    },
+    {
+      "label": "#3",
+      "team": "Milwaukee Bucks",
+      "answer": "Giannis Antetokounmpo"
+    },
+    {
+      "label": "#4",
+      "team": "Boston Celtics",
+      "answer": "Jayson Tatum"
+    },
+    {
+      "label": "#5",
+      "team": "Oklahoma City Thunder",
+      "answer": "Shai Gilgeous-Alexander"
+    },
+    {
+      "label": "#6",
+      "team": "Cleveland Cavaliers",
+      "answer": "Donovan Mitchell"
+    },
+    {
+      "label": "#7",
+      "team": "Sacramento Kings",
+      "answer": "Domantas Sabonis"
+    },
+    {
+      "label": "#8",
+      "team": "Dallas Mavericks",
+      "answer": "Luka Dončić"
+    },
+    {
+      "label": "#9",
+      "team": "Golden State Warriors",
+      "answer": "Stephen Curry"
+    },
+    {
+      "label": "#10",
+      "team": "Miami Heat",
+      "answer": "Jimmy Butler"
+    }
+  ]
+}

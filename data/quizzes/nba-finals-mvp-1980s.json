@@ -1,0 +1,70 @@
+{
+  "id": "nba-finals-mvp-1980s",
+  "league": "NBA",
+  "template": "champions",
+  "title": "NBA Finals MVPs of the 1980s",
+  "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
+  "timeLimitSec": 240,
+  "asOf": "2026-12-04",
+  "status": "draft",
+  "source": {
+    "name": "Hand-entered (concept brief: awards are hand-entered)",
+    "url": ""
+  },
+  "secondSource": {
+    "name": "NBA.com Finals MVP history",
+    "url": "https://www.nba.com/news/history-finals-mvp-award-winners"
+  },
+  "slots": [
+    {
+      "label": "1980",
+      "team": "Los Angeles Lakers",
+      "answer": "Magic Johnson"
+    },
+    {
+      "label": "1981",
+      "team": "Boston Celtics",
+      "answer": "Cedric Maxwell"
+    },
+    {
+      "label": "1982",
+      "team": "Los Angeles Lakers",
+      "answer": "Magic Johnson"
+    },
+    {
+      "label": "1983",
+      "team": "Philadelphia 76ers",
+      "answer": "Moses Malone"
+    },
+    {
+      "label": "1984",
+      "team": "Boston Celtics",
+      "answer": "Larry Bird"
+    },
+    {
+      "label": "1985",
+      "team": "Los Angeles Lakers",
+      "answer": "Kareem Abdul-Jabbar"
+    },
+    {
+      "label": "1986",
+      "team": "Boston Celtics",
+      "answer": "Larry Bird"
+    },
+    {
+      "label": "1987",
+      "team": "Los Angeles Lakers",
+      "answer": "Magic Johnson"
+    },
+    {
+      "label": "1988",
+      "team": "Los Angeles Lakers",
+      "answer": "James Worthy"
+    },
+    {
+      "label": "1989",
+      "team": "Detroit Pistons",
+      "answer": "Joe Dumars"
+    }
+  ]
+}
