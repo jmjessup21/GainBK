@@ -1,0 +1,4 @@
+# Netlify alternative to GitHub Pages: publishes web/ on every push.
+[build]
+  command = "python3 scripts/build.py"
+  publish = "web"

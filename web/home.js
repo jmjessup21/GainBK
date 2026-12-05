@@ -1,11 +1,8 @@
 (function () {
   "use strict";
 
-  const categories = new Map([
-    ["career-leaders", "Career leaders"],
-    ["champions", "Finals MVPs"],
-    ["award-voting", "MVP voting"]
-  ]);
+  // Filters group quizzes by their library category (set in scripts/build.py).
+  const categoryOf = quiz => quiz.category || quiz.template;
   const featuredId = "nba-finals-mvp-1990s";
   const dateFormat = new Intl.DateTimeFormat("en-US", {
     month: "short", day: "numeric", year: "numeric", timeZone: "UTC"
@@ -56,13 +53,13 @@
     quizLink(document.getElementById("featureLink"), quiz, openQuiz);
   }
 
-  function categoryTitle(template) {
-    return categories.get(template) || template;
+  function categoryTitle(category) {
+    return category;
   }
 
   // Mix categories in the full library, keeping the source order within each one.
   function libraryOrder(quizzes, templates) {
-    const groups = templates.map(template => quizzes.filter(quiz => quiz.template === template));
+    const groups = templates.map(template => quizzes.filter(quiz => categoryOf(quiz) === template));
     const ordered = [];
     const longest = Math.max(0, ...groups.map(group => group.length));
     for (let i = 0; i < longest; i++) {
@@ -82,7 +79,7 @@
     const mark = element("i", "category-mark");
     mark.setAttribute("aria-hidden", "true");
     mark.dataset.template = quiz.template;
-    category.append(mark, quiz.league + " · " + categoryTitle(quiz.template));
+    category.append(mark, quiz.league + " · " + categoryTitle(categoryOf(quiz)));
     const verified = quiz.status === "verified";
     const status = element("span", "key-status", verified ? "Verified" : "Draft key");
     status.dataset.verified = String(verified);
@@ -112,16 +109,15 @@
 
   function render({ quizzes, bestFor, openQuiz, logCount }) {
     renderFeature(quizzes, openQuiz);
-    const available = new Set(quizzes.map(quiz => quiz.template));
-    const templates = [...new Set([...categories.keys(), ...available])].filter(key => available.has(key));
-    if (!available.has(filter)) filter = "";
+    const templates = [...new Set(quizzes.map(categoryOf))];
+    if (!templates.includes(filter)) filter = "";
     const ordered = libraryOrder(quizzes, templates);
     const filters = document.getElementById("quizFilters");
     const list = document.getElementById("quizList");
     const count = document.getElementById("libraryCount");
 
     function updateLibrary() {
-      const visible = filter ? ordered.filter(quiz => quiz.template === filter) : ordered;
+      const visible = filter ? ordered.filter(quiz => categoryOf(quiz) === filter) : ordered;
       count.textContent = visible.length + (visible.length === 1 ? " quiz" : " quizzes");
       for (const button of filters.children) {
         button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
