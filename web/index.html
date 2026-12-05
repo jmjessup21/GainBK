@@ -93,11 +93,14 @@
       <label for="guess">Your answer</label>
       <div class="guess-line">
         <input id="guess" autocomplete="off" spellcheck="false" autocapitalize="words" placeholder="Full name or last name" aria-describedby="guessRule" disabled>
-        <button type="button" class="game-secondary" id="giveUp" disabled>Give up</button>
       </div>
     </div>
-    <p id="guessRule">Use a full name or last name. Nicknames and initials are excluded. Shared last names fill every matching player.</p>
+    <p id="guessRule">Use a full name or last name. Nicknames and initials are excluded. Shared last names fill every matching player. Answers fill in as you type; there is no Enter button.</p>
     <p id="feedback" role="status" aria-atomic="true"></p>
+    <div class="giveup-row">
+      <button type="button" class="game-giveup" id="giveUp" disabled aria-describedby="giveUpHint"><span aria-hidden="true">⚑</span> <span id="giveUpLabel">Give up</span></button>
+      <span id="giveUpHint">Ends the round and shows the full key.</span>
+    </div>
   </section>
 
   <section class="answer-section" aria-labelledby="boardHeading">
@@ -137,7 +140,7 @@
 </footer>
 <script src="matcher.js"></script>
 <script src="teams.js"></script>
-<script src="quizzes.js?v=2026-12-05T1517"></script>
+<script src="quizzes.js?v=2026-12-05T1621"></script>
 <script src="home.js"></script>
 <script src="app.js"></script>
 </body>

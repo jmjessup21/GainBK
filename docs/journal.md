@@ -68,6 +68,13 @@ The first fan round favored the compact home screen. The tester guide also asks 
 - **AI use and judgment:** Keys come only from NBA.com data, not AI memory. Basketball-Reference is checked by hand only (its terms bar scraping and AI use), so the 40 new quizzes show "Draft key" until Jackson fills `data/second_source/`.
 - **Decision/next:** Hand-check the new quizzes in batches; NBA.com lists LeBron's teams as CLE/MIA/LAL/PHI, so confirm PHI.
 
+### 2026-12-05 · Live site back to the 10 verified quizzes
+- **Decision:** Jackson reverted the live site and main to the 10 verified quizzes so the 40 new draft quizzes can be hand-checked off the live site first. The 50-quiz library stays on branch `expand-library` (not deployed). Matcher suffix fix and cache-busting kept.
+
+### 2026-12-05 · Give up button moved and made red (tester feedback)
+- **Observation/test:** Many testers found Give up confusing: it sat at the end of the answer box, where an Enter/submit button usually goes.
+- **Decision/next:** Give up moved off the answer line into its own row below the rule, styled as a red outlined button with a flag, with a hint ("Ends the round and shows the full key") and a two-step confirm ("Tap again to give up", 3 s). The rule text now says answers fill in as you type, with no Enter button.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
@@ -83,6 +90,7 @@ The first fan round favored the compact home screen. The tester guide also asks 
 2. **Check quiz keys and show their provenance (Dec 5).** The first cross-check found 16 wrong slots. Jackson corrected the keys and all 100 slots matched on the next check. Part 4 displays the verification status, date and source before the round. The next tester round will measure whether fans notice them. [Before](test-logs/2026-12-05-key-check-before-fix.md) · [After](test-logs/2026-12-05-key-check-after-fix.md)
 3. **Fan-driven redesign, v0.2 → v0.3 (Dec 5).** *Evidence:* in round 1, 2 fans couldn't get credit for "Malone" when both Karl and Moses were answers, found the look too Sporcle-like, and didn't notice the quiz had ended. *Decision:* a shared last name credits every match, results popup, arena look with team-color chips, stat column, Crunchtime/Shootaround modes. *Consequence:* commit `5c526fc`; matching test still 100%/0%.
 4. **Answer rule: full name or last name only (Dec 5).** *Evidence:* fans found nickname and initial answers (KD, Steph) odd. *Decision:* refuse nicknames, initials and first names; a last name always counts; the hint sits on the quiz screen. *Consequence:* commit `f4b5fb8`; 28 nicknames refused, 526/526 correct accepted, 0/680 wrong ([test log](test-logs/2026-12-05-matching-v0.4.md)).
+5. **Give up separated from the answer box (Dec 5).** *Evidence:* testers mistook Give up for an Enter button because of where it sat. *Decision:* move it to its own row, red outlined style, two-step confirm. *Consequence:* the answer line now holds only the input; ending a round takes a deliberate second tap.
 
 ## AI log
 

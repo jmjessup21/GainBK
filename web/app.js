@@ -117,7 +117,7 @@
     $("boardHeading").textContent = "Answer board";
     $("setupControls").hidden = false;
     $("liveControls").hidden = true;
-    $("guess").value = ""; $("guess").disabled = true; $("giveUp").disabled = true;
+    $("guess").value = ""; $("guess").disabled = true; $("giveUp").disabled = true; resetGiveUp();
     $("startBtn").textContent = "Tip off";
     $("guessRule").hidden = false;
     setFeedback("");
@@ -211,7 +211,7 @@
     if (mode === "crunchtime" && elapsed >= quiz.timeLimitSec) reason = "time";
     stop(); finished = true; drawClock();
     const sc = score(), total = quiz.slots.length;
-    $("guess").disabled = true; $("giveUp").disabled = true;
+    $("guess").disabled = true; $("giveUp").disabled = true; resetGiveUp();
     $("liveControls").hidden = true; $("setupControls").hidden = false;
     $("guessRule").hidden = true;
     $("startBtn").textContent = "Play again";
@@ -270,7 +270,16 @@
     };
   });
   $("startBtn").onclick = () => { if (finished) openQuiz(quiz.id); start(); };
-  $("giveUp").onclick = () => finish("gave up");
+  // Two-step give up: first press arms it, second press within 3 s ends the round.
+  var giveUpTimer = null;
+  function resetGiveUp() { clearTimeout(giveUpTimer); giveUpTimer = null; $("giveUp").classList.remove("confirm"); $("giveUpLabel").textContent = "Give up"; }
+  $("giveUp").onclick = () => {
+    if (!giveUpTimer) {
+      $("giveUp").classList.add("confirm"); $("giveUpLabel").textContent = "Tap again to give up";
+      giveUpTimer = setTimeout(resetGiveUp, 3000); return;
+    }
+    resetGiveUp(); finish("gave up");
+  };
   $("guess").addEventListener("input", onInput);
   $("guess").addEventListener("keydown", onKey);
   $("rReview").onclick = review;
