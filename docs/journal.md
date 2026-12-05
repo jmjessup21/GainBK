@@ -27,6 +27,24 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 - **Open question:** In a 1990 Finals MVP quiz, a fan typing "Isaiah Thomas" almost certainly means Isiah. Accepting it there may be right. Watch for it in testing.
 - **Decision/next:** Cross-check all keys against a second source; all 10 quizzes stay labeled "Draft key" until then.
 
+### 2026-12-05 · Key check (hand) · second source
+- **Who and work:** Jackson hand-checked every quiz key against its second source.
+- **Observation/test:** Career-leader keys were stale/wrong: LeBron James, Kevin Durant and James Harden ranked lower than their real positions on several all-time lists. Jackson fact-checked, corrected the second-source files and matched the rest. [List exact slots changed.]
+- **AI use and judgment:** The career-leader seeds were drafted from AI memory; the hand check rejected them where wrong.
+- **Decision/next:** Career-leader keys must come from the refresh script or a hand check, not AI memory (iteration decision 2).
+
+### 2026-12-05 · Fan test round 1 (2 fans)
+- **Who and work:** Jackson ran two fans through the prototype.
+- **Observation/test:** (1) "Malone" not accepted when Karl and Moses Malone were both answers; (2) nicknames felt awkward; (3) look too close to Sporcle, though they preferred the compact home screen to Sporcle's scrolling; (4) no end-of-quiz popup, so they missed that it ended.
+- **Decision/next:** Build v0.3 from this feedback. Jackson's own ideas: team-color chips, a stat column for career leaders, Crunchtime and Shootaround modes.
+
+### 2026-12-05 · Build v0.3 · commit `5c526fc`
+- **Who and work:** Jackson (with Claude Code) built the v0.3 changes: shared last names credit every matching player; results popup; arena-scoreboard look; team abbreviations in primary team colors; stat column; Crunchtime (timed) and Shootaround (untimed, time tracked) modes; mode recorded in the test log.
+- **Evidence:** commit `5c526fc`; `docs/test-logs/2026-12-05-matching-v0.3.md`.
+- **Observation/test:** Automated matching 664/664 correct, 0/420 wrong, shared last names 1/1.
+- **AI use and judgment:** Claude Code implemented the features Jackson specified; team colors are approximate brand primaries, to be eyeballed by Jackson.
+- **Decision/next:** Round-2 testing on v0.3.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
@@ -49,6 +67,7 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 | 12-04 | Build | Claude Code | "Build the smallest viable version from the concept brief: NBA only, 3 templates, 10 quizzes" | Web game, scripts, data files | Jackson reviewed the plan and chose a private GitHub repo for dated commits | `8ad39c2` |
 | 12-04 | Build (data) | Claude Code | Draft nickname/alias list | `data/aliases.json` | Test caught a wrong alias (Isaiah ≠ Isiah Thomas); removed | `490685a` |
 | 12-04 | Build (data) | Claude Code | Draft MVP-voting top 10s (2002, 2016, 2023) and career-leader seeds from memory | 6 draft keys | **Not trusted**: labeled "Draft key" until hand-checked against a second source | `data/second_source/` |
+| 12-05 | Build | Claude Code | "Build Part 3 from fan feedback: Malone credits both, results popup, distinct look, team colors, stat column, Crunchtime/Shootaround" | v0.3 | Jackson chose the features from tester feedback and his own ideas | `5c526fc` |
 | 12-04 | Test | Claude Code | "Write a test that measures accepted correct answers and accepted wrong answers" | `tests/test_matcher.js` | Test cases are AI-written; real testers needed to confirm | test logs |
 
 ## Source index

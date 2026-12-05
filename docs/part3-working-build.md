@@ -1,31 +1,35 @@
 # Part 3 · Working build and test update
 
-*GainBK · Jackson · [DATE] (under 400 words). Fill every [bracket] with real results before submitting.*
+*GainBK · Jackson · Dec 5, 2026 (under 400 words). Check every [bracket] before submitting.*
 
-**Current build.** v[X.Y], commit `[hash]`. 10 NBA quizzes across 3 templates, playable by opening `web/index.html`. Quizzes that matched a second source show a green **Verified** badge; the rest show **Draft key**. Refresh: `python scripts/fetch_nba_leaders.py` then `python scripts/build.py`. Key check: `python scripts/check_keys.py`.
+**Current build.** v0.3, commit `5c526fc`. 10 NBA quizzes across 3 templates. Open `web/index.html`, pick a quiz, choose **Crunchtime** (timed) or **Shootaround** (no clock, time tracked), and type names. A results popup shows score, accuracy, time and personal best. Team abbreviations appear in team colors; career-leader quizzes have a stat column. Refresh: `python scripts/fetch_nba_leaders.py`, then `python scripts/build.py`. Key check: `python scripts/check_keys.py`.
 
 ## Test plan and results
 
-| Test | Setup | Success criterion | Result |
+| Test | Setup | Criterion | Result |
 |---|---|---|---|
-| Answer matching (automated) | `node tests/test_matcher.js`, 664 correct and 420 wrong variants | ≥95% correct accepted, <1% wrong | 100% / 0% (v0.2) |
-| Key accuracy | Hand-entered second source for each quiz, `scripts/check_keys.py` | Every key matches before release | [N]/100 slots matched; [N] mismatches in [quizzes] |
-| Freshness | Ran refresh script on [date] | Data changes reach quizzes within 7 days | [N] slots changed vs the seed: [e.g. "#7 Wilt → Durant"] |
-| Fan testing | 5 fans, think-aloud, recorded with consent (`docs/tester-kit.md`) | 95% of correct answers accepted; 4 of 5 trust GainBK more than Sporcle | [N] wrongly rejected answers out of [N] correct guesses; [N]/5 trusted GainBK more |
+| Key accuracy | I hand-checked every key against a second source | Every key matches before release | Career-leader keys were wrong: LeBron James, Kevin Durant and James Harden were ranked lower than they really are on several all-time lists. I corrected the second-source files and matched the rest. [N] slots changed. |
+| Fan testing, round 1 | 2 fans played the prototype | 95% correct accepted; trust vs Sporcle | 4 issues (below). [Trust result if you asked.] |
+| Answer matching (automated) | `node tests/test_matcher.js` | ≥95% / <1% | 100% correct, 0% wrong, shared last names 1/1 (v0.3) |
 
-**Consent and privacy.** Testers gave verbal consent on recording; logs store no names (Tester 1–5), only scores, time and rejected guesses, kept on the test laptop and in this repo.
+**What the fans found.**
+1. Typing "Malone" in a quiz with Karl *and* Moses Malone wasn't accepted; only full names worked, so they couldn't get credit for both from the name they typed.
+2. Nicknames felt awkward to use.
+3. The look was too close to Sporcle, with nothing to set it apart. They *did* like the compact home screen versus Sporcle's long scrolling.
+4. The end of the quiz was missed: no popup, and they didn't realize it had ended.
 
-**Observations.** [2–3 sentences: where testers hesitated, which answers were rejected, whether they noticed the as-of date.]
+**Consent and privacy.** Testers agreed to take part; no names are stored, and the on-device log keeps only mode, score, time and rejected guesses.
 
-**Limitations.** Five testers is a small sample, chosen from people I know. NBA only; NFL not started. The automated matching cases were written by me and AI.
+**Limitations.** Two testers, both people I know. Stale career leaders also show the weakness of AI-drafted data: the seeds came from AI memory, which is why I checked them.
 
-## Iteration decision tied to evidence
-**Evidence:** [e.g. "check_keys found 3 mismatches in the AI-drafted 2016 MVP voting key."] **Decision:** [e.g. "No AI-drafted key ships without a hand-entered second source; switched award keys to hand entry first."] **Consequence:** [what changed in the build or process, commit].
+## Iteration decisions tied to evidence
+- **Key check → corrected leaders.** *Evidence:* hand check showed active players (LeBron, Durant, Harden) ranked too low. *Decision:* correct from the second source; career-leader keys must come from the refresh script or a hand check, never AI memory. *Consequence:* [quizzes marked Verified, commit].
+- **Fan test → v0.3.** *Evidence:* the four issues above. *Decision:* a shared last name now credits every player with it; results popup; new arena-scoreboard look with team-color chips and a stat column; Crunchtime/Shootaround modes (my idea after watching testers). *Consequence:* commit `5c526fc`; automated matching still 100%/0%.
 
 ## Finish plan
-- Remaining build: [fix items from testing]; NFL [in or out, and why].
-- Final test: second tester round (replay round-1 quizzes to check the learning signal) and a final key check.
-- Story/editing: record narration from `docs/part5-scripts.md`, gather clips from the capture index.
+- Run the refresh script on my PC so stats fill in; re-run `check_keys.py --promote`.
+- Round 2: the same 2 fans plus 3 new ones on v0.3, replaying their round-1 quizzes (learning signal) and rating trust vs Sporcle.
+- Record narration and gather clips for the documentary.
 
 ---
 
@@ -33,8 +37,8 @@
 
 | Time | On screen | You say |
 |---|---|---|
-| 0:00–0:06 | Title: "GainBK · Working build and test · [date]" | "GainBK, working build and test update." |
-| 0:06–0:30 | Filling a second-source sheet from NBA.com/Basketball-Reference, then running `check_keys.py` | "I checked every quiz key by hand against a second source. Here's the script comparing them." |
-| 0:30–0:50 | The mismatch report (zoom on one mismatch) | "[Read the real result, e.g. 'It caught 3 mistakes in the 2016 MVP key, all from the AI draft.']" |
-| 0:50–1:15 | Tester footage (screen + voice, no faces unless they agreed) | "Then five fans played it. [Real result: wrongly rejected answers, trust score.]" |
-| 1:15–1:30 | You or the journal | "The decision these results will influence: [e.g. whether AI can draft keys at all, or only check them]." |
+| 0:00–0:06 | Title: "GainBK · Working build and test · Dec 5, 2026" | "GainBK, working build and test update." |
+| 0:06–0:28 | Second-source sheet next to the career points quiz; highlight LeBron, KD, Harden | "I checked every key by hand. The career leader lists were off: LeBron, Durant and Harden were ranked lower than they actually are. Those came from AI memory, so I fixed them from the second source." |
+| 0:28–0:50 | Old v0.2 build: typing "malone", nothing happens; end of quiz with no popup | "Then two fans tested it. Typing 'Malone' didn't work when both Karl and Moses were on the list, it looked too much like Sporcle, and they didn't even notice the quiz had ended." |
+| 0:50–1:15 | v0.3: rebounds quiz, type "malone", both fill; team-color chips; finish → results popup; switch Crunchtime/Shootaround | "So here's version 0.3. 'Malone' credits both. Teams show in their colors, there's a results screen, and two modes: Crunchtime against the clock, or Shootaround with no clock that tracks your time." |
+| 1:15–1:30 | You or the journal | "The decision my next test will drive: whether the new look and modes actually make fans trust and replay GainBK more than Sporcle. That's round two." |
