@@ -10,6 +10,7 @@
 |---|---|---|---|
 | Key accuracy | I hand-checked every key against a second source | Every key matches before release | Career-leader keys were wrong: LeBron James, Kevin Durant and James Harden were ranked lower than they really are on several all-time lists. **16 of 100 slots were wrong** (career points 6, career assists 6, 2002 MVP voting 4), all in keys first drafted from AI memory. After correction: 100/100 match; all 10 quizzes marked Verified. |
 | Fan testing, round 1 | 2 fans played the prototype | 95% correct accepted; trust vs Sporcle | 4 issues (below). [Trust result if you asked.] |
+| Freshness (refresh) | Ran `fetch_nba_leaders.py` on my PC, Dec 5 06:40 CT | Data changes reach quizzes within 7 days | Same day: top 10s matched my corrected keys (0 changes), and current teams came through (LeBron PHI, Harden CLE, Westbrook SAC); stat column filled |
 | Answer matching (automated) | `node tests/test_matcher.js` | ≥95% / <1% | 100% correct, 0% wrong, shared last names 1/1 (v0.3) |
 
 **What the fans found.**
@@ -27,7 +28,6 @@
 - **Fan test → v0.3.** *Evidence:* the four issues above. *Decision:* a shared last name now credits every player with it; results popup; new arena-scoreboard look with team-color chips and a stat column; Crunchtime/Shootaround modes (my idea after watching testers); and a clear rule, **"Full name or last name only"**, with no nicknames or initials (v0.4). *Consequence:* commits `5c526fc` and `f4b5fb8`; automated matching 100% correct, 0% wrong, with 28 nicknames now refused.
 
 ## Finish plan
-- Run the refresh script on my PC so the stat column fills in from NBA.com (I chose not to fill stats from AI memory).
 - Round 2: the same 2 fans plus 3 new ones on v0.3, replaying their round-1 quizzes (learning signal) and rating trust vs Sporcle.
 - Record narration and gather clips for the documentary.
 

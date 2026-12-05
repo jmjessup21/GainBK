@@ -5,11 +5,11 @@
   "title": "NBA career points leaders: top 10",
   "prompt": "Name the top 10 in career regular-season points. Each blank shows the player's teams.",
   "timeLimitSec": 180,
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "status": "verified",
   "source": {
-    "name": "Hand-entered; corrected by Jackson against the second source on 2026-12-04",
-    "url": "https://www.nba.com/stats/alltime-leaders"
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://github.com/swar/nba_api"
   },
   "secondSource": {
     "name": "NBA.com all-time leaders (manual check)",
@@ -18,53 +18,63 @@
   "slots": [
     {
       "label": "#1",
-      "team": "CLE/MIA/LAL",
-      "answer": "LeBron James"
+      "team": "CLE/MIA/LAL/PHI",
+      "answer": "LeBron James",
+      "stat": "43,766 PTS"
     },
     {
       "label": "#2",
       "team": "MIL/LAL",
-      "answer": "Kareem Abdul-Jabbar"
+      "answer": "Kareem Abdul-Jabbar",
+      "stat": "38,387 PTS"
     },
     {
       "label": "#3",
-      "team": "UTA/LAL",
-      "answer": "Karl Malone"
+      "team": "UTH/UTA/LAL",
+      "answer": "Karl Malone",
+      "stat": "36,928 PTS"
     },
     {
       "label": "#4",
       "team": "LAL",
-      "answer": "Kobe Bryant"
+      "answer": "Kobe Bryant",
+      "stat": "33,643 PTS"
     },
     {
       "label": "#5",
       "team": "SEA/OKC/GSW/BKN/PHX/HOU",
-      "answer": "Kevin Durant"
+      "answer": "Kevin Durant",
+      "stat": "33,060 PTS"
     },
     {
       "label": "#6",
       "team": "CHI/WAS",
-      "answer": "Michael Jordan"
+      "answer": "Michael Jordan",
+      "stat": "32,292 PTS"
     },
     {
       "label": "#7",
       "team": "DAL",
-      "answer": "Dirk Nowitzki"
+      "answer": "Dirk Nowitzki",
+      "stat": "31,560 PTS"
     },
     {
       "label": "#8",
-      "team": "PHW/SFW/PHI/LAL",
-      "answer": "Wilt Chamberlain"
+      "team": "PHW/SFW/PHL/LAL",
+      "answer": "Wilt Chamberlain",
+      "stat": "31,419 PTS"
     },
     {
       "label": "#9",
-      "team": "OKC/HOU/BKN/PHI/LAC",
-      "answer": "James Harden"
+      "team": "OKC/HOU/BKN/PHI/LAC/CLE",
+      "answer": "James Harden",
+      "stat": "29,721 PTS"
     },
     {
       "label": "#10",
       "team": "ORL/LAL/MIA/PHX/CLE/BOS",
-      "answer": "Shaquille O'Neal"
+      "answer": "Shaquille O'Neal",
+      "stat": "28,596 PTS"
     }
   ],
   "verifiedOn": "2026-12-05"

@@ -5,10 +5,10 @@
   "title": "NBA career rebounds leaders: top 10",
   "prompt": "Name the top 10 in career regular-season rebounds. Each blank shows the player's teams.",
   "timeLimitSec": 180,
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "status": "verified",
   "source": {
-    "name": "Draft seed (from memory); replace by running scripts/fetch_nba_leaders.py",
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
     "url": "https://github.com/swar/nba_api"
   },
   "secondSource": {
@@ -18,53 +18,63 @@
   "slots": [
     {
       "label": "#1",
-      "team": "PHW/SFW/PHI/LAL",
-      "answer": "Wilt Chamberlain"
+      "team": "PHW/SFW/PHL/LAL",
+      "answer": "Wilt Chamberlain",
+      "stat": "23,924 REB"
     },
     {
       "label": "#2",
       "team": "BOS",
-      "answer": "Bill Russell"
+      "answer": "Bill Russell",
+      "stat": "21,620 REB"
     },
     {
       "label": "#3",
       "team": "MIL/LAL",
-      "answer": "Kareem Abdul-Jabbar"
+      "answer": "Kareem Abdul-Jabbar",
+      "stat": "17,440 REB"
     },
     {
       "label": "#4",
-      "team": "SDR/HOU/BAL/WAS",
-      "answer": "Elvin Hayes"
+      "team": "SDR/HOU/BLT/CAP/WAS",
+      "answer": "Elvin Hayes",
+      "stat": "16,279 REB"
     },
     {
       "label": "#5",
-      "team": "HOU/PHI/WAS/ATL/MIL/SAS",
-      "answer": "Moses Malone"
+      "team": "BUF/HOU/PHL/WAS/ATL/MIL/SAN",
+      "answer": "Moses Malone",
+      "stat": "16,212 REB"
     },
     {
       "label": "#6",
       "team": "SAS",
-      "answer": "Tim Duncan"
+      "answer": "Tim Duncan",
+      "stat": "15,091 REB"
     },
     {
       "label": "#7",
-      "team": "UTA/LAL",
-      "answer": "Karl Malone"
+      "team": "UTH/UTA/LAL",
+      "answer": "Karl Malone",
+      "stat": "14,968 REB"
     },
     {
       "label": "#8",
-      "team": "GSW/BOS/CHH/CHI",
-      "answer": "Robert Parish"
+      "team": "GOS/BOS/CHH/CHI",
+      "answer": "Robert Parish",
+      "stat": "14,715 REB"
     },
     {
       "label": "#9",
       "team": "MIN/BOS/BKN",
-      "answer": "Kevin Garnett"
+      "answer": "Kevin Garnett",
+      "stat": "14,662 REB"
     },
     {
       "label": "#10",
       "team": "ORL/LAL/HOU/ATL/CHA/WAS/PHI",
-      "answer": "Dwight Howard"
+      "answer": "Dwight Howard",
+      "stat": "14,627 REB"
     }
   ],
   "verifiedOn": "2026-12-05"

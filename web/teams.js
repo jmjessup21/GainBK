@@ -1,6 +1,13 @@
 // Team abbreviations, full names and primary colors (approximate brand primaries).
 // Historical franchises use the colors of that era. `ink` is the text color on the chip.
 window.GAINBK_TEAMS = {
+  UTH: { name: "Utah Jazz (NBA.com code, 1979-80s)", color: "#002B5C", border: "#F9A01B" },
+  PHL: { name: "Philadelphia 76ers (NBA.com code)", color: "#006BB6", border: "#ED174C" },
+  BLT: { name: "Baltimore Bullets (NBA.com code)", color: "#0D3B8C" },
+  CAP: { name: "Capital Bullets", color: "#0D3B8C" },
+  BUF: { name: "Buffalo Braves", color: "#0B3D91", border: "#E35205" },
+  SAN: { name: "San Antonio Spurs (NBA.com code)", color: "#8A8D8F", ink: "#000000" },
+  GOS: { name: "Golden State Warriors (NBA.com code)", color: "#1D428A", border: "#FFC72C" },
   ATL: { name: "Atlanta Hawks", color: "#E03A3E" },
   BAL: { name: "Baltimore Bullets", color: "#0D3B8C" },
   BKN: { name: "Brooklyn Nets", color: "#000000", ink: "#FFFFFF", border: "#FFFFFF" },

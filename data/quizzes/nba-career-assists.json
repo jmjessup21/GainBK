@@ -5,11 +5,11 @@
   "title": "NBA career assists leaders: top 10",
   "prompt": "Name the top 10 in career regular-season assists. Each blank shows the player's teams.",
   "timeLimitSec": 180,
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "status": "verified",
   "source": {
-    "name": "Hand-entered; corrected by Jackson against the second source on 2026-12-04",
-    "url": "https://www.nba.com/stats/alltime-leaders"
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://github.com/swar/nba_api"
   },
   "secondSource": {
     "name": "NBA.com all-time leaders (manual check)",
@@ -18,53 +18,63 @@
   "slots": [
     {
       "label": "#1",
-      "team": "UTA",
-      "answer": "John Stockton"
+      "team": "UTH/UTA",
+      "answer": "John Stockton",
+      "stat": "15,806 AST"
     },
     {
       "label": "#2",
-      "team": "NOH/LAC/HOU/OKC/PHX/GSW/SAS",
-      "answer": "Chris Paul"
+      "team": "NOK/NOH/LAC/HOU/OKC/PHX/GSW/SAS",
+      "answer": "Chris Paul",
+      "stat": "12,552 AST"
     },
     {
       "label": "#3",
-      "team": "CLE/MIA/LAL",
-      "answer": "LeBron James"
+      "team": "CLE/MIA/LAL/PHI",
+      "answer": "LeBron James",
+      "stat": "12,136 AST"
     },
     {
       "label": "#4",
       "team": "DAL/PHX/NJN/NYK",
-      "answer": "Jason Kidd"
+      "answer": "Jason Kidd",
+      "stat": "12,091 AST"
     },
     {
       "label": "#5",
-      "team": "OKC/WAS/HOU/LAL/LAC/DEN",
-      "answer": "Russell Westbrook"
+      "team": "OKC/HOU/WAS/LAL/LAC/DEN/SAC",
+      "answer": "Russell Westbrook",
+      "stat": "10,351 AST"
     },
     {
       "label": "#6",
       "team": "PHX/DAL/LAL",
-      "answer": "Steve Nash"
+      "answer": "Steve Nash",
+      "stat": "10,335 AST"
     },
     {
       "label": "#7",
       "team": "NYK/LAC/IND/DEN/TOR/UTA/HOU",
-      "answer": "Mark Jackson"
+      "answer": "Mark Jackson",
+      "stat": "10,334 AST"
     },
     {
       "label": "#8",
       "team": "LAL",
-      "answer": "Magic Johnson"
+      "answer": "Magic Johnson",
+      "stat": "10,141 AST"
     },
     {
       "label": "#9",
       "team": "CIN/MIL",
-      "answer": "Oscar Robertson"
+      "answer": "Oscar Robertson",
+      "stat": "9,887 AST"
     },
     {
       "label": "#10",
       "team": "DET",
-      "answer": "Isiah Thomas"
+      "answer": "Isiah Thomas",
+      "stat": "9,061 AST"
     }
   ],
   "verifiedOn": "2026-12-05"

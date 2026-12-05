@@ -52,6 +52,12 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 - **AI use and judgment:** The AI-drafted nickname list (KD, Shaq, The Dream...) was rejected as a product choice, not just for accuracy.
 - **Evidence:** `docs/test-logs/2026-12-05-matching-v0.4.md` (526/526 correct, 0/680 wrong incl. 28 nicknames refused).
 
+### 2026-12-05 · NBA.com refresh (run on Jackson's PC)
+- **Who and work:** Jackson approved running the nba_api refresh on his PC (NBA.com blocks cloud servers); results applied to the three career-leader quizzes.
+- **Evidence:** `data/snapshots/2026-12-05-alltimeleaders-summary.json` (pulled 06:40 CT); `docs/test-logs/2026-12-05-key-check-after-refresh.md`.
+- **Observation/test:** NBA.com's top 10s match the hand-corrected keys exactly (0 rank changes), an independent confirmation of Jackson's key check. The pull also brought **current team histories the hand-entered keys did not have**: LeBron now shows PHI, Harden CLE, Westbrook SAC. Stat column now filled (e.g. LeBron 43,766 PTS). Nash leads Mark Jackson in assists by 1 (10,335 vs 10,334).
+- **Decision/next:** Stats and team lists come only from the refresh, never AI memory. Added NBA.com's historical team codes (UTH, PHL, BLT, CAP, BUF, SAN, GOS) to the team-color map. Key check still 100/100.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
