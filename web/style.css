@@ -288,3 +288,12 @@
   #qSource dd + dt { margin-top: 8px; }
   .result-body, .result-top { padding-inline: 20px; }
 }
+
+/* Give up: away from the answer box and red, so it can't be mistaken for Enter (tester feedback, Dec 5). */
+.giveup-row { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 16px; padding-top: 12px; border-top: 1px dashed #c5ccbd; }
+.giveup-row[hidden], #liveControls[hidden] ~ .giveup-row { display: none; }
+#giveUpHint { font-size: .8rem; color: var(--game-muted); }
+#quiz .game-giveup { border: 1.5px solid #b3261e; background: transparent; color: #b3261e; min-height: 38px; padding: 6px 14px; }
+#quiz .game-giveup:hover { background: #fbe9e7; }
+#quiz .game-giveup.confirm { background: #b3261e; color: #fff; }
+#quiz .game-giveup:disabled { opacity: .4; cursor: default; }
