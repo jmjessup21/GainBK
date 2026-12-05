@@ -1,0 +1,70 @@
+{
+  "id": "nba-draft-2015-top10",
+  "template": "champions",
+  "title": "2015 NBA draft: top 10 picks",
+  "prompt": "Name the top 10 picks of the 2015 NBA draft. Each blank shows the pick number and the team that made it.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "MIN",
+      "answer": "Karl-Anthony Towns"
+    },
+    {
+      "label": "#2",
+      "team": "LAL",
+      "answer": "D'Angelo Russell"
+    },
+    {
+      "label": "#3",
+      "team": "PHI",
+      "answer": "Jahlil Okafor"
+    },
+    {
+      "label": "#4",
+      "team": "NYK",
+      "answer": "Kristaps Porziņģis"
+    },
+    {
+      "label": "#5",
+      "team": "ORL",
+      "answer": "Mario Hezonja"
+    },
+    {
+      "label": "#6",
+      "team": "SAC",
+      "answer": "Willie Cauley-Stein"
+    },
+    {
+      "label": "#7",
+      "team": "DEN",
+      "answer": "Emmanuel Mudiay"
+    },
+    {
+      "label": "#8",
+      "team": "DET",
+      "answer": "Stanley Johnson"
+    },
+    {
+      "label": "#9",
+      "team": "CHA",
+      "answer": "Frank Kaminsky"
+    },
+    {
+      "label": "#10",
+      "team": "MIA",
+      "answer": "Justise Winslow"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/NBA_2015.html"
+  }
+}

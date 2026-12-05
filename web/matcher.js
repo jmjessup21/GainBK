@@ -23,8 +23,9 @@
   //  - alternate FULL names from data/aliases.json (e.g. "Akeem Olajuwon", "Steph Curry")
   function acceptedForms(answer) {
     const forms = new Set([normalize(answer.name)]);
-    // "Jaren Jackson Jr." also accepts "Jaren Jackson" (suffix dropped on the answer side only).
-    forms.add(normalize(answer.name.replace(/\s+(Jr|Sr)\.?$/i, "")));
+    // "Jaren Jackson Jr." / "Kevin Knox II" also accept "Jaren Jackson" / "Kevin Knox"
+    // (suffix dropped on the answer side only, so "Gary Payton II" never matches Gary Payton).
+    forms.add(normalize(answer.name.replace(/\s+(Jr|Sr|II|III|IV)\.?$/i, "")));
     (answer.aliases || []).forEach(a => forms.add(normalize(a)));
     const last = normalize(lastToken(answer.name));
     if (last && answer.allowLastName !== false) forms.add(last);

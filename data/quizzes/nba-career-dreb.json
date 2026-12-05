@@ -1,0 +1,80 @@
+{
+  "id": "nba-career-dreb",
+  "template": "career-leaders",
+  "title": "NBA career defensive rebounds leaders: top 10",
+  "prompt": "Name the top 10 in career regular-season defensive rebounds. Each blank shows the player's teams.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "MIN/BOS/BKN",
+      "stat": "11,453 DREB",
+      "answer": "Kevin Garnett"
+    },
+    {
+      "label": "#2",
+      "team": "UTH/UTA/LAL",
+      "stat": "11,406 DREB",
+      "answer": "Karl Malone"
+    },
+    {
+      "label": "#3",
+      "team": "SAS",
+      "stat": "11,232 DREB",
+      "answer": "Tim Duncan"
+    },
+    {
+      "label": "#4",
+      "team": "ORL/LAL/HOU/ATL/CHA/WAS/PHI",
+      "stat": "10,476 DREB",
+      "answer": "Dwight Howard"
+    },
+    {
+      "label": "#5",
+      "team": "CLE/MIA/LAL/PHI",
+      "stat": "10,364 DREB",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "#6",
+      "team": "GOS/BOS/CHH/CHI",
+      "stat": "10,117 DREB",
+      "answer": "Robert Parish"
+    },
+    {
+      "label": "#7",
+      "team": "DAL",
+      "stat": "10,021 DREB",
+      "answer": "Dirk Nowitzki"
+    },
+    {
+      "label": "#8",
+      "team": "HOU/TOR",
+      "stat": "9,714 DREB",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "#9",
+      "team": "BUF/HOU/PHL/WAS/ATL/MIL/SAN",
+      "stat": "9,481 DREB",
+      "answer": "Moses Malone"
+    },
+    {
+      "label": "#10",
+      "team": "MIL/LAL",
+      "stat": "9,394 DREB",
+      "answer": "Kareem Abdul-Jabbar"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/leaders/drb_career.html"
+  }
+}

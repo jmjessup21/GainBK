@@ -1,0 +1,80 @@
+{
+  "id": "nba-career-blk",
+  "template": "career-leaders",
+  "title": "NBA career blocks leaders: top 10",
+  "prompt": "Name the top 10 in career regular-season blocks. Each blank shows the player's teams.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "HOU/TOR",
+      "stat": "3,830 BLK",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "#2",
+      "team": "DEN/ATL/PHI/NJN/NYK/HOU",
+      "stat": "3,289 BLK",
+      "answer": "Dikembe Mutombo"
+    },
+    {
+      "label": "#3",
+      "team": "MIL/LAL",
+      "stat": "3,189 BLK",
+      "answer": "Kareem Abdul-Jabbar"
+    },
+    {
+      "label": "#4",
+      "team": "UTH",
+      "stat": "3,064 BLK",
+      "answer": "Mark Eaton"
+    },
+    {
+      "label": "#5",
+      "team": "SAS",
+      "stat": "3,020 BLK",
+      "answer": "Tim Duncan"
+    },
+    {
+      "label": "#6",
+      "team": "SAN/SAS",
+      "stat": "2,954 BLK",
+      "answer": "David Robinson"
+    },
+    {
+      "label": "#7",
+      "team": "NYK/SEA/ORL",
+      "stat": "2,894 BLK",
+      "answer": "Patrick Ewing"
+    },
+    {
+      "label": "#8",
+      "team": "ORL/LAL/MIA/PHX/CLE/BOS",
+      "stat": "2,732 BLK",
+      "answer": "Shaquille O'Neal"
+    },
+    {
+      "label": "#9",
+      "team": "ATL/CLE/DET/HOU/ORL",
+      "stat": "2,542 BLK",
+      "answer": "Tree Rollins"
+    },
+    {
+      "label": "#10",
+      "team": "GOS/BOS/CHH/CHI",
+      "stat": "2,361 BLK",
+      "answer": "Robert Parish"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/leaders/blk_career.html"
+  }
+}

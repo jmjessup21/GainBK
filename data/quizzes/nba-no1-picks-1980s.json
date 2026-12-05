@@ -1,0 +1,70 @@
+{
+  "id": "nba-no1-picks-1980s",
+  "template": "champions",
+  "title": "No. 1 NBA draft picks of the 1980s",
+  "prompt": "Name the first overall pick in each NBA draft. Each blank shows the year and the team that picked.",
+  "timeLimitSec": 240,
+  "slots": [
+    {
+      "label": "1980",
+      "team": "GOS",
+      "answer": "Joe Barry Carroll"
+    },
+    {
+      "label": "1981",
+      "team": "DAL",
+      "answer": "Mark Aguirre"
+    },
+    {
+      "label": "1982",
+      "team": "LAL",
+      "answer": "James Worthy"
+    },
+    {
+      "label": "1983",
+      "team": "HOU",
+      "answer": "Ralph Sampson"
+    },
+    {
+      "label": "1984",
+      "team": "HOU",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "1985",
+      "team": "NYK",
+      "answer": "Patrick Ewing"
+    },
+    {
+      "label": "1986",
+      "team": "CLE",
+      "answer": "Brad Daugherty"
+    },
+    {
+      "label": "1987",
+      "team": "SAN",
+      "answer": "David Robinson"
+    },
+    {
+      "label": "1988",
+      "team": "LAC",
+      "answer": "Danny Manning"
+    },
+    {
+      "label": "1989",
+      "team": "SAC",
+      "answer": "Pervis Ellison"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/"
+  }
+}

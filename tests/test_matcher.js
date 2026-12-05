@@ -9,7 +9,7 @@ const quizzes = ctx.window.GAINBK_QUIZZES;
 // Ways real fans type correct answers.
 function correctVariants(name, aliases) {
   const plain = name.normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const parts = plain.split(" ");
+  const parts = plain.replace(/\s+(Jr|Sr|II|III|IV)\.?$/i, "").split(" ");
   const v = [name, plain, plain.toLowerCase(), plain.toUpperCase(), parts[parts.length - 1], " " + plain + " "];
   if (plain.includes("'")) v.push(plain.replace(/'/g, ""));
   if (plain.includes("-")) v.push(plain.replace(/-/g, " "));
@@ -34,7 +34,7 @@ for (const q of quizzes) {
   for (const a of answers) {
     for (const v of correctVariants(a.name, a.aliases)) {
       okTotal++;
-      const parts = a.name.split(" ");
+      const parts = a.name.replace(/\s+(Jr|Sr|II|III|IV)\.?$/i, "").split(" ");
       const last = parts[parts.length - 1];
       const hit = M.match(v, answers).includes(a.name);
       const lastNameClash = false;
@@ -53,7 +53,7 @@ let shared = 0, sharedTotal = 0;
 for (const q of quizzes) {
   const names = [...new Set(q.slots.map(s => s.answer.name))];
   const byLast = {};
-  names.forEach(n => { const l = n.split(" ").slice(-1)[0]; (byLast[l] = byLast[l] || []).push(n); });
+  names.forEach(n => { const l = n.replace(/\s+(Jr|Sr|II|III|IV)\.?$/i, "").split(" ").slice(-1)[0]; (byLast[l] = byLast[l] || []).push(n); });
   for (const [l, group] of Object.entries(byLast)) {
     if (group.length < 2) continue;
     sharedTotal++;

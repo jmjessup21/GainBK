@@ -1,0 +1,70 @@
+{
+  "id": "nba-draft-2013-top10",
+  "template": "champions",
+  "title": "2013 NBA draft: top 10 picks",
+  "prompt": "Name the top 10 picks of the 2013 NBA draft. Each blank shows the pick number and the team that made it.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "CLE",
+      "answer": "Anthony Bennett"
+    },
+    {
+      "label": "#2",
+      "team": "ORL",
+      "answer": "Victor Oladipo"
+    },
+    {
+      "label": "#3",
+      "team": "WAS",
+      "answer": "Otto Porter Jr."
+    },
+    {
+      "label": "#4",
+      "team": "CHA",
+      "answer": "Cody Zeller"
+    },
+    {
+      "label": "#5",
+      "team": "PHX",
+      "answer": "Alex Len"
+    },
+    {
+      "label": "#6",
+      "team": "NOP",
+      "answer": "Nerlens Noel"
+    },
+    {
+      "label": "#7",
+      "team": "SAC",
+      "answer": "Ben McLemore"
+    },
+    {
+      "label": "#8",
+      "team": "DET",
+      "answer": "Kentavious Caldwell-Pope"
+    },
+    {
+      "label": "#9",
+      "team": "MIN",
+      "answer": "Trey Burke"
+    },
+    {
+      "label": "#10",
+      "team": "POR",
+      "answer": "CJ McCollum"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/NBA_2013.html"
+  }
+}

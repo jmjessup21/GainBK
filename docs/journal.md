@@ -62,6 +62,12 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 
 The first fan round favored the compact home screen. The tester guide also asks whether fans notice each quiz’s sources. The Part 4 library adds a featured warm-up and category filters. On the quiz screen, players can check the source and date before choosing a mode. The [design file](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC/GainBK?node-id=2-2) includes editable desktop and mobile layouts. The [verification record](test-logs/2026-12-05-part4-ui.md) documents software checks. Trust scores and the next fan round are pending.
 
+### 2026-12-05 · Library expanded to 50 quizzes + public website (branch `expand-library`)
+- **Who and work:** Jackson asked to grow the library to ~50 and publish it. Claude Code wrote `scripts/generate_nba_library.py`; it ran on Jackson's PC (NBA.com blocks cloud servers) and produced 40 quizzes: 10 regular-season and 8 playoff career-leader lists, 5 No. 1 pick decades, 17 draft top 10s (2010-2026). Site published with GitHub Pages at https://jmjessup21.github.io/GainBK/ (repo made public by Jackson).
+- **Observation/test:** First generator run crashed: NBA.com retired the LeagueLeaders endpoint, so season scoring/assist/rebound champion quizzes were dropped for draft classes rather than rebuilt with guessed qualifying rules. Matching test on 50 quizzes first failed 11 suffix cases (Jr., II); fixed, now 2966/2966 correct, 0/3375 wrong (`docs/test-logs/2026-12-05-matching-50-quizzes.md`).
+- **AI use and judgment:** Keys come only from NBA.com data, not AI memory. Basketball-Reference is checked by hand only (its terms bar scraping and AI use), so the 40 new quizzes show "Draft key" until Jackson fills `data/second_source/`.
+- **Decision/next:** Hand-check the new quizzes in batches; NBA.com lists LeBron's teams as CLE/MIA/LAL/PHI, so confirm PHI.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**

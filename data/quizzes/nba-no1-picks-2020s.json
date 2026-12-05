@@ -1,0 +1,55 @@
+{
+  "id": "nba-no1-picks-2020s",
+  "template": "champions",
+  "title": "No. 1 NBA draft picks of the 2020s",
+  "prompt": "Name the first overall pick in each NBA draft. Each blank shows the year and the team that picked.",
+  "timeLimitSec": 240,
+  "slots": [
+    {
+      "label": "2020",
+      "team": "MIN",
+      "answer": "Anthony Edwards"
+    },
+    {
+      "label": "2021",
+      "team": "DET",
+      "answer": "Cade Cunningham"
+    },
+    {
+      "label": "2022",
+      "team": "ORL",
+      "answer": "Paolo Banchero"
+    },
+    {
+      "label": "2023",
+      "team": "SAS",
+      "answer": "Victor Wembanyama"
+    },
+    {
+      "label": "2024",
+      "team": "ATL",
+      "answer": "Zaccharie Risacher"
+    },
+    {
+      "label": "2025",
+      "team": "DAL",
+      "answer": "Cooper Flagg"
+    },
+    {
+      "label": "2026",
+      "team": "WAS",
+      "answer": "AJ Dybantsa"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/"
+  }
+}

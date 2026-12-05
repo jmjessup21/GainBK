@@ -1,0 +1,80 @@
+{
+  "id": "nba-career-oreb",
+  "template": "career-leaders",
+  "title": "NBA career offensive rebounds leaders: top 10",
+  "prompt": "Name the top 10 in career regular-season offensive rebounds. Each blank shows the player's teams.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "BUF/HOU/PHL/WAS/ATL/MIL/SAN",
+      "stat": "6,731 OREB",
+      "answer": "Moses Malone"
+    },
+    {
+      "label": "#2",
+      "team": "GOS/BOS/CHH/CHI",
+      "stat": "4,598 OREB",
+      "answer": "Robert Parish"
+    },
+    {
+      "label": "#3",
+      "team": "NJN/POR/NYK",
+      "stat": "4,526 OREB",
+      "answer": "Buck Williams"
+    },
+    {
+      "label": "#4",
+      "team": "DET/SAN/CHI/LAL/DAL",
+      "stat": "4,329 OREB",
+      "answer": "Dennis Rodman"
+    },
+    {
+      "label": "#5",
+      "team": "PHL/PHX/HOU",
+      "stat": "4,260 OREB",
+      "answer": "Charles Barkley"
+    },
+    {
+      "label": "#6",
+      "team": "ORL/LAL/MIA/PHX/CLE/BOS",
+      "stat": "4,209 OREB",
+      "answer": "Shaquille O'Neal"
+    },
+    {
+      "label": "#7",
+      "team": "ORL/LAL/HOU/ATL/CHA/WAS/PHI",
+      "stat": "4,151 OREB",
+      "answer": "Dwight Howard"
+    },
+    {
+      "label": "#8",
+      "team": "ATL/MIA/GOS/HOU/TOR/DEN/SAS/DAL",
+      "stat": "4,132 OREB",
+      "answer": "Kevin Willis"
+    },
+    {
+      "label": "#9",
+      "team": "HOU/TOR",
+      "stat": "4,034 OREB",
+      "answer": "Hakeem Olajuwon"
+    },
+    {
+      "label": "#10",
+      "team": "DET/CLE/LAL/PHI/BKN/CHI/NYK",
+      "stat": "4,011 OREB",
+      "answer": "Andre Drummond"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/leaders/orb_career.html"
+  }
+}

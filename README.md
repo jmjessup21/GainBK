@@ -1,6 +1,6 @@
 # GainBK (Ball Knowledge)
 
-GainBK is a basketball quiz game with ten NBA quizzes built from versioned data. Every quiz shows its source and an as-of date, so fans can tell whether the key is current.
+GainBK is a basketball quiz game with 50 NBA quizzes built from versioned data. Every quiz shows its source and an as-of date, so fans can tell whether the key is current.
 
 Course project: *Development with AI Founder Documentary*, Fall 2026. Owner: Jackson.
 

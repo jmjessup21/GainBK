@@ -1,0 +1,70 @@
+{
+  "id": "nba-draft-2010-top10",
+  "template": "champions",
+  "title": "2010 NBA draft: top 10 picks",
+  "prompt": "Name the top 10 picks of the 2010 NBA draft. Each blank shows the pick number and the team that made it.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "WAS",
+      "answer": "John Wall"
+    },
+    {
+      "label": "#2",
+      "team": "PHI",
+      "answer": "Evan Turner"
+    },
+    {
+      "label": "#3",
+      "team": "NJN",
+      "answer": "Derrick Favors"
+    },
+    {
+      "label": "#4",
+      "team": "MIN",
+      "answer": "Wesley Johnson"
+    },
+    {
+      "label": "#5",
+      "team": "SAC",
+      "answer": "DeMarcus Cousins"
+    },
+    {
+      "label": "#6",
+      "team": "GSW",
+      "answer": "Ekpe Udoh"
+    },
+    {
+      "label": "#7",
+      "team": "DET",
+      "answer": "Greg Monroe"
+    },
+    {
+      "label": "#8",
+      "team": "LAC",
+      "answer": "Al-Farouq Aminu"
+    },
+    {
+      "label": "#9",
+      "team": "UTA",
+      "answer": "Gordon Hayward"
+    },
+    {
+      "label": "#10",
+      "team": "IND",
+      "answer": "Paul George"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/NBA_2010.html"
+  }
+}

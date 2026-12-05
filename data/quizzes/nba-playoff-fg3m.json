@@ -1,0 +1,80 @@
+{
+  "id": "nba-playoff-fg3m",
+  "template": "career-leaders",
+  "title": "NBA playoff career 3-pointers made leaders: top 10",
+  "prompt": "Name the top 10 in career playoff 3-pointers made. Each blank shows the player's teams.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "GSW",
+      "stat": "650 FG3M",
+      "answer": "Stephen Curry"
+    },
+    {
+      "label": "#2",
+      "team": "GSW/DAL/MIA",
+      "stat": "501 FG3M",
+      "answer": "Klay Thompson"
+    },
+    {
+      "label": "#3",
+      "team": "CLE/MIA/LAL/PHI",
+      "stat": "497 FG3M",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "#4",
+      "team": "OKC/HOU/BKN/PHI/LAC/CLE",
+      "stat": "472 FG3M",
+      "answer": "James Harden"
+    },
+    {
+      "label": "#5",
+      "team": "MIL/SEA/BOS/MIA",
+      "stat": "385 FG3M",
+      "answer": "Ray Allen"
+    },
+    {
+      "label": "#6",
+      "team": "SEA/OKC/GSW/BKN/PHX/HOU",
+      "stat": "367 FG3M",
+      "answer": "Kevin Durant"
+    },
+    {
+      "label": "#7",
+      "team": "SAS",
+      "stat": "324 FG3M",
+      "answer": "Manu Ginobili"
+    },
+    {
+      "label": "#8",
+      "team": "IND",
+      "stat": "320 FG3M",
+      "answer": "Reggie Miller"
+    },
+    {
+      "label": "#9",
+      "team": "CLE/SAS/TOR/LAL/PHI/MEM",
+      "stat": "315 FG3M",
+      "answer": "Danny Green"
+    },
+    {
+      "label": "#10",
+      "team": "IND/OKC/LAC/PHI/BOS",
+      "stat": "311 FG3M",
+      "answer": "Paul George"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/leaders/fg3_career_p.html"
+  }
+}

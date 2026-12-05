@@ -1,0 +1,70 @@
+{
+  "id": "nba-draft-2018-top10",
+  "template": "champions",
+  "title": "2018 NBA draft: top 10 picks",
+  "prompt": "Name the top 10 picks of the 2018 NBA draft. Each blank shows the pick number and the team that made it.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "PHX",
+      "answer": "Deandre Ayton"
+    },
+    {
+      "label": "#2",
+      "team": "SAC",
+      "answer": "Marvin Bagley III"
+    },
+    {
+      "label": "#3",
+      "team": "ATL",
+      "answer": "Luka Dončić"
+    },
+    {
+      "label": "#4",
+      "team": "MEM",
+      "answer": "Jaren Jackson Jr."
+    },
+    {
+      "label": "#5",
+      "team": "DAL",
+      "answer": "Trae Young"
+    },
+    {
+      "label": "#6",
+      "team": "ORL",
+      "answer": "Mo Bamba"
+    },
+    {
+      "label": "#7",
+      "team": "CHI",
+      "answer": "Wendell Carter Jr."
+    },
+    {
+      "label": "#8",
+      "team": "CLE",
+      "answer": "Collin Sexton"
+    },
+    {
+      "label": "#9",
+      "team": "NYK",
+      "answer": "Kevin Knox II"
+    },
+    {
+      "label": "#10",
+      "team": "PHI",
+      "answer": "Mikal Bridges"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/draft/NBA_2018.html"
+  }
+}

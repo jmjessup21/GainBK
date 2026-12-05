@@ -1,0 +1,80 @@
+{
+  "id": "nba-career-gp",
+  "template": "career-leaders",
+  "title": "NBA career games played leaders: top 10",
+  "prompt": "Name the top 10 in career regular-season games played. Each blank shows the player's teams.",
+  "timeLimitSec": 180,
+  "slots": [
+    {
+      "label": "#1",
+      "team": "CLE/MIA/LAL/PHI",
+      "stat": "1,640 GP",
+      "answer": "LeBron James"
+    },
+    {
+      "label": "#2",
+      "team": "GOS/BOS/CHH/CHI",
+      "stat": "1,611 GP",
+      "answer": "Robert Parish"
+    },
+    {
+      "label": "#3",
+      "team": "MIL/LAL",
+      "stat": "1,560 GP",
+      "answer": "Kareem Abdul-Jabbar"
+    },
+    {
+      "label": "#4",
+      "team": "TOR/NJN/ORL/PHX/DAL/MEM/SAC/ATL",
+      "stat": "1,541 GP",
+      "answer": "Vince Carter"
+    },
+    {
+      "label": "#5",
+      "team": "DAL",
+      "stat": "1,522 GP",
+      "answer": "Dirk Nowitzki"
+    },
+    {
+      "label": "#6",
+      "team": "UTH/UTA",
+      "stat": "1,504 GP",
+      "answer": "John Stockton"
+    },
+    {
+      "label": "#7",
+      "team": "UTH/UTA/LAL",
+      "stat": "1,476 GP",
+      "answer": "Karl Malone"
+    },
+    {
+      "label": "#8",
+      "team": "MIN/BOS/BKN",
+      "stat": "1,462 GP",
+      "answer": "Kevin Garnett"
+    },
+    {
+      "label": "#9",
+      "team": "ATL/MIA/GOS/HOU/TOR/DEN/SAS/DAL",
+      "stat": "1,424 GP",
+      "answer": "Kevin Willis"
+    },
+    {
+      "label": "#10",
+      "team": "ATL/DAL/BOS/BKN/HOU/MIL",
+      "stat": "1,410 GP",
+      "answer": "Jason Terry"
+    }
+  ],
+  "league": "NBA",
+  "asOf": "2026-12-05",
+  "status": "draft",
+  "source": {
+    "name": "NBA.com stats via nba_api (pulled 2026-12-05)",
+    "url": "https://www.nba.com/stats"
+  },
+  "secondSource": {
+    "name": "Basketball-Reference (manual check only)",
+    "url": "https://www.basketball-reference.com/leaders/g_career.html"
+  }
+}
