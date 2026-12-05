@@ -1,20 +1,26 @@
 # GainBK (Ball Knowledge)
 
-Sporcle-style NFL and NBA quizzes generated from versioned data. Every quiz shows its source and an as-of date, so fans can tell whether the key is current.
+GainBK is a basketball quiz game with ten NBA quizzes built from versioned data. Every quiz shows its source and an as-of date, so fans can tell whether the key is current.
 
 Course project: *Development with AI Founder Documentary*, Fall 2026. Owner: Jackson.
 
 ## Play it
 
-Open `web/index.html` in any browser (double-click works, no server needed). Pick a quiz, press **Start quiz**, and type names. Correct answers fill in automatically; full names, last names (when unique in the quiz), nicknames and unaccented spellings all work. Press **Give up** or let the timer run out to see the full key in review mode.
+Open `web/index.html` in a browser. The game runs offline and needs no installation.
+
+Begin with the featured 1990s Finals MVP quiz or filter the library by category. Open a quiz to see its team hints, data date and sources. Choose **Crunchtime** for a countdown or **Shootaround** for an untimed round, then select **Tip off**.
+
+Type a full name or last name. Correct guesses fill in automatically, including every season or player that shares a match. Accents and punctuation are optional. Press Enter to check a guess that did not fill a slot. After the round, review the full key or play again. Personal bests for each mode and the CSV test log are saved in the browser on the device you used.
+
+The [Part 4 design in Figma](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC/GainBK?node-id=2-2) and [iteration notes](docs/part4-iteration-story.md) document the redesign.
 
 ## Project layout
 
 | Path | What it is |
 |---|---|
-| `web/` | The game: `index.html`, `app.js`, `matcher.js` (answer matching), `style.css`, and generated `quizzes.js` |
+| `web/` | The offline game, quiz library, answer matcher, styles, local illustration and generated quiz data |
 | `data/quizzes/` | One JSON file per quiz: slots, source, second source, as-of date, status (`draft` / `verified`) |
-| `data/aliases.json` | Nicknames and alternate spellings |
+| `data/aliases.json` | Accepted alternate full names |
 | `scripts/build.py` | Packs the quiz JSON into `web/quizzes.js` |
 | `scripts/seed_manual.py` | Writes the hand-entered quizzes (run once) |
 | `scripts/fetch_nba_leaders.py` | Refreshes career-leader quizzes from NBA.com via `nba_api` (run on your own computer) |

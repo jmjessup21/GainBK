@@ -3,91 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GainBK: Ball Knowledge</title>
+<meta name="theme-color" content="#153a2c">
+<title>GainBK · Basketball quiz library</title>
+<link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a href="#" class="brand" id="homeLink" aria-label="GainBK home"><span class="ball" aria-hidden="true"></span>Gain<b>BK</b></a>
-  <p class="tag">Ball knowledge, kept current. Every quiz shows its source and as-of date.</p>
+<header class="masthead">
+  <div class="shell masthead-inner">
+    <a href="#" class="wordmark" id="homeLink" aria-label="GainBK home">
+      <span class="brand-ball" aria-hidden="true"><i></i></span><span>Gain<span class="wordmark-bk">BK</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#librarySection" id="libraryNav">Quiz library</a>
+      <a href="#testLog" id="logNav">Test log</a>
+    </nav>
+  </div>
 </header>
 
-<main id="home">
-  <section class="hero">
-    <h1>Prove your <em>ball knowledge</em>.</h1>
-    <p>Type a <strong>full name or last name</strong>. Pick a quiz. Play <strong>Crunchtime</strong> against the clock, or <strong>Shootaround</strong> with no clock and see how long it takes you.</p>
+<main id="home" class="shell">
+  <section class="featured" aria-labelledby="featureTitle" id="feature" hidden>
+    <div class="feature-copy">
+      <p class="feature-label">Featured quiz</p>
+      <h1 id="featureTitle"></h1>
+      <p id="featurePrompt"></p>
+      <div class="feature-actions">
+        <a class="play-link" id="featureLink"><span>Open quiz</span><span class="link-arrow" aria-hidden="true"></span></a>
+        <span id="featureDetails" class="feature-details"></span>
+      </div>
+    </div>
+    <div class="feature-art" aria-hidden="true"><img src="courtside.webp" alt="" class="court-photo" fetchpriority="high"></div>
   </section>
-  <div id="quizList"></div>
-  <section class="tester">
-    <h2>Test log</h2>
-    <p>Each finished quiz saves an anonymous record on this device only (mode, score, time, guesses that were not accepted). No names are stored.</p>
-    <div class="row">
-      <button id="exportLog" class="ghost">Download test log (CSV)</button>
-      <button id="clearLog" class="ghost">Clear log</button>
-      <span id="logCount" class="muted"></span>
+
+  <section id="librarySection" class="library-section" aria-labelledby="libraryHeading" tabindex="-1">
+    <div class="section-title"><h2 id="libraryHeading">Quiz library</h2><span id="libraryCount" role="status"></span></div>
+    <div id="quizFilters" class="quiz-filters" role="group" aria-label="Filter quizzes by category"></div>
+    <div id="quizList" class="quiz-grid"></div>
+  </section>
+
+  <section id="testLog" class="test-log" aria-labelledby="logHeading" tabindex="-1">
+    <div class="log-intro">
+      <h2 id="logHeading">Test log</h2>
+      <p>Finished quizzes are saved on this device. Your log includes the mode, score, time and any guesses the quiz didn’t accept.</p>
+    </div>
+    <div class="log-tools">
+      <span id="logCount" role="status"></span>
+      <div class="log-buttons"><button id="exportLog" type="button">Download CSV</button><button id="clearLog" type="button">Clear log</button></div>
     </div>
   </section>
 </main>
 
 <main id="quiz" hidden>
-  <section class="board">
-    <div class="board-title">
-      <p class="crumbs" id="qMeta"></p>
-      <h1 id="qTitle"></h1>
-      <p id="qPrompt" class="prompt"></p>
+  <section class="quiz-banner" aria-labelledby="qTitle">
+    <div class="quiz-intro">
+      <p id="qMeta" class="quiz-kicker"></p>
+      <h1 id="qTitle" tabindex="-1"></h1>
+      <p id="qPrompt"></p>
     </div>
     <div class="scoreboard" role="group" aria-label="Scoreboard">
-      <div class="cell"><span class="lbl">Score</span><span class="led"><span id="qScore">0</span><small>/<span id="qTotal">0</span></small></span></div>
-      <div class="cell"><span class="lbl" id="clockLabel">Clock</span><span class="led" id="qTimer">0:00</span></div>
+      <div><span class="score-label">Score</span><span class="score-value"><span id="qScore">0</span><small> / <span id="qTotal">0</span></small></span></div>
+      <div><span class="score-label" id="clockLabel">Clock</span><span class="score-value" id="qTimer">0:00</span></div>
+      <progress id="scoreProgress" max="1" value="0" aria-label="Answer board completion"></progress>
     </div>
   </section>
 
-  <div class="modes" role="radiogroup" aria-label="Mode">
-    <button class="mode active" data-mode="crunchtime" role="radio" aria-checked="true"><strong>Crunchtime</strong><span id="crunchLen">Beat the clock</span></button>
-    <button class="mode" data-mode="shootaround" role="radio" aria-checked="false"><strong>Shootaround</strong><span>No clock. We track your time.</span></button>
-  </div>
+  <details id="sourceDetails">
+    <summary><span id="qStatus"></span><span>Data as of <time id="qDate"></time></span><span id="qSourceCredit"></span><span class="source-toggle">Sources</span></summary>
+    <dl id="qSource"></dl>
+  </details>
 
-  <div class="controls">
-    <button id="startBtn">Tip off</button>
-    <input id="guess" autocomplete="off" spellcheck="false" placeholder="Full name or last name" disabled aria-label="Your answer">
-    <button id="giveUp" class="ghost" disabled>Give up</button>
-  </div>
-  <p class="rule"><strong>Full name or last name only.</strong> No nicknames or initials. A shared last name (like Malone) counts for every player who has it.</p>
-  <p id="feedback" class="feedback" aria-live="polite"></p>
+  <section class="play-panel" aria-label="Quiz controls">
+    <div id="setupControls">
+      <fieldset class="modes">
+        <legend>Game mode</legend>
+        <div class="mode-options">
+          <label class="mode">
+            <input type="radio" name="mode" value="crunchtime" checked>
+            <span><strong>Crunchtime</strong><small id="crunchLen"></small></span>
+          </label>
+          <label class="mode">
+            <input type="radio" name="mode" value="shootaround">
+            <span><strong>Shootaround</strong><small>No time limit</small></span>
+          </label>
+        </div>
+      </fieldset>
+      <button type="button" class="game-action" id="startBtn">Tip off</button>
+    </div>
+    <div id="liveControls" hidden>
+      <label for="guess">Your answer</label>
+      <div class="guess-line">
+        <input id="guess" autocomplete="off" spellcheck="false" autocapitalize="words" placeholder="Full name or last name" aria-describedby="guessRule" disabled>
+        <button type="button" class="game-secondary" id="giveUp" disabled>Give up</button>
+      </div>
+    </div>
+    <p id="guessRule">Use a full name or last name. Nicknames and initials are excluded. Shared last names fill every matching player.</p>
+    <p id="feedback" role="status" aria-atomic="true"></p>
+  </section>
 
-  <table class="slots">
-    <thead><tr><th id="labelHead">#</th><th id="statHead" hidden>Stat</th><th>Team</th><th>Player</th></tr></thead>
-    <tbody id="slotBody"></tbody>
-  </table>
-  <div id="draftNote" class="draft" hidden>Draft key: this quiz has not yet been checked against a second source.</div>
-  <footer class="source" id="qSource"></footer>
+  <section class="answer-section" aria-labelledby="boardHeading">
+    <h2 id="boardHeading" tabindex="-1">Answer board</h2>
+    <table class="slots" aria-labelledby="boardHeading">
+      <thead><tr><th scope="col" id="labelHead">Rank</th><th scope="col" id="statHead" hidden>Stat</th><th scope="col">Team</th><th scope="col">Player</th></tr></thead>
+      <tbody id="slotBody"></tbody>
+    </table>
+  </section>
 </main>
 
-<div id="results" class="overlay" hidden>
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="rHead">
-    <p class="crumbs" id="rMode"></p>
-    <h2 id="rHead">Final</h2>
-    <div class="final"><span id="rScore">0</span><small>/<span id="rTotal">0</span></small></div>
-    <p id="rLine" class="rline"></p>
-    <dl class="stats">
-      <div><dt>Accuracy</dt><dd id="rPct"></dd></div>
+<dialog id="results" aria-labelledby="rHead" aria-describedby="rLine" hidden>
+  <div class="result-top">
+    <p class="quiz-kicker" id="rMode"></p>
+    <h2 id="rHead">Final score</h2>
+    <div class="result-score"><span id="rScore">0</span><small> / <span id="rTotal">0</span></small></div>
+  </div>
+  <div class="result-body">
+    <p id="rLine"></p>
+    <dl class="result-stats">
+      <div><dt>Answered</dt><dd id="rPct"></dd></div>
       <div><dt>Time</dt><dd id="rTime"></dd></div>
       <div><dt>Personal best</dt><dd id="rBest"></dd></div>
     </dl>
-    <div class="row center">
-      <button id="rReview">See the full key</button>
-      <button id="rAgain" class="ghost">Play again</button>
-      <button id="rHome" class="ghost">All quizzes</button>
+    <div class="result-actions">
+      <button type="button" id="rReview" class="game-action" autofocus>See the full key</button>
+      <button type="button" id="rAgain" class="game-secondary">Play again</button>
+      <button type="button" id="rHome" class="game-link">All quizzes</button>
     </div>
   </div>
-</div>
+</dialog>
 
-<footer class="site">
-  <p>GainBK prototype · <span id="buildStamp"></span> · Not affiliated with the NBA or NFL. No logos or player photos.</p>
+<footer class="site-footer shell">
+  <span class="footer-name">GainBK</span>
+  <span>Prototype <span aria-hidden="true">·</span> <span id="buildStamp"></span></span>
+  <span>Independent project. Unaffiliated with the NBA or NFL.</span>
 </footer>
 <script src="matcher.js"></script>
 <script src="teams.js"></script>
 <script src="quizzes.js"></script>
+<script src="home.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
