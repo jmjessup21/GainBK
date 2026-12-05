@@ -1,9 +1,9 @@
-# Publishes the web/ folder to GitHub Pages on every push to main or expand-library.
+# Publishes the web/ folder to GitHub Pages on every push to main. (expand-library is for review only and is not deployed.)
 # One-time setup: repo Settings -> Pages -> Source: "GitHub Actions".
 name: Deploy GainBK to GitHub Pages
 on:
   push:
-    branches: [main, expand-library]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
