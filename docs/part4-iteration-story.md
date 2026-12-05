@@ -1,12 +1,12 @@
 # Part 4 · Iteration and story assembly
 
-*GainBK · Jackson · [DATE] (under 400 words, beat sheet on its own page)*
+*GainBK · December 5, 2026*
 
-**Revised build.** v[X.Y], commit `[hash]`. Changes since the Part 3 test: [list, each with a commit].
+**Revised build.** The [Part 4 branch](https://github.com/jmjessup21/GainBK/tree/part-4-ux-ui) starts at `31ac9c5`. The library features the round-one warm-up, the 1990s Finals MVPs quiz. Category filters keep the other nine quizzes within reach. Fans in the [first test round](journal.md) liked the compact library and said the early build resembled Sporcle. The new basketball program design keeps the library compact and gives the game its own identity. [Desktop and mobile designs](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC/GainBK?node-id=2-2) · [Build verification](test-logs/2026-12-05-part4-ui.md)
 
 ## Two evidence-based iteration decisions
 1. **Matching rules (v0.1 → v0.2).** Evidence: first matching test accepted 1.7% of wrong answers ("James" → LeBron, "Gary Payton II" → Gary Payton) and rejected "Kareem Abdul Jabbar." Decision: new normalization, keep suffixes, refuse ambiguous last names, remove an AI alias that confused Isiah and Isaiah Thomas. Consequence: 0% wrong accepted; AI-drafted data now counts as unverified until tested. Links: `docs/test-logs/2026-12-04-matching-v0.1.md`, `-v0.2.md`, commits `8ad39c2` → `490685a`.
-2. **[From the key check or tester round.]** Evidence: [real result + link]. Decision: [what changed]. Consequence: [result + commit].
+2. **Make verification visible before play.** An early [key check](test-logs/2026-12-05-key-check-before-fix.md) found 16 mismatches across 100 slots. Jackson corrected the keys, and the [recheck](test-logs/2026-12-05-key-check-after-fix.md) matched 100/100. The tester kit asks whether fans notice the source and date. The Part 4 quiz setup now shows the verification status, data date and source before tip-off. The next fan round will measure whether players notice and trust that information.
 
 ## Final-test readiness
 - **Criteria:** ≥95% correct answers accepted and <1% wrong (fan guesses, not my list); every shipped key matches a second source; 4 of 5 testers trust GainBK more than Sporcle; refresh reaches quizzes within 7 days.
@@ -32,7 +32,7 @@
 
 ## Sizzle hook and shot list (75 s)
 - **Hook (0–8 s):** "This quiz has 7,939 plays. Its answers are from 2009." Hard cut to the date on screen.
-- **Shots:** ★ the 2009 date; ★ typing "the dream" and the answer snapping in; ★ test failing, then passing; ★ the key-check catching a real mistake; ★ a tester's reaction; ★ results card with real numbers; end card "GainBK · Ball knowledge, kept current."
+- **Shots:** ★ the 2009 date; ★ typing "Jordan" and six Finals MVP seasons filling in; ★ test failing, then passing; ★ the key-check catching a real mistake; ★ a tester's reaction; ★ results card with real numbers; end card "GainBK · Ball knowledge, kept current."
 
 ## Source index for both films
 All clips live in `[shared folder link]`, indexed in `docs/journal.md` → Documentary capture index. Generated material listed in the AI log with its prompt.
@@ -45,6 +45,6 @@ All clips live in `[shared folder link]`, indexed in `docs/journal.md` → Docum
 |---|---|---|
 | 0:00–0:06 | Title: "GainBK · Iteration and story · [date]" | "GainBK, iteration and story update." |
 | 0:06–0:35 | v0.1 test log next to v0.2 | "Two things changed because of evidence. First, matching: wrong answers were slipping through, so I rewrote the rules. Now zero do." |
-| 0:35–1:00 | [Decision 2 evidence] | "Second: [real decision and why]." |
+| 0:35–1:00 | Key-check reports, then the quiz setup screen | "The first check found sixteen mistakes in a hundred slots. After correcting them, I wanted fans to see what they were playing against. The source and date now sit above the game controls." |
 | 1:00–1:20 | Beat sheet on screen | "This is the documentary's structure, and the sizzle reel opens on that 2009 date." |
 | 1:20–1:30 | You | "Still unresolved before the final test: [e.g. whether round-2 testers score higher, and NFL]." |

@@ -58,6 +58,10 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 - **Observation/test:** NBA.com's top 10s match the hand-corrected keys exactly (0 rank changes), an independent confirmation of Jackson's key check. The pull also brought **current team histories the hand-entered keys did not have**: LeBron now shows PHI, Harden CLE, Westbrook SAC. Stat column now filled (e.g. LeBron 43,766 PTS). Nash leads Mark Jackson in assists by 1 (10,335 vs 10,334).
 - **Decision/next:** Stats and team lists come only from the refresh, never AI memory. Added NBA.com's historical team codes (UTH, PHL, BLT, CAP, BUF, SAN, GOS) to the team-color map. Key check still 100/100.
 
+### 2026-12-05 · Part 4 interface design
+
+The first fan round favored the compact home screen. The tester guide also asks whether fans notice each quiz’s sources. The Part 4 library adds a featured warm-up and category filters. On the quiz screen, players can check the source and date before choosing a mode. The [design file](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC/GainBK?node-id=2-2) includes editable desktop and mobile layouts. The [verification record](test-logs/2026-12-05-part4-ui.md) documents software checks. Trust scores and the next fan round are pending.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
@@ -70,7 +74,7 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 ## Iteration decisions (evidence-based)
 
 1. **Matching rules, v0.1 → v0.2 (Dec 4).** *Evidence:* first matching test failed the <1% wrong-answer target (1.7%) and rejected hyphen variants. *Decision:* change normalization, keep suffixes, refuse ambiguous last names, remove a wrong AI alias. *Consequence:* 0% wrong accepted, 100% correct accepted on the automated set; the AI alias list is now treated as a draft that tests must confirm.
-2. *(Pending: from the key cross-check or tester round. Record the real result here; do not invent one.)*
+2. **Check quiz keys and show their provenance (Dec 5).** The first cross-check found 16 wrong slots. Jackson corrected the keys and all 100 slots matched on the next check. Part 4 displays the verification status, date and source before the round. The next tester round will measure whether fans notice them. [Before](test-logs/2026-12-05-key-check-before-fix.md) · [After](test-logs/2026-12-05-key-check-after-fix.md)
 
 ## AI log
 
@@ -84,6 +88,12 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 | 12-04 | Build (data) | Claude Code | Draft MVP-voting top 10s (2002, 2016, 2023) and career-leader seeds from memory | 6 draft keys | **Not trusted**: labeled "Draft key" until hand-checked against a second source | `data/second_source/` |
 | 12-05 | Build | Claude Code | "Build Part 3 from fan feedback: Malone credits both, results popup, distinct look, team colors, stat column, Crunchtime/Shootaround" | v0.3 | Jackson chose the features from tester feedback and his own ideas | `5c526fc` |
 | 12-04 | Test | Claude Code | "Write a test that measures accepted correct answers and accepted wrong answers" | `tests/test_matcher.js` | Test cases are AI-written; real testers needed to confirm | test logs |
+| 12-05 | Part 4 design and implementation | ChatGPT with Figma | "Update the look and feel" while keeping Part 3 as a backup | Two editable screens, a playable quiz library and a redesigned scorecard | Jackson requested the redesign. Fan evaluation of this version is pending. | [Part 4 branch](https://github.com/jmjessup21/GainBK/tree/part-4-ux-ui) |
+| 12-05 | Part 4 illustration | OpenAI image generation | Generate a 1990s basketball almanac illustration | Local image for the featured quiz | Original decorative asset, independent of the quiz keys. Human review pending. | [Featured artwork](../web/courtside.webp) |
+
+**Featured illustration prompt**
+
+> Original wide editorial still-life illustration for a 1990s basketball almanac quiz feature. One oversized burnt-orange basketball with convincing curved dark forest seams, close-up fine leather pebbles and halftone-printed tonal shading, slightly off center toward the right, with strong angular shadow and a few slender sage-painted court lines receding diagonally underneath. Deep pine-green (#153a2c) half-court, slightly worn matte ink screenprint, warm cream grazing highlights, inspired by period sports program cover printing. High contrast limited palette, striking sophisticated analog sports photography interpreted as two-color risograph. Landscape 3:2, ball fills about 75 percent of height. Frame for a 560 by 340 hero panel with text outside the image. No people, no logos, no words, no numbers, no signatures, no borders, no typography.
 
 ## Source index
 See the concept brief for sources 1–9. Added:
