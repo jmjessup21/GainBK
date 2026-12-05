@@ -13,7 +13,7 @@
   },
   "secondSource": {
     "name": "NBA.com Finals MVP history",
-    "url": "https://www.nba.com/news/history-finals-mvp-award-winners"
+    "url": "https://www.nba.com/news/history-finals-mvp-winners"
   },
   "slots": [
     {

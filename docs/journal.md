@@ -82,7 +82,7 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 ## Source index
 See the concept brief for sources 1–9. Added:
 10. HoopGoat quizzes, https://www.hoopgoat.com/quizzes. Format reference.
-11. NBA.com Finals MVP history, https://www.nba.com/news/history-finals-mvp-award-winners. Second source for Finals MVP quizzes.
+11. NBA.com Finals MVP history, https://www.nba.com/news/history-finals-mvp-winners. Second source for Finals MVP quizzes.
 12. NBA.com all-time leaders, https://www.nba.com/stats/alltime-leaders. Second source for career leaders.
 
 ## Documentary capture index

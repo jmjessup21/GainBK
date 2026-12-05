@@ -41,7 +41,7 @@ def fmvp_quiz(start):
       "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
       "timeLimitSec": 240, "asOf": "2026-12-04", "status": "draft",
       "source": {"name": "Hand-entered (concept brief: awards are hand-entered)", "url": ""},
-      "secondSource": {"name": "NBA.com Finals MVP history", "url": "https://www.nba.com/news/history-finals-mvp-award-winners"},
+      "secondSource": {"name": "NBA.com Finals MVP history", "url": "https://www.nba.com/news/history-finals-mvp-winners"},
       "slots": [{"label": str(y), "team": FMVP[y][0], "answer": FMVP[y][1]}
                 for y in range(start, start + 10)],
     }
