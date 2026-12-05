@@ -6,6 +6,8 @@ Course project: *Development with AI Founder Documentary*, Fall 2026. Owner: Jac
 
 ## Play it
 
+**Live site:** https://jmjessup21.github.io/GainBK/
+
 Open `web/index.html` in a browser. The game runs offline and needs no installation.
 
 Begin with the featured 1990s Finals MVP quiz or filter the library by category. Open a quiz to see its team hints, data date and sources. Choose **Crunchtime** for a countdown or **Shootaround** for an untimed round, then select **Tip off**.
