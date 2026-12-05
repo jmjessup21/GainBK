@@ -25,3 +25,10 @@ js += f"window.GAINBK_BUILD = {json.dumps(built)};\n"
 js += "window.GAINBK_QUIZZES = " + json.dumps(quizzes, indent=1, ensure_ascii=False) + ";\n"
 (ROOT / "web" / "quizzes.js").write_text(js, encoding="utf-8")
 print(f"built {len(quizzes)} quizzes -> web/quizzes.js")
+
+# Cache-bust quizzes.js in index.html so returning visitors get new quizzes after a deploy.
+import re
+idx = ROOT / "web" / "index.html"
+html = idx.read_text(encoding="utf-8")
+stamp = built.replace(" ", "T").replace(":", "")
+idx.write_text(re.sub(r'src="quizzes\.js(\?v=[^"]*)?"', f'src="quizzes.js?v={stamp}"', html), encoding="utf-8")
