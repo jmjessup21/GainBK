@@ -10,26 +10,24 @@
       .replace(/[^a-z0-9]+/g, "");
   }
 
-  // Last names that are also common first names. A bare "James" could mean LeBron
-  // James, James Harden or James Worthy, so it is never accepted on its own.
-  const AMBIGUOUS_LAST = new Set(["james", "thomas", "paul", "johnson"].map(normalize));
-
-  // Every accepted form for one answer: full name, aliases, and the last name
-  // (last name only if no other answer in the same quiz shares it).
   function lastToken(name) {
     const parts = String(name).replace(/\b(Jr|Sr|II|III|IV)\.?$/i, "").trim().split(/\s+/);
     return parts.length > 1 ? parts[parts.length - 1] : "";
   }
 
-  // A shared last name is accepted and credits every answer that has it: in a quiz
-  // with Karl and Moses Malone, typing "Malone" fills both (fan feedback, Dec 5).
+  // Rule (fan feedback, Dec 5): FULL NAME OR LAST NAME ONLY. No nicknames, initials
+  // or first names ("KD", "Steph", "Shaq" are not accepted). Accepted forms:
+  //  - the full name, ignoring accents, punctuation, spacing and case
+  //  - the last name alone; a shared last name credits every player who has it
+  //    ("Malone" fills Karl and Moses Malone)
+  //  - alternate FULL names from data/aliases.json (e.g. "Akeem Olajuwon", "Steph Curry")
   function acceptedForms(answer) {
     const forms = new Set([normalize(answer.name)]);
     // "Jaren Jackson Jr." also accepts "Jaren Jackson" (suffix dropped on the answer side only).
     forms.add(normalize(answer.name.replace(/\s+(Jr|Sr)\.?$/i, "")));
     (answer.aliases || []).forEach(a => forms.add(normalize(a)));
     const last = normalize(lastToken(answer.name));
-    if (last && answer.allowLastName !== false && !AMBIGUOUS_LAST.has(last)) forms.add(last);
+    if (last && answer.allowLastName !== false) forms.add(last);
     forms.delete("");
     return forms;
   }

@@ -119,3 +119,5 @@ button:disabled{opacity:.4;cursor:default}
   .slots td.team .teamname{display:none}.hero h1{font-size:1.9rem}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rule{margin:.45rem 0 0;font-size:.82rem;color:var(--muted)}
+.rule strong{color:var(--ink)}

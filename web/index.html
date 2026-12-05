@@ -15,7 +15,7 @@
 <main id="home">
   <section class="hero">
     <h1>Prove your <em>ball knowledge</em>.</h1>
-    <p>Pick a quiz. Play <strong>Crunchtime</strong> against the clock, or <strong>Shootaround</strong> with no clock and see how long it takes you.</p>
+    <p>Type a <strong>full name or last name</strong>. Pick a quiz. Play <strong>Crunchtime</strong> against the clock, or <strong>Shootaround</strong> with no clock and see how long it takes you.</p>
   </section>
   <div id="quizList"></div>
   <section class="tester">
@@ -49,9 +49,10 @@
 
   <div class="controls">
     <button id="startBtn">Tip off</button>
-    <input id="guess" autocomplete="off" spellcheck="false" placeholder="Type a player: full name, last name or nickname" disabled aria-label="Your answer">
+    <input id="guess" autocomplete="off" spellcheck="false" placeholder="Full name or last name" disabled aria-label="Your answer">
     <button id="giveUp" class="ghost" disabled>Give up</button>
   </div>
+  <p class="rule"><strong>Full name or last name only.</strong> No nicknames or initials. A shared last name (like Malone) counts for every player who has it.</p>
   <p id="feedback" class="feedback" aria-live="polite"></p>
 
   <table class="slots">

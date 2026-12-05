@@ -45,6 +45,13 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 - **AI use and judgment:** Claude Code implemented the features Jackson specified; team colors are approximate brand primaries, to be eyeballed by Jackson.
 - **Decision/next:** Round-2 testing on v0.3.
 
+### 2026-12-05 · Build v0.4 · rule: full name or last name only
+- **Who and work:** Jackson set the answer rule after fan feedback; Claude Code implemented it.
+- **Observation/test:** Fans found it odd that "KD" counted for Kevin Durant and "Steph" for Stephen Curry; it felt like the game was too loose. Jackson wants answers to be a full name or a last name.
+- **Decision/next:** Rule is now **"Full name or last name only."** Nicknames, initials and first names are refused; a shared last name still credits every match; alternate full names (Steph Curry, Akeem Olajuwon) still count. Hint shown on the quiz screen. This reverses the v0.2 choice to refuse "James" alone, since a last name now always counts.
+- **AI use and judgment:** The AI-drafted nickname list (KD, Shaq, The Dream...) was rejected as a product choice, not just for accuracy.
+- **Evidence:** `docs/test-logs/2026-12-05-matching-v0.4.md` (526/526 correct, 0/680 wrong incl. 28 nicknames refused).
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**

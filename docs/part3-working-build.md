@@ -2,7 +2,7 @@
 
 *GainBK · Jackson · Dec 5, 2026 (under 400 words). Check every [bracket] before submitting.*
 
-**Current build.** v0.3, commit `5c526fc`. 10 NBA quizzes across 3 templates. Open `web/index.html`, pick a quiz, choose **Crunchtime** (timed) or **Shootaround** (no clock, time tracked), and type names. A results popup shows score, accuracy, time and personal best. Team abbreviations appear in team colors; career-leader quizzes have a stat column. Refresh: `python scripts/fetch_nba_leaders.py`, then `python scripts/build.py`. Key check: `python scripts/check_keys.py`.
+**Current build.** v0.4. 10 NBA quizzes across 3 templates. Open `web/index.html`, pick a quiz, choose **Crunchtime** (timed) or **Shootaround** (no clock, time tracked), and type a full name or last name. A results popup shows score, accuracy, time and personal best. Team abbreviations appear in team colors; career-leader quizzes have a stat column. Refresh: `python scripts/fetch_nba_leaders.py`, then `python scripts/build.py`. Key check: `python scripts/check_keys.py`.
 
 ## Test plan and results
 
@@ -14,7 +14,7 @@
 
 **What the fans found.**
 1. Typing "Malone" in a quiz with Karl *and* Moses Malone wasn't accepted; only full names worked, so they couldn't get credit for both from the name they typed.
-2. Nicknames felt awkward to use.
+2. Nicknames and initials ("KD", "Steph") being accepted felt wrong; answers should be a real name.
 3. The look was too close to Sporcle, with nothing to set it apart. They *did* like the compact home screen versus Sporcle's long scrolling.
 4. The end of the quiz was missed: no popup, and they didn't realize it had ended.
 
@@ -24,7 +24,7 @@
 
 ## Iteration decisions tied to evidence
 - **Key check → corrected leaders.** *Evidence:* hand check showed active players (LeBron, Durant, Harden) ranked too low. *Decision:* correct from the second source; career-leader keys must come from the refresh script or a hand check, never AI memory. *Consequence:* 16 slots corrected; 100/100 now match and all 10 quizzes show Verified (`docs/test-logs/2026-12-05-key-check-before-fix.md`, `-after-fix.md`).
-- **Fan test → v0.3.** *Evidence:* the four issues above. *Decision:* a shared last name now credits every player with it; results popup; new arena-scoreboard look with team-color chips and a stat column; Crunchtime/Shootaround modes (my idea after watching testers). *Consequence:* commit `5c526fc`; automated matching still 100%/0%.
+- **Fan test → v0.3.** *Evidence:* the four issues above. *Decision:* a shared last name now credits every player with it; results popup; new arena-scoreboard look with team-color chips and a stat column; Crunchtime/Shootaround modes (my idea after watching testers); and a clear rule, **"Full name or last name only"**, with no nicknames or initials (v0.4). *Consequence:* commits `5c526fc` and v0.4; automated matching 100% correct, 0% wrong, with 28 nicknames now refused.
 
 ## Finish plan
 - Run the refresh script on my PC so the stat column fills in from NBA.com (I chose not to fill stats from AI memory).
@@ -40,5 +40,5 @@
 | 0:00–0:06 | Title: "GainBK · Working build and test · Dec 5, 2026" | "GainBK, working build and test update." |
 | 0:06–0:28 | Second-source sheet next to the career points quiz; highlight LeBron, KD, Harden | "I checked every key by hand. 16 of 100 answers were wrong, every one of them in a list the AI drafted from memory: LeBron, Durant and Harden were ranked too low, and the 2002 MVP voting was out of order. After fixing: 100 out of 100." |
 | 0:28–0:50 | Old v0.2 build: typing "malone", nothing happens; end of quiz with no popup | "Then two fans tested it. Typing 'Malone' didn't work when both Karl and Moses were on the list, it looked too much like Sporcle, and they didn't even notice the quiz had ended." |
-| 0:50–1:15 | v0.3: rebounds quiz, type "malone", both fill; team-color chips; finish → results popup; switch Crunchtime/Shootaround | "So here's version 0.3. 'Malone' credits both. Teams show in their colors, there's a results screen, and two modes: Crunchtime against the clock, or Shootaround with no clock that tracks your time." |
+| 0:50–1:15 | v0.3: rebounds quiz, type "malone", both fill; team-color chips; finish → results popup; switch Crunchtime/Shootaround | "So here's the new version. The rule is simple now: full name or last name, no nicknames. 'Malone' credits both. Teams show in their colors, there's a results screen, and two modes: Crunchtime against the clock, or Shootaround with no clock that tracks your time." |
 | 1:15–1:30 | You or the journal | "The decision my next test will drive: whether the new look and modes actually make fans trust and replay GainBK more than Sporcle. That's round two." |

@@ -16,12 +16,15 @@ function correctVariants(name, aliases) {
   return v.concat(aliases);
 }
 // Wrong answers: other real players, first names only, and near-miss namesakes.
-const WRONG = ["Kevin", "Michael", "Chris", "James", "Anthony Davis", "Kevin McHale", "Patrick Ewing",
+// Nicknames, initials and first names must be refused (rule: full name or last name only).
+const NICKNAMES = ["KD", "Steph", "Shaq", "Magic", "MJ", "Kobe", "Dirk", "Giannis", "Luka", "Joker", "CP3", "Melo",
+  "Russ", "The Dream", "Big O", "Mailman", "Hakeem", "Kareem", "LeBron", "King James", "Timmy", "Iggy", "SGA", "Shai", "Dame", "T-Mac", "KG", "Wilt"];
+const WRONG = NICKNAMES.concat(["Kevin", "Michael", "Chris", "Anthony Davis", "Kevin McHale", "Patrick Ewing",
   "Scottie Pippen", "Dennis Rodman", "Charles Barkley", "David Robinson", "Isaiah Thomas", "Karl-Anthony Towns",
   "Stephen Jackson", "Seth Curry", "Dell Curry", "Moses Moody", "Kenyon Martin", "Jason Terry", "Tim Hardaway",
   "Shaun Livingston", "Klay Thompson", "Bron Bron", "Jordan Poole", "DeAndre Jordan", "Jalen Brunson",
-  "Jalen Williams", "Jaylen Brown", "Tyrese Haliburton", "Brook Lopez", "Tony Allen", "Paul George", "Joe Johnson",
-  "Kyle Korver", "Dwight Powell", "Gary Payton II", "Larry Johnson", "Earl Monroe", "Bob Cousy", "x", "", "the"];
+  "Jalen Williams", "Tyrese Haliburton", "Brook Lopez", "Tony Allen", "Paul George", "Joe Johnson",
+  "Kyle Korver", "Dwight Powell", "Gary Payton II", "Larry Johnson", "Earl Monroe", "Bob Cousy", "x", "", "the"]);
 
 let ok = 0, okTotal = 0, bad = 0, badTotal = 0;
 const missed = [], slipped = [];
@@ -34,9 +37,7 @@ for (const q of quizzes) {
       const parts = a.name.split(" ");
       const last = parts[parts.length - 1];
       const hit = M.match(v, answers).includes(a.name);
-      // A bare last name is refused on purpose only when it is also a common first name (e.g. "James").
-      const lastNameClash = v.trim().toLowerCase() === last.toLowerCase() &&
-        ["james", "thomas", "paul", "johnson"].includes(last.toLowerCase());
+      const lastNameClash = false;
       if (hit || lastNameClash) ok++; else missed.push(`${q.id}: "${v}" for ${a.name}`);
     }
   }
@@ -54,7 +55,7 @@ for (const q of quizzes) {
   const byLast = {};
   names.forEach(n => { const l = n.split(" ").slice(-1)[0]; (byLast[l] = byLast[l] || []).push(n); });
   for (const [l, group] of Object.entries(byLast)) {
-    if (group.length < 2 || ["James", "Thomas", "Paul", "Johnson"].includes(l)) continue;
+    if (group.length < 2) continue;
     sharedTotal++;
     const hit = M.match(l, q.slots.map(s => s.answer));
     if (group.every(n => hit.includes(n))) shared++; else missed.push(`${q.id}: "${l}" should credit ${group.join(" and ")}`);

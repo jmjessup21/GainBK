@@ -1,201 +1,23 @@
 {
-  "_note": "Nicknames and alternate spellings. First draft by Claude (AI) on 2026-12-04; review every entry and add misses found in testing.",
+  "_note": "Alternate FULL names only (rule: full name or last name; no nicknames, initials or first names). Accents, apostrophes, hyphens and case are handled by the matcher, so 'Jokic' and 'Shaquille ONeal' need no entry. Revised 2026-12-05 after fan feedback.",
   "Magic Johnson": [
-    "Magic",
     "Earvin Johnson",
     "Earvin Magic Johnson"
   ],
   "Kareem Abdul-Jabbar": [
-    "Kareem",
-    "Abdul-Jabbar",
     "Lew Alcindor"
   ],
-  "Larry Bird": [
-    "Bird"
-  ],
-  "Moses Malone": [],
-  "Karl Malone": [
-    "The Mailman",
-    "Mailman"
-  ],
-  "James Worthy": [
-    "Big Game James"
-  ],
-  "Joe Dumars": [],
-  "Isiah Thomas": [],
-  "Cedric Maxwell": [
-    "Cornbread Maxwell",
-    "Cornbread"
-  ],
-  "Michael Jordan": [
-    "MJ",
-    "Jordan"
-  ],
   "Hakeem Olajuwon": [
-    "Hakeem",
-    "Akeem Olajuwon",
-    "The Dream",
-    "Dream"
-  ],
-  "Tim Duncan": [
-    "Timmy",
-    "The Big Fundamental"
-  ],
-  "Shaquille O'Neal": [
-    "Shaq",
-    "Shaquille ONeal",
-    "Shaquille Oneal"
-  ],
-  "Chauncey Billups": [
-    "Mr Big Shot"
+    "Akeem Olajuwon"
   ],
   "Dwyane Wade": [
-    "D-Wade",
-    "Dwayne Wade",
-    "Flash"
-  ],
-  "Tony Parker": [],
-  "Paul Pierce": [
-    "The Truth"
-  ],
-  "Kobe Bryant": [
-    "Kobe",
-    "Black Mamba"
-  ],
-  "Dirk Nowitzki": [
-    "Dirk"
-  ],
-  "LeBron James": [
-    "LeBron",
-    "Lebron",
-    "King James",
-    "Bron",
-    "LBJ"
-  ],
-  "Kawhi Leonard": [
-    "Kawhi",
-    "The Klaw"
-  ],
-  "Andre Iguodala": [
-    "Iggy"
-  ],
-  "Kevin Durant": [
-    "KD",
-    "Durant"
+    "Dwayne Wade"
   ],
   "Stephen Curry": [
-    "Steph Curry",
-    "Steph",
-    "Curry"
+    "Steph Curry"
   ],
-  "Giannis Antetokounmpo": [
-    "Giannis",
-    "Greek Freak"
+  "Tim Duncan": [
+    "Timothy Duncan"
   ],
-  "Nikola Jokić": [
-    "Jokic",
-    "Joker",
-    "Nikola Jokic"
-  ],
-  "Joel Embiid": [
-    "Embiid",
-    "Jojo"
-  ],
-  "Jayson Tatum": [
-    "Tatum"
-  ],
-  "Shai Gilgeous-Alexander": [
-    "SGA",
-    "Shai",
-    "Gilgeous Alexander"
-  ],
-  "Donovan Mitchell": [
-    "Spida"
-  ],
-  "Domantas Sabonis": [
-    "Sabonis",
-    "Domas"
-  ],
-  "Luka Dončić": [
-    "Luka",
-    "Luka Doncic",
-    "Doncic"
-  ],
-  "Jimmy Butler": [
-    "Jimmy Buckets"
-  ],
-  "Russell Westbrook": [
-    "Russ",
-    "Westbrook"
-  ],
-  "Chris Paul": [
-    "CP3"
-  ],
-  "Draymond Green": [
-    "Draymond"
-  ],
-  "Damian Lillard": [
-    "Dame",
-    "Dame Lillard"
-  ],
-  "James Harden": [
-    "The Beard",
-    "Harden"
-  ],
-  "Kyle Lowry": [],
-  "Jason Kidd": [
-    "J-Kidd"
-  ],
-  "Tracy McGrady": [
-    "T-Mac",
-    "TMac"
-  ],
-  "John Stockton": [],
-  "Steve Nash": [
-    "Nash"
-  ],
-  "Mark Jackson": [],
-  "Oscar Robertson": [
-    "The Big O",
-    "Big O"
-  ],
-  "Wilt Chamberlain": [
-    "Wilt",
-    "Wilt the Stilt"
-  ],
-  "Bill Russell": [],
-  "Elvin Hayes": [
-    "The Big E"
-  ],
-  "Robert Parish": [
-    "The Chief"
-  ],
-  "Kevin Garnett": [
-    "KG",
-    "Big Ticket"
-  ],
-  "Dwight Howard": [
-    "Superman"
-  ],
-  "Carmelo Anthony": [
-    "Melo",
-    "Carmelo"
-  ],
-  "Jaylen Brown": [],
-  "Chris Webber": [
-    "C-Webb",
-    "CWebb"
-  ],
-  "Gary Payton": [
-    "The Glove"
-  ],
-  "Ben Wallace": [
-    "Big Ben"
-  ],
-  "Allen Iverson": [
-    "AI",
-    "The Answer",
-    "Iverson"
-  ],
-  "Kevin Love": []
+  "Isiah Thomas": []
 }
