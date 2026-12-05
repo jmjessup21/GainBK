@@ -21,16 +21,15 @@
     return parts.length > 1 ? parts[parts.length - 1] : "";
   }
 
-  function acceptedForms(answer, allAnswers) {
+  // A shared last name is accepted and credits every answer that has it: in a quiz
+  // with Karl and Moses Malone, typing "Malone" fills both (fan feedback, Dec 5).
+  function acceptedForms(answer) {
     const forms = new Set([normalize(answer.name)]);
     // "Jaren Jackson Jr." also accepts "Jaren Jackson" (suffix dropped on the answer side only).
     forms.add(normalize(answer.name.replace(/\s+(Jr|Sr)\.?$/i, "")));
     (answer.aliases || []).forEach(a => forms.add(normalize(a)));
     const last = normalize(lastToken(answer.name));
-    if (last && answer.allowLastName !== false && !AMBIGUOUS_LAST.has(last)) {
-      const clash = allAnswers.some(o => o.name !== answer.name && normalize(lastToken(o.name)) === last);
-      if (!clash) forms.add(last);
-    }
+    if (last && answer.allowLastName !== false && !AMBIGUOUS_LAST.has(last)) forms.add(last);
     forms.delete("");
     return forms;
   }
@@ -42,7 +41,7 @@
     const unique = [];
     const seen = new Set();
     answers.forEach(a => { if (!seen.has(a.name)) { seen.add(a.name); unique.push(a); } });
-    return unique.filter(a => acceptedForms(a, unique).has(g)).map(a => a.name);
+    return unique.filter(a => acceptedForms(a).has(g)).map(a => a.name);
   }
 
   const api = { normalize, acceptedForms, match };

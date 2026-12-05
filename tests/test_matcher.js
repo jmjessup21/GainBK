@@ -34,11 +34,9 @@ for (const q of quizzes) {
       const parts = a.name.split(" ");
       const last = parts[parts.length - 1];
       const hit = M.match(v, answers).includes(a.name);
-      // A bare last name may be refused on purpose when two answers share it.
-      // or when the last name is also a common first name (e.g. "James").
+      // A bare last name is refused on purpose only when it is also a common first name (e.g. "James").
       const lastNameClash = v.trim().toLowerCase() === last.toLowerCase() &&
-        (answers.some(o => o.name !== a.name && o.name.split(" ").slice(-1)[0] === last) ||
-         ["james", "thomas", "paul", "johnson"].includes(last.toLowerCase()));
+        ["james", "thomas", "paul", "johnson"].includes(last.toLowerCase());
       if (hit || lastNameClash) ok++; else missed.push(`${q.id}: "${v}" for ${a.name}`);
     }
   }
@@ -49,8 +47,22 @@ for (const q of quizzes) {
     if (hit.length) { bad++; slipped.push(`${q.id}: "${w}" accepted as ${hit.join(", ")}`); }
   }
 }
+// Shared last names must credit every player who has it.
+let shared = 0, sharedTotal = 0;
+for (const q of quizzes) {
+  const names = [...new Set(q.slots.map(s => s.answer.name))];
+  const byLast = {};
+  names.forEach(n => { const l = n.split(" ").slice(-1)[0]; (byLast[l] = byLast[l] || []).push(n); });
+  for (const [l, group] of Object.entries(byLast)) {
+    if (group.length < 2 || ["James", "Thomas", "Paul", "Johnson"].includes(l)) continue;
+    sharedTotal++;
+    const hit = M.match(l, q.slots.map(s => s.answer));
+    if (group.every(n => hit.includes(n))) shared++; else missed.push(`${q.id}: "${l}" should credit ${group.join(" and ")}`);
+  }
+}
 const pct = (a, b) => (100 * a / b).toFixed(1) + "%";
 console.log(`Correct answers accepted: ${ok}/${okTotal} (${pct(ok, okTotal)})  target >= 95%`);
+console.log(`Shared last names credit all players: ${shared}/${sharedTotal}`);
 console.log(`Wrong answers accepted:   ${bad}/${badTotal} (${pct(bad, badTotal)})  target < 1%`);
 if (missed.length) console.log("\nCorrect answers NOT accepted:\n  " + missed.join("\n  "));
 if (slipped.length) console.log("\nWrong answers accepted:\n  " + slipped.join("\n  "));

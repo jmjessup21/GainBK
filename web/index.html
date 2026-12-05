@@ -8,57 +8,84 @@
 </head>
 <body>
 <header class="top">
-  <a href="#" class="brand" id="homeLink">Gain<span>BK</span></a>
-  <p class="tag">Sports quizzes built from versioned data. Every quiz shows its source and as-of date.</p>
+  <a href="#" class="brand" id="homeLink" aria-label="GainBK home"><span class="ball" aria-hidden="true"></span>Gain<b>BK</b></a>
+  <p class="tag">Ball knowledge, kept current. Every quiz shows its source and as-of date.</p>
 </header>
 
 <main id="home">
-  <section class="intro">
-    <h1>Prove your ball knowledge.</h1>
-    <p>Type names into the box. Correct answers fill in automatically. Nicknames and last names work.</p>
+  <section class="hero">
+    <h1>Prove your <em>ball knowledge</em>.</h1>
+    <p>Pick a quiz. Play <strong>Crunchtime</strong> against the clock, or <strong>Shootaround</strong> with no clock and see how long it takes you.</p>
   </section>
   <div id="quizList"></div>
   <section class="tester">
     <h2>Test log</h2>
-    <p>Each finished quiz saves an anonymous record on this device only (score, time, guesses that were not accepted). No names are stored.</p>
+    <p>Each finished quiz saves an anonymous record on this device only (mode, score, time, guesses that were not accepted). No names are stored.</p>
     <div class="row">
-      <button id="exportLog">Download test log (CSV)</button>
+      <button id="exportLog" class="ghost">Download test log (CSV)</button>
       <button id="clearLog" class="ghost">Clear log</button>
-      <span id="logCount"></span>
+      <span id="logCount" class="muted"></span>
     </div>
   </section>
 </main>
 
 <main id="quiz" hidden>
-  <div class="quizhead">
-    <div>
+  <section class="board">
+    <div class="board-title">
       <p class="crumbs" id="qMeta"></p>
       <h1 id="qTitle"></h1>
       <p id="qPrompt" class="prompt"></p>
     </div>
-    <div class="scorebox">
-      <div><span id="qScore">0</span>/<span id="qTotal">0</span></div>
-      <div class="timer" id="qTimer">0:00</div>
+    <div class="scoreboard" role="group" aria-label="Scoreboard">
+      <div class="cell"><span class="lbl">Score</span><span class="led"><span id="qScore">0</span><small>/<span id="qTotal">0</span></small></span></div>
+      <div class="cell"><span class="lbl" id="clockLabel">Clock</span><span class="led" id="qTimer">0:00</span></div>
     </div>
+  </section>
+
+  <div class="modes" role="radiogroup" aria-label="Mode">
+    <button class="mode active" data-mode="crunchtime" role="radio" aria-checked="true"><strong>Crunchtime</strong><span id="crunchLen">Beat the clock</span></button>
+    <button class="mode" data-mode="shootaround" role="radio" aria-checked="false"><strong>Shootaround</strong><span>No clock. We track your time.</span></button>
   </div>
+
   <div class="controls">
-    <button id="startBtn">Start quiz</button>
-    <input id="guess" autocomplete="off" spellcheck="false" placeholder="Type a player..." disabled aria-label="Your answer">
+    <button id="startBtn">Tip off</button>
+    <input id="guess" autocomplete="off" spellcheck="false" placeholder="Type a player: full name, last name or nickname" disabled aria-label="Your answer">
     <button id="giveUp" class="ghost" disabled>Give up</button>
   </div>
   <p id="feedback" class="feedback" aria-live="polite"></p>
+
   <table class="slots">
-    <thead><tr><th id="labelHead">#</th><th>Team</th><th>Answer</th></tr></thead>
+    <thead><tr><th id="labelHead">#</th><th id="statHead" hidden>Stat</th><th>Team</th><th>Player</th></tr></thead>
     <tbody id="slotBody"></tbody>
   </table>
   <div id="draftNote" class="draft" hidden>Draft key: this quiz has not yet been checked against a second source.</div>
   <footer class="source" id="qSource"></footer>
 </main>
 
+<div id="results" class="overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="rHead">
+    <p class="crumbs" id="rMode"></p>
+    <h2 id="rHead">Final</h2>
+    <div class="final"><span id="rScore">0</span><small>/<span id="rTotal">0</span></small></div>
+    <p id="rLine" class="rline"></p>
+    <dl class="stats">
+      <div><dt>Accuracy</dt><dd id="rPct"></dd></div>
+      <div><dt>Time</dt><dd id="rTime"></dd></div>
+      <div><dt>Personal best</dt><dd id="rBest"></dd></div>
+    </dl>
+    <div class="row center">
+      <button id="rReview">See the full key</button>
+      <button id="rAgain" class="ghost">Play again</button>
+      <button id="rHome" class="ghost">All quizzes</button>
+    </div>
+  </div>
+</div>
+
 <footer class="site">
   <p>GainBK prototype · <span id="buildStamp"></span> · Not affiliated with the NBA or NFL. No logos or player photos.</p>
 </footer>
 <script src="matcher.js"></script>
+<script src="teams.js"></script>
 <script src="quizzes.js"></script>
 <script src="app.js"></script>
 </body>
