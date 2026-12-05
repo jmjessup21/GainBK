@@ -75,6 +75,8 @@ The first fan round favored the compact home screen. The tester guide also asks 
 
 1. **Matching rules, v0.1 → v0.2 (Dec 4).** *Evidence:* first matching test failed the <1% wrong-answer target (1.7%) and rejected hyphen variants. *Decision:* change normalization, keep suffixes, refuse ambiguous last names, remove a wrong AI alias. *Consequence:* 0% wrong accepted, 100% correct accepted on the automated set; the AI alias list is now treated as a draft that tests must confirm.
 2. **Check quiz keys and show their provenance (Dec 5).** The first cross-check found 16 wrong slots. Jackson corrected the keys and all 100 slots matched on the next check. Part 4 displays the verification status, date and source before the round. The next tester round will measure whether fans notice them. [Before](test-logs/2026-12-05-key-check-before-fix.md) · [After](test-logs/2026-12-05-key-check-after-fix.md)
+3. **Fan-driven redesign, v0.2 → v0.3 (Dec 5).** *Evidence:* in round 1, 2 fans couldn't get credit for "Malone" when both Karl and Moses were answers, found the look too Sporcle-like, and didn't notice the quiz had ended. *Decision:* a shared last name credits every match, results popup, arena look with team-color chips, stat column, Crunchtime/Shootaround modes. *Consequence:* commit `5c526fc`; matching test still 100%/0%.
+4. **Answer rule: full name or last name only (Dec 5).** *Evidence:* fans found nickname and initial answers (KD, Steph) odd. *Decision:* refuse nicknames, initials and first names; a last name always counts; the hint sits on the quiz screen. *Consequence:* commit `f4b5fb8`; 28 nicknames refused, 526/526 correct accepted, 0/680 wrong ([test log](test-logs/2026-12-05-matching-v0.4.md)).
 
 ## AI log
 
