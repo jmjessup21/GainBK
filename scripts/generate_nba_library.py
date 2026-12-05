@@ -7,11 +7,11 @@ Run on your own computer (NBA.com blocks most cloud servers):
 
 Every generated quiz starts as status "draft". Its second source is a
 Basketball-Reference page that must be checked BY HAND (Sports Reference does
-not allow scraping or AI use of its data). Fill data/second_source/<id>.csv,
-then run: python scripts/check_keys.py --promote && python scripts/build.py
+not allow scraping or AI use of its data). Fill data/second_source/QUIZ-ID.csv,
+then run: python scripts/check_keys.py --promote, then python scripts/build.py
 """
 import csv, json, sys, time, datetime, pathlib
-from nba_api.stats.endpoints import alltimeleadersgrids, playercareerstats, leagueleaders, drafthistory
+from nba_api.stats.endpoints import alltimeleadersgrids, playercareerstats, drafthistory
 
 TODAY = datetime.date.today().isoformat()
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -57,13 +57,16 @@ def save(q, bbr_url):
     print(f"  {q['id']}: {len(q['slots'])} slots")
 
 def fmt(v, col):
-    return f"{v:.1f} {col}" if isinstance(v, float) and v < 1000 else f"{int(v):,} {col}"
+    return f"{int(v):,} {col}"
 
 # ---- 1. Career leaders (regular season + playoffs) ----
 CAREER = {"Regular Season": [("STL", "steals", "stl"), ("BLK", "blocks", "blk"), ("FG3M", "3-pointers made", "fg3"),
-                             ("FTM", "free throws made", "ft"), ("GP", "games played", "g")],
+                             ("FTM", "free throws made", "ft"), ("GP", "games played", "g"),
+                             ("OREB", "offensive rebounds", "orb"), ("DREB", "defensive rebounds", "drb"),
+                             ("FGM", "field goals made", "fg"), ("TOV", "turnovers", "tov"), ("PF", "personal fouls", "pf")],
           "Playoffs": [("PTS", "points", "pts"), ("AST", "assists", "ast"), ("REB", "rebounds", "trb"),
-                       ("STL", "steals", "stl"), ("BLK", "blocks", "blk"), ("FG3M", "3-pointers made", "fg3")]}
+                       ("STL", "steals", "stl"), ("BLK", "blocks", "blk"), ("FG3M", "3-pointers made", "fg3"),
+                       ("GP", "games played", "g"), ("FTM", "free throws made", "ft")]}
 print("Career leaders")
 for st, cats in CAREER.items():
     d = call(lambda: alltimeleadersgrids.AllTimeLeadersGrids(per_mode_simple="Totals", season_type=st, topx=10)).get_dict()
@@ -78,45 +81,12 @@ for st, cats in CAREER.items():
                          "answer": r["PLAYER_NAME"]} for i, r in enumerate(r10)]},
              f"{BBR}/leaders/{bkey}_career{'_p' if po else ''}.html")
 
-# ---- 2. Season stat champions by decade ----
-def season_str(end_year): return f"{end_year-1}-{str(end_year)[2:]}"
-LEADER = {}
-def season_leader(end_year, cat):
-    key = (end_year, cat)
-    if key not in LEADER:
-        d = call(lambda: leagueleaders.LeagueLeaders(season=season_str(end_year), per_mode48="PerGame",
-                 stat_category_abbreviation=cat, season_type_all_star="Regular Season", scope="S")).get_dict()
-        r = rows(d, "LeagueLeaders")
-        LEADER[key] = r
-    return LEADER[key]
+# (Season stat champions were dropped: NBA.com retired the LeagueLeaders endpoint on Dec 5, 2026,
+#  and rebuilding leaders from LeagueDashPlayerStats would need each era's qualifying rules.)
 
 DECADES = [(1980, 1989, "1980s"), (1990, 1999, "1990s"), (2000, 2009, "2000s"), (2010, 2019, "2010s"), (2020, 2026, "2020s")]
-CHAMPS = [("PTS", "scoring", "PPG", "pts_per_g"), ("AST", "assists", "APG", "ast_per_g"),
-          ("REB", "rebounding", "RPG", "trb_per_g"), ("BLK", "blocks", "BPG", "blk_per_g")]
-print("Season champions")
-for cat, word, unit, bkey in CHAMPS:
-    for a, b, label in DECADES:
-        slots = []
-        for y in range(a, b + 1):
-            top = season_leader(y, cat)[0]
-            slots.append({"label": season_str(y), "team": top["TEAM"], "stat": f"{top[cat]:.1f} {unit}", "answer": top["PLAYER"]})
-        save({"id": f"nba-{word}-champs-{label}", "template": "champions",
-              "title": f"NBA {word} champions of the {label}",
-              "prompt": f"Name the NBA's per-game {word} leader each season. Each blank shows the season and the player's team.",
-              "timeLimitSec": 240, "slots": slots}, f"{BBR}/leaders/{bkey}_yearly.html")
 
-# ---- 3. 2025-26 season top 10s ----
-print("2025-26 season top 10s")
-for cat, word, unit in [("PTS", "points", "PPG"), ("AST", "assists", "APG"), ("REB", "rebounds", "RPG"), ("FG3M", "3-pointers made", "3PM")]:
-    r10 = season_leader(2026, cat)[:10]
-    save({"id": f"nba-2025-26-{cat.lower()}-leaders", "template": "career-leaders",
-          "title": f"2025-26 NBA {word} per game: top 10",
-          "prompt": f"Name the top 10 in {word} per game in the 2025-26 regular season. Each blank shows the player's team.",
-          "timeLimitSec": 180,
-          "slots": [{"label": f"#{i+1}", "team": r["TEAM"], "stat": f"{r[cat]:.1f} {unit}", "answer": r["PLAYER"]} for i, r in enumerate(r10)]},
-         f"{BBR}/leagues/NBA_2026_per_game.html")
-
-# ---- 4. No. 1 draft picks by decade ----
+# ---- 2. No. 1 draft picks by decade ----
 print("No. 1 picks")
 picks = rows(call(lambda: drafthistory.DraftHistory(league_id="00", overall_pick_nullable=1)).get_dict(), "DraftHistory")
 by_year = {int(p["SEASON"]): p for p in picks}
@@ -127,6 +97,18 @@ for a, b, label in DECADES:
           "title": f"No. 1 NBA draft picks of the {label}",
           "prompt": "Name the first overall pick in each NBA draft. Each blank shows the year and the team that picked.",
           "timeLimitSec": 240, "slots": slots}, f"{BBR}/draft/")
+
+# ---- 3. Top 10 picks of each recent draft ----
+print("Draft top 10s")
+for y in range(2010, 2027):
+    d = rows(call(lambda: drafthistory.DraftHistory(league_id="00", season_year_nullable=str(y))).get_dict(), "DraftHistory")
+    top = sorted([p for p in d if int(p["OVERALL_PICK"]) in range(1, 11)], key=lambda p: int(p["OVERALL_PICK"]))
+    save({"id": f"nba-draft-{y}-top10", "template": "champions",
+          "title": f"{y} NBA draft: top 10 picks",
+          "prompt": f"Name the top 10 picks of the {y} NBA draft. Each blank shows the pick number and the team that made it.",
+          "timeLimitSec": 180,
+          "slots": [{"label": f"#{p['OVERALL_PICK']}", "team": p["TEAM_ABBREVIATION"], "answer": p["PLAYER_NAME"]} for p in top]},
+         f"{BBR}/draft/NBA_{y}.html")
 
 print(f"\nDone: wrote quizzes to {QDIR} and blank Basketball-Reference sheets to {SDIR}")
 if log: print("Notes:", *log, sep="\n  ")

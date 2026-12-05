@@ -14,7 +14,7 @@ for f in sorted((ROOT / "data" / "quizzes").glob("*.json")):
 # Library categories (used by the home-screen filters), derived from the quiz id.
 CATEGORIES = [("nba-finals-mvp-", "Finals MVPs"), ("nba-mvp-voting-", "MVP voting"), ("nba-career-", "Career leaders"),
               ("nba-playoff-", "Playoff leaders"), ("nba-2025-26-", "Season leaders"), ("-champs-", "Stat champions"),
-              ("nba-no1-picks-", "No. 1 picks")]
+              ("nba-no1-picks-", "No. 1 picks"), ("nba-draft-", "Draft classes")]
 for q in quizzes:
     q.setdefault("category", next((c for k, c in CATEGORIES if k in q["id"]), q["template"]))
 order = [c for _, c in CATEGORIES]

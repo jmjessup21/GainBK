@@ -110,7 +110,7 @@
     $("qMeta").textContent = quiz.league + " / " + (quiz.category || TEMPLATE_NAMES[quiz.template] || quiz.template);
     $("qTitle").textContent = quiz.title;
     $("qPrompt").textContent = quiz.prompt;
-    $("labelHead").textContent = quiz.id.includes("no1-picks") ? "Draft" : quiz.template === "champions" ? "Season" : "Rank";
+    $("labelHead").textContent = quiz.id.includes("no1-picks") ? "Draft" : quiz.id.includes("nba-draft-") ? "Pick" : quiz.template === "champions" ? "Season" : "Rank";
     $("statHead").hidden = !hasStats(quiz);
     $("qTotal").textContent = quiz.slots.length;
     $("crunchLen").textContent = fmt(quiz.timeLimitSec) + " on the clock";
