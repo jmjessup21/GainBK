@@ -68,6 +68,9 @@ The first fan round favored the compact home screen. The tester guide also asks 
 - **AI use and judgment:** Keys come only from NBA.com data, not AI memory. Basketball-Reference is checked by hand only (its terms bar scraping and AI use), so the 40 new quizzes show "Draft key" until Jackson fills `data/second_source/`.
 - **Decision/next:** Hand-check the new quizzes in batches; NBA.com lists LeBron's teams as CLE/MIA/LAL/PHI, so confirm PHI.
 
+### 2026-12-05 · Live site back to the 10 verified quizzes
+- **Decision:** Jackson reverted the live site and main to the 10 verified quizzes so the 40 new draft quizzes can be hand-checked off the live site first. The 50-quiz library stays on branch `expand-library` (not deployed). Matcher suffix fix and cache-busting kept.
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
