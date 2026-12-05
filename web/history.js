@@ -9,11 +9,11 @@
   ];
   const questions = [
     { id: "bridge", prompt: "Which franchise won the titles between Chicago’s two three-peats?", accepted: ["Houston", "Rockets", "Houston Rockets"], answer: "Houston Rockets" },
-    { id: "sequence", prompt: "Which sequence is in order, earliest to latest?", options: [
-      ["a", "Houston repeats → Chicago’s first three-peat → Chicago’s second three-peat"],
-      ["b", "Chicago’s first three-peat → Houston repeats → Chicago’s second three-peat"],
-      ["c", "Chicago’s first three-peat → Chicago’s second three-peat → Houston repeats"]
-    ], accepted: ["b"], answer: "Chicago’s first three-peat → Houston repeats → Chicago’s second three-peat" },
+    { id: "sequence", prompt: "Which set of Finals years was won entirely by the same franchise?", options: [
+      ["a", "1991, 1994, and 1997"],
+      ["b", "1991, 1993, and 1997"],
+      ["c", "1993, 1995, and 1998"]
+    ], accepted: ["b"], answer: "1991, 1993, and 1997 (Chicago won all three)" },
     { id: "bookends", prompt: "Detroit opened the decade with a title. Which franchise closed it with one?", accepted: ["San Antonio", "Spurs", "San Antonio Spurs"], answer: "San Antonio Spurs" }
   ];
   const norm = value => String(value || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -73,7 +73,7 @@
       $("historyCheck").disabled = false;
     }
     function finish(id, found) {
-      if (id !== pilot) return;
+      if (id !== pilot) return false;
       panel.hidden = false;
       open.hidden = false;
       lesson(found).forEach(beat => {
@@ -82,6 +82,7 @@
         add(li, "p", beat.text);
       });
       $("historySource").href = source;
+      return true;
     }
     return { reset, finish };
   }

@@ -101,6 +101,8 @@
   const historyPilot = window.GainBKHistory.bind(document);
   function openQuiz(id) {
     historyPilot.reset();
+    $("answerBoard").hidden = false;
+    $("historyReveal").hidden = false;
     quiz = Q.find(q => q.id === id);
     if (!quiz) return showHome();
     stop();
@@ -218,7 +220,9 @@
     $("guessRule").hidden = true;
     $("startBtn").textContent = "Play again";
     $("boardHeading").textContent = "Answer key";
-    renderSlots(true);
+    const isHistoryRound = historyPilot.finish(quiz.id, found);
+    $("answerBoard").hidden = isHistoryRound;
+    if (!isHistoryRound) renderSlots(true);
     setFeedback(`Final score: ${sc} of ${total}. ✓ Found · × Missed`);
     const prev = bestFor(quiz.id, mode);
     const newBest = saveBest(quiz.id, mode, { score: sc, seconds: elapsed });
@@ -226,7 +230,6 @@
     log.push({ timestamp: new Date().toISOString(), quiz: quiz.id, mode, asOf: quiz.asOf, build,
       score: sc, total, seconds: elapsed, ended: reason, notAccepted: rejected.join(" | ") });
     save(LOG_KEY, log);
-    historyPilot.finish(quiz.id, found);
     showResults(reason, sc, total, prev, newBest);
   }
   function showResults(reason, sc, total, prev, newBest) {
@@ -242,10 +245,15 @@
     $("rBest").textContent = newBest ? (prev ? "New best!" : "First run") : `${prev.score}/${total} in ${fmt(prev.seconds)}`;
     $("results").hidden = false;
     $("results").showModal();
-    $("rReview").focus();
+    ($("rHistory").hidden ? $("rReview") : $("rHistory")).focus();
   }
   function review() {
     closeResults();
+    if ($("answerBoard").hidden) {
+      renderSlots(true);
+      $("answerBoard").hidden = false;
+      $("historyReveal").hidden = true;
+    }
     $("boardHeading").focus({ preventScroll: true });
     $("boardHeading").scrollIntoView({ block: "start" });
   }
@@ -285,13 +293,18 @@
   };
   $("guess").addEventListener("input", onInput);
   $("guess").addEventListener("keydown", onKey);
-  $("rHistory").onclick = () => {
+  function openHistory() {
     closeResults();
     $("historyHeading").focus({ preventScroll: true });
     $("historyHeading").scrollIntoView({ block: "start" });
-  };
+  }
+  $("rHistory").onclick = openHistory;
+  $("historyReveal").onclick = review;
   $("rReview").onclick = review;
-  $("results").addEventListener("cancel", e => { e.preventDefault(); review(); });
+  $("results").addEventListener("cancel", e => {
+    e.preventDefault();
+    if ($("rHistory").hidden) review(); else openHistory();
+  });
   $("rAgain").onclick = () => { openQuiz(quiz.id); start(); };
   $("rHome").onclick = () => showHome("librarySection");
   $("exportLog").onclick = exportLog;

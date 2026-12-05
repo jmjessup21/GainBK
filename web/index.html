@@ -117,9 +117,10 @@
       <button class="game-action" id="historyCheck" type="submit">Check the connections</button>
       <p id="historyResult" role="status" aria-atomic="true"></p>
     </form>
+    <button type="button" class="game-link" id="historyReveal" aria-controls="answerBoard">See the full quiz key</button>
   </section>
 
-  <section class="answer-section" aria-labelledby="boardHeading">
+  <section class="answer-section" id="answerBoard" aria-labelledby="boardHeading">
     <h2 id="boardHeading" tabindex="-1">Answer board</h2>
     <table class="slots" aria-labelledby="boardHeading">
       <thead><tr><th scope="col" id="labelHead">Rank</th><th scope="col" id="statHead" hidden>Stat</th><th scope="col">Team</th><th scope="col">Player</th></tr></thead>
@@ -159,7 +160,7 @@
 <script src="teams.js"></script>
 <script src="quizzes.js?v=2026-12-05T1621"></script>
 <script src="home.js"></script>
-<script src="history.js"></script>
-<script src="app.js?v=history-pilot"></script>
+<script src="history.js?v=2"></script>
+<script src="app.js?v=history-pilot-2"></script>
 </body>
 </html>

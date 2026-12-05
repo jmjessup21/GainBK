@@ -18,7 +18,7 @@ The [Part 4 design in Figma](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC
 
 ## History lesson pilot
 
-Finish the 1990s Finals MVP quiz in either mode to open **History lesson & challenge**. Try three questions about the chronology and team connections before opening the optional lesson. The lesson leads with the story beats that include names missed in the round, and links to the league's Finals MVP history. The answer check is untimed and separate from the arcade score. It neither schedules review nor stores practice answers. It is immediate practice, not a long-term retention measure.
+Finish the 1990s Finals MVP quiz in either mode to open **History lesson & challenge**. Try three questions about the chronology and team connections before opening the optional lesson. The lesson leads with the story beats that include names missed in the round, and links to the league's Finals MVP history. The full quiz key stays hidden until you choose to reveal it. The answer check is untimed and separate from the arcade score. It neither schedules review nor stores practice answers. It is immediate practice, not a long-term retention measure.
 
 Run `node tests/test_history.js` for question grading and missed-topic ordering checks.
 
