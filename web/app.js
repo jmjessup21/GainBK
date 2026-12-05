@@ -169,7 +169,7 @@
   function showResults(reason, sc, total, prev, newBest) {
     const pct = Math.round(100 * sc / total);
     $("rMode").textContent = MODE_NAMES[mode] + " · " + quiz.title;
-    $("rHead").textContent = reason === "complete" ? "Perfect game!" : reason === "time" ? "Final buzzer" : "Final";
+    $("rHead").textContent = reason === "complete" ? "Shot lights out!" : reason === "time" ? "Final buzzer" : "Final";
     $("rScore").textContent = sc; $("rTotal").textContent = total;
     $("rLine").textContent = pct === 100 ? "Every answer. That's real ball knowledge." :
       pct >= 70 ? "Strong showing. Check the key for the ones you missed." :
