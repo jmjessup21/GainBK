@@ -43,13 +43,15 @@ for stat, (rs_name, col) in STATS.items():
     q = json.loads(path.read_text(encoding="utf-8"))
     old = [s["answer"] for s in q["slots"]]
     q["slots"] = [{"label": f"#{i+1}", "team": teams_for(r["PLAYER_ID"]),
-                   "detail": f"{int(r[col]):,} {col}", "answer": r["PLAYER_NAME"]} for i, r in enumerate(rows)]
+                   "stat": f"{int(r[col]):,} {col}", "answer": r["PLAYER_NAME"]} for i, r in enumerate(rows)]
     q["asOf"] = TODAY
     q["source"] = {"name": "NBA.com stats via nba_api (AllTimeLeadersGrids)", "url": "https://github.com/swar/nba_api"}
     new = [s["answer"] for s in q["slots"]]
+    if old != new:
+        q["status"] = "draft"  # key changed: must pass check_keys.py again before it shows Verified
     path.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     changes = [(i + 1, o, n) for i, (o, n) in enumerate(zip(old, new)) if o != n]
     print(f"{stat}: {len(changes)} slot(s) changed vs previous key")
     for rank, o, n in changes:
         print(f"   #{rank}: {o} -> {n}")
-print("Done. Now run: python scripts/build.py")
+print("Done. Now run: python scripts/check_keys.py --promote && python scripts/build.py")

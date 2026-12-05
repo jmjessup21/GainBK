@@ -24,6 +24,7 @@ window.GAINBK_TEAMS = {
   MIN: { name: "Minnesota Timberwolves", color: "#0C2340" , border: "#78BE20"},
   NJN: { name: "New Jersey Nets", color: "#002A60" },
   NOH: { name: "New Orleans Hornets", color: "#00778B" },
+  NOK: { name: "New Orleans/Oklahoma City Hornets", color: "#00778B" },
   NOP: { name: "New Orleans Pelicans", color: "#0C2340", border: "#C8102E" },
   NYK: { name: "New York Knicks", color: "#006BB6", border: "#F58426" },
   OKC: { name: "Oklahoma City Thunder", color: "#007AC1" },
