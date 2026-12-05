@@ -29,7 +29,7 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 
 ### 2026-12-05 · Key check (hand) · second source
 - **Who and work:** Jackson hand-checked every quiz key against its second source.
-- **Observation/test:** Career-leader keys were stale/wrong: LeBron James, Kevin Durant and James Harden ranked lower than their real positions on several all-time lists. Jackson fact-checked, corrected the second-source files and matched the rest. [List exact slots changed.]
+- **Observation/test:** Career-leader keys were stale/wrong: LeBron James, Kevin Durant and James Harden ranked lower than their real positions on several all-time lists. Jackson fact-checked and filled the second-source files. `check_keys.py` then found **16/100 slots wrong**: career points 6 (Durant should be #5, Harden #9, Carmelo out), career assists 6 (LeBron #3, Westbrook #5), 2002 MVP voting 4 (Payton #6, Iverson #9, Pierce out). The AI-drafted 2016 and 2023 MVP keys were correct. Keys corrected; re-check 100/100; all 10 quizzes promoted to Verified. Evidence: `docs/test-logs/2026-12-05-key-check-before-fix.md`, `-after-fix.md`.
 - **AI use and judgment:** The career-leader seeds were drafted from AI memory; the hand check rejected them where wrong.
 - **Decision/next:** Career-leader keys must come from the refresh script or a hand check, not AI memory (iteration decision 2).
 
@@ -60,6 +60,8 @@ Team: Jackson (solo: owner, developer, data steward, test lead, documentarian).
 2. *(Pending: from the key cross-check or tester round. Record the real result here; do not invent one.)*
 
 ## AI log
+
+*Key check summary:* of 6 AI-drafted keys, 3 had errors (16 slots); the 4 hand-entered Finals MVP keys had none.
 
 | Date | Phase | Tool | Task and prompt excerpt | Output | Human judgment | Result / evidence |
 |---|---|---|---|---|---|---|

@@ -8,7 +8,7 @@
 
 | Test | Setup | Criterion | Result |
 |---|---|---|---|
-| Key accuracy | I hand-checked every key against a second source | Every key matches before release | Career-leader keys were wrong: LeBron James, Kevin Durant and James Harden were ranked lower than they really are on several all-time lists. I corrected the second-source files and matched the rest. [N] slots changed. |
+| Key accuracy | I hand-checked every key against a second source | Every key matches before release | Career-leader keys were wrong: LeBron James, Kevin Durant and James Harden were ranked lower than they really are on several all-time lists. **16 of 100 slots were wrong** (career points 6, career assists 6, 2002 MVP voting 4), all in keys first drafted from AI memory. After correction: 100/100 match; all 10 quizzes marked Verified. |
 | Fan testing, round 1 | 2 fans played the prototype | 95% correct accepted; trust vs Sporcle | 4 issues (below). [Trust result if you asked.] |
 | Answer matching (automated) | `node tests/test_matcher.js` | ≥95% / <1% | 100% correct, 0% wrong, shared last names 1/1 (v0.3) |
 
@@ -23,11 +23,11 @@
 **Limitations.** Two testers, both people I know. Stale career leaders also show the weakness of AI-drafted data: the seeds came from AI memory, which is why I checked them.
 
 ## Iteration decisions tied to evidence
-- **Key check → corrected leaders.** *Evidence:* hand check showed active players (LeBron, Durant, Harden) ranked too low. *Decision:* correct from the second source; career-leader keys must come from the refresh script or a hand check, never AI memory. *Consequence:* [quizzes marked Verified, commit].
+- **Key check → corrected leaders.** *Evidence:* hand check showed active players (LeBron, Durant, Harden) ranked too low. *Decision:* correct from the second source; career-leader keys must come from the refresh script or a hand check, never AI memory. *Consequence:* 16 slots corrected; 100/100 now match and all 10 quizzes show Verified (`docs/test-logs/2026-12-05-key-check-before-fix.md`, `-after-fix.md`).
 - **Fan test → v0.3.** *Evidence:* the four issues above. *Decision:* a shared last name now credits every player with it; results popup; new arena-scoreboard look with team-color chips and a stat column; Crunchtime/Shootaround modes (my idea after watching testers). *Consequence:* commit `5c526fc`; automated matching still 100%/0%.
 
 ## Finish plan
-- Run the refresh script on my PC so stats fill in; re-run `check_keys.py --promote`.
+- Run the refresh script on my PC so the stat column fills in from NBA.com (I chose not to fill stats from AI memory).
 - Round 2: the same 2 fans plus 3 new ones on v0.3, replaying their round-1 quizzes (learning signal) and rating trust vs Sporcle.
 - Record narration and gather clips for the documentary.
 
@@ -38,7 +38,7 @@
 | Time | On screen | You say |
 |---|---|---|
 | 0:00–0:06 | Title: "GainBK · Working build and test · Dec 5, 2026" | "GainBK, working build and test update." |
-| 0:06–0:28 | Second-source sheet next to the career points quiz; highlight LeBron, KD, Harden | "I checked every key by hand. The career leader lists were off: LeBron, Durant and Harden were ranked lower than they actually are. Those came from AI memory, so I fixed them from the second source." |
+| 0:06–0:28 | Second-source sheet next to the career points quiz; highlight LeBron, KD, Harden | "I checked every key by hand. 16 of 100 answers were wrong, every one of them in a list the AI drafted from memory: LeBron, Durant and Harden were ranked too low, and the 2002 MVP voting was out of order. After fixing: 100 out of 100." |
 | 0:28–0:50 | Old v0.2 build: typing "malone", nothing happens; end of quiz with no popup | "Then two fans tested it. Typing 'Malone' didn't work when both Karl and Moses were on the list, it looked too much like Sporcle, and they didn't even notice the quiz had ended." |
 | 0:50–1:15 | v0.3: rebounds quiz, type "malone", both fill; team-color chips; finish → results popup; switch Crunchtime/Shootaround | "So here's version 0.3. 'Malone' credits both. Teams show in their colors, there's a results screen, and two modes: Crunchtime against the clock, or Shootaround with no clock that tracks your time." |
 | 1:15–1:30 | You or the journal | "The decision my next test will drive: whether the new look and modes actually make fans trust and replay GainBK more than Sporcle. That's round two." |

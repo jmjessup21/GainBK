@@ -6,10 +6,10 @@
   "prompt": "Name the top 10 finishers in MVP voting. Each blank shows the finish and the player's team that season.",
   "timeLimitSec": 180,
   "asOf": "2026-12-04",
-  "status": "draft",
+  "status": "verified",
   "source": {
-    "name": "Hand-entered draft (AI-assisted, unverified)",
-    "url": ""
+    "name": "Hand-entered; corrected by Jackson against the second source on 2026-12-04",
+    "url": "https://www.basketball-reference.com/awards/awards_2002.html"
   },
   "secondSource": {
     "name": "Basketball-Reference awards voting (manual check only)",
@@ -43,28 +43,29 @@
     },
     {
       "label": "#6",
-      "team": "Sacramento Kings",
-      "answer": "Chris Webber"
-    },
-    {
-      "label": "#7",
-      "team": "Dallas Mavericks",
-      "answer": "Dirk Nowitzki"
-    },
-    {
-      "label": "#8",
       "team": "Seattle SuperSonics",
       "answer": "Gary Payton"
     },
     {
+      "label": "#7",
+      "team": "Sacramento Kings",
+      "answer": "Chris Webber"
+    },
+    {
+      "label": "#8",
+      "team": "Dallas Mavericks",
+      "answer": "Dirk Nowitzki"
+    },
+    {
       "label": "#9",
-      "team": "Boston Celtics",
-      "answer": "Paul Pierce"
+      "team": "Philadelphia 76ers",
+      "answer": "Allen Iverson"
     },
     {
       "label": "#10",
       "team": "Detroit Pistons",
       "answer": "Ben Wallace"
     }
-  ]
+  ],
+  "verifiedOn": "2026-12-05"
 }

@@ -6,7 +6,7 @@
   "prompt": "Name the top 10 finishers in MVP voting. Each blank shows the finish and the player's team that season.",
   "timeLimitSec": 180,
   "asOf": "2026-12-04",
-  "status": "draft",
+  "status": "verified",
   "source": {
     "name": "Hand-entered draft (AI-assisted, unverified)",
     "url": ""
@@ -66,5 +66,6 @@
       "team": "Miami Heat",
       "answer": "Jimmy Butler"
     }
-  ]
+  ],
+  "verifiedOn": "2026-12-05"
 }

@@ -6,7 +6,7 @@
   "prompt": "Name the Finals MVP for each champion. Each blank shows the season and champion.",
   "timeLimitSec": 240,
   "asOf": "2026-12-04",
-  "status": "draft",
+  "status": "verified",
   "source": {
     "name": "Hand-entered (concept brief: awards are hand-entered)",
     "url": ""
@@ -66,5 +66,6 @@
       "team": "Los Angeles Lakers",
       "answer": "Kobe Bryant"
     }
-  ]
+  ],
+  "verifiedOn": "2026-12-05"
 }

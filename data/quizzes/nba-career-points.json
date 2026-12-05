@@ -6,10 +6,10 @@
   "prompt": "Name the top 10 in career regular-season points. Each blank shows the player's teams.",
   "timeLimitSec": 180,
   "asOf": "2026-12-04",
-  "status": "draft",
+  "status": "verified",
   "source": {
-    "name": "Draft seed (from memory); replace by running scripts/fetch_nba_leaders.py",
-    "url": "https://github.com/swar/nba_api"
+    "name": "Hand-entered; corrected by Jackson against the second source on 2026-12-04",
+    "url": "https://www.nba.com/stats/alltime-leaders"
   },
   "secondSource": {
     "name": "NBA.com all-time leaders (manual check)",
@@ -38,33 +38,34 @@
     },
     {
       "label": "#5",
-      "team": "CHI/WAS",
-      "answer": "Michael Jordan"
-    },
-    {
-      "label": "#6",
-      "team": "DAL",
-      "answer": "Dirk Nowitzki"
-    },
-    {
-      "label": "#7",
-      "team": "PHW/SFW/PHI/LAL",
-      "answer": "Wilt Chamberlain"
-    },
-    {
-      "label": "#8",
       "team": "SEA/OKC/GSW/BKN/PHX/HOU",
       "answer": "Kevin Durant"
     },
     {
+      "label": "#6",
+      "team": "CHI/WAS",
+      "answer": "Michael Jordan"
+    },
+    {
+      "label": "#7",
+      "team": "DAL",
+      "answer": "Dirk Nowitzki"
+    },
+    {
+      "label": "#8",
+      "team": "PHW/SFW/PHI/LAL",
+      "answer": "Wilt Chamberlain"
+    },
+    {
       "label": "#9",
-      "team": "ORL/LAL/MIA/PHX/CLE/BOS",
-      "answer": "Shaquille O'Neal"
+      "team": "OKC/HOU/BKN/PHI/LAC",
+      "answer": "James Harden"
     },
     {
       "label": "#10",
-      "team": "DEN/NYK/OKC/HOU/POR/LAL",
-      "answer": "Carmelo Anthony"
+      "team": "ORL/LAL/MIA/PHX/CLE/BOS",
+      "answer": "Shaquille O'Neal"
     }
-  ]
+  ],
+  "verifiedOn": "2026-12-05"
 }

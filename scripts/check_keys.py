@@ -14,6 +14,7 @@ import csv, json, pathlib, datetime, sys, unicodedata, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 QDIR, SDIR = ROOT / "data" / "quizzes", ROOT / "data" / "second_source"
+ALIASES = json.loads((ROOT / "data" / "aliases.json").read_text(encoding="utf-8"))
 TODAY = datetime.date.today().isoformat()
 promote = "--promote" in sys.argv
 
@@ -37,7 +38,8 @@ for qf in sorted(QDIR.glob("*.json")):
     for s in q["slots"]:
         ours = s["answer"] if isinstance(s["answer"], str) else s["answer"]["name"]
         theirs = rows.get(s["label"], {}).get("answer", "")
-        if norm(ours) != norm(theirs):
+        names = [ours] + ALIASES.get(ours, [])  # e.g. Earvin "Magic" Johnson = Magic Johnson
+        if norm(theirs) not in {norm(n) for n in names}:
             mism.append((s["label"], ours, theirs or "(missing)"))
     matched = len(q["slots"]) - len(mism)
     totals[0] += matched; totals[1] += len(q["slots"])
