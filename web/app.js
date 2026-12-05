@@ -18,7 +18,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const fmt = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
   const score = () => quiz.slots.filter(s => found.has(s.answer.name)).length;
-  const hasStats = q => q.template === "career-leaders" && q.slots.some(s => s.stat || s.detail);
+  const hasStats = q => q.slots.some(s => s.stat || s.detail);  // stat column whenever data has stats (not Finals MVP / MVP voting)
   const answers = () => quiz.slots.map(s => s.answer);
 
   // Some file:// browsers restrict device storage. A round and its CSV still work in memory.
@@ -107,10 +107,10 @@
     found = new Set(); rejected = []; elapsed = 0; finished = false;
     $("home").hidden = true; $("quiz").hidden = false;
     document.title = quiz.title + " | GainBK";
-    $("qMeta").textContent = quiz.league + " / " + (TEMPLATE_NAMES[quiz.template] || quiz.template);
+    $("qMeta").textContent = quiz.league + " / " + (quiz.category || TEMPLATE_NAMES[quiz.template] || quiz.template);
     $("qTitle").textContent = quiz.title;
     $("qPrompt").textContent = quiz.prompt;
-    $("labelHead").textContent = quiz.template === "champions" ? "Season" : "Rank";
+    $("labelHead").textContent = quiz.id.includes("no1-picks") ? "Draft" : quiz.template === "champions" ? "Season" : "Rank";
     $("statHead").hidden = !hasStats(quiz);
     $("qTotal").textContent = quiz.slots.length;
     $("crunchLen").textContent = fmt(quiz.timeLimitSec) + " on the clock";
