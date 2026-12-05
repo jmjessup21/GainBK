@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#153a2c">
 <title>GainBK · Basketball quiz library</title>
 <link rel="stylesheet" href="home.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=history-pilot">
 </head>
 <body>
 <header class="masthead">
@@ -103,6 +103,22 @@
     </div>
   </section>
 
+  <section class="history-panel" id="historyPanel" aria-labelledby="historyHeading" hidden>
+    <p class="history-kicker">Beyond the buzzer · 1990s pilot</p>
+    <h2 id="historyHeading" tabindex="-1">Connect the eras</h2>
+    <p>Try three new questions without looking first, or open the history lesson for help. This practice score is separate from your quiz score.</p>
+    <details id="historyLesson">
+      <summary>Read the history lesson</summary>
+      <ul id="historyBeats"></ul>
+      <p>Years refer to the year the Finals ended. <a id="historySource" target="_blank" rel="noopener noreferrer">NBA Finals MVP history</a></p>
+    </details>
+    <form id="historyForm">
+      <div id="historyQuestions"></div>
+      <button class="game-action" id="historyCheck" type="submit">Check the connections</button>
+      <p id="historyResult" role="status" aria-atomic="true"></p>
+    </form>
+  </section>
+
   <section class="answer-section" aria-labelledby="boardHeading">
     <h2 id="boardHeading" tabindex="-1">Answer board</h2>
     <table class="slots" aria-labelledby="boardHeading">
@@ -126,6 +142,7 @@
       <div><dt>Personal best</dt><dd id="rBest"></dd></div>
     </dl>
     <div class="result-actions">
+      <button type="button" id="rHistory" class="game-secondary" hidden>History lesson &amp; challenge</button>
       <button type="button" id="rReview" class="game-action" autofocus>See the full key</button>
       <button type="button" id="rAgain" class="game-secondary">Play again</button>
       <button type="button" id="rHome" class="game-link">All quizzes</button>
@@ -142,6 +159,7 @@
 <script src="teams.js"></script>
 <script src="quizzes.js?v=2026-12-05T1621"></script>
 <script src="home.js"></script>
-<script src="app.js"></script>
+<script src="history.js"></script>
+<script src="app.js?v=history-pilot"></script>
 </body>
 </html>

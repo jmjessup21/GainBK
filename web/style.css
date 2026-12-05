@@ -297,3 +297,18 @@
 #quiz .game-giveup:hover { background: #fbe9e7; }
 #quiz .game-giveup.confirm { background: #b3261e; color: #fff; }
 #quiz .game-giveup:disabled { opacity: .4; cursor: default; }
+
+/* Optional post-round history pilot. */
+#results #rHistory[hidden] { display: none; }
+.history-panel { margin: 28px 0; padding: clamp(16px, 4vw, 32px); border: 1px solid var(--game-line); border-top: 4px solid var(--game-forest); background: #fffdf3; border-radius: 5px; }
+.history-panel h2 { margin: .12em 0; font: 800 clamp(1.8rem, 4vw, 2.6rem)/1 var(--game-title); }
+.history-kicker { color: var(--game-muted); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.history-panel details { margin: 1rem 0; border: 1px solid var(--game-line); padding: .75rem 1rem; }
+.history-panel summary { cursor: pointer; font-weight: 700; }
+.history-panel ul { padding-inline-start: 1.25rem; }
+.history-panel li p { margin: .2rem 0 .75rem; }
+#historyQuestions { display: grid; gap: .85rem; margin: 1rem 0; }
+#historyQuestions label { display: block; font-weight: 700; margin-bottom: .25rem; }
+#historyQuestions input, #historyQuestions select { display: block; box-sizing: border-box; width: 100%; max-width: 37rem; min-width: 0; padding: .6rem; font: inherit; color: var(--game-ink); background: white; border: 1px solid #748379; border-radius: 4px; }
+#historyQuestions p { margin: .3rem 0 0; }
+#historyResult { font-weight: 700; }

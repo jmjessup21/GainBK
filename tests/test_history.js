@@ -1,0 +1,13 @@
+"use strict";
+const assert = require("node:assert/strict");
+const H = require("../web/history.js");
+assert.equal(H.pilot, "nba-finals-mvp-1990s");
+assert.deepEqual(H.grade({ bridge: "houston rockets", sequence: "b", bookends: " San Antonio " }), [true, true, true]);
+assert.deepEqual(H.grade({ bridge: "Hakeem Olajuwon", sequence: "a", bookends: "Detroit Pistons" }), [false, false, false]);
+assert.deepEqual(H.grade({ bridge: " ROCKETS ", sequence: "b", bookends: "spurs" }), [true, true, true]);
+assert.deepEqual(H.grade({}), [false, false, false]);
+const allButHakeem = new Set(["Isiah Thomas", "Michael Jordan", "Tim Duncan"]);
+assert.equal(H.lesson(allButHakeem)[0].title, "Houston in between");
+assert.equal(H.lesson(allButHakeem).filter(b => b.missed).length, 1);
+assert.ok(H.lesson(new Set()).every(b => b.missed));
+console.log("GainBK history pilot: 8 assertions passed.");

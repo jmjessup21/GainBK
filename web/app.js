@@ -98,7 +98,9 @@
     $("qSource").innerHTML = sourceRow("Primary source", quiz.source) + sourceRow("Second source", quiz.secondSource);
     if (!verified) $("qSource").insertAdjacentHTML("beforeend", "<dt>Key status</dt><dd>Pending a second-source check.</dd>");
   }
+  const historyPilot = window.GainBKHistory.bind(document);
   function openQuiz(id) {
+    historyPilot.reset();
     quiz = Q.find(q => q.id === id);
     if (!quiz) return showHome();
     stop();
@@ -224,6 +226,7 @@
     log.push({ timestamp: new Date().toISOString(), quiz: quiz.id, mode, asOf: quiz.asOf, build,
       score: sc, total, seconds: elapsed, ended: reason, notAccepted: rejected.join(" | ") });
     save(LOG_KEY, log);
+    historyPilot.finish(quiz.id, found);
     showResults(reason, sc, total, prev, newBest);
   }
   function showResults(reason, sc, total, prev, newBest) {
@@ -282,6 +285,11 @@
   };
   $("guess").addEventListener("input", onInput);
   $("guess").addEventListener("keydown", onKey);
+  $("rHistory").onclick = () => {
+    closeResults();
+    $("historyHeading").focus({ preventScroll: true });
+    $("historyHeading").scrollIntoView({ block: "start" });
+  };
   $("rReview").onclick = review;
   $("results").addEventListener("cancel", e => { e.preventDefault(); review(); });
   $("rAgain").onclick = () => { openQuiz(quiz.id); start(); };
