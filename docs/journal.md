@@ -75,6 +75,22 @@ The first fan round favored the compact home screen. The tester guide also asks 
 - **Observation/test:** Many testers found Give up confusing: it sat at the end of the answer box, where an Enter/submit button usually goes.
 - **Decision/next:** Give up moved off the answer line into its own row below the rule, styled as a red outlined button with a flag, with a hint ("Ends the round and shows the full key") and a two-step confirm ("Tap again to give up", 3 s). The rule text now says answers fill in as you type, with no Enter button.
 
+### 2026-12-05 · History-lesson pilot (ChatGPT) · commits `a67777e`, `e0ef8f0`
+- **Who and work:** ChatGPT built, at Jackson's request, a pilot on branch `history-lessons-transfer`: finishing the 1990s Finals MVP quiz opens three "transfer" questions about chronology and team connections, then an optional lesson that leads with the names the player missed.
+- **Observation/test:** `tests/test_history.js` checks grading and missed-topic order. The second commit removed answer cues from the challenge and hid the full key until the player chooses to reveal it.
+- **Decision/next:** Immediate practice only; it doesn't measure long-term learning. The idea became the basis for GainBK Weekly/Daily.
+
+### 2026-12-08 · GainBK Weekly → GainBK Daily (Lovable) · Lovable commits `4797371` → `e2e5e32`
+- **Who and work:** Lovable built a companion web app, with build prompts written by ChatGPT from Jackson's requests. 10:03 am: GainBK Weekly (one chapter: the 1998–99 Knicks, the first No. 8 seed in the Finals). 3:40 pm: rebranded GainBK Daily with 24 dated challenges, Dec 8–31. 5:24 pm: four blind questions per date, story pages, countdown, Copy result, "Remember this?". 5:40 pm: credited photos and clips on 11 stories. 5:45–5:50 pm: NBA colors, then Light/Dark switch and typewriter story font. 6:28 pm: the original arcade runs inside the app at `/arcade`, plus add-to-home-screen. Published at hardwood-history-weekly.lovable.app; ChatGPT exported it into `apps/gainbk/` (commit `014c3d4`, 6:43 pm).
+- **Evidence:** Lovable project "Hardwood History Weekly", edit history; `apps/gainbk/`; [version-history.md](version-history.md).
+- **Observation/test:** Lovable ran out of credits mid-build at 3:40 pm and left a broken build (`progress.tsx` errors); the next run fixed it. Final run: 62 automated tests pass; browser checks in emulated desktop, Android and iPhone at 360–1280 px. **Not tested:** real phones, Safari/Firefox, screen readers. Lovable confirmed the source links open, not that each page supports each fact.
+- **AI use and judgment:** Lovable rejected one ChatGPT-supplied YouTube link because it belonged to a fan channel ("Motion Station"), not the NBA, and used the Bulls' official highlights instead. It also reworded titles that gave away answers. Jackson rejected the first color pass ("cool white") and asked for the original cream with a dark-mode switch.
+- **Decision/next:** Daily facts are draft until Jackson hand-checks them against the cited sources, the same rule as the arcade keys.
+
+### 2026-12-09 · Scripts updated with version history; sizzle voiceover
+- **Who and work:** Claude updated the Part 5 scripts, the Part 1–4 progress video scripts and this journal with the full version history. ElevenLabs generated the sizzle-reel voiceover (eleven_v4, voice "Jacob L."), with a corrected line replacing a wrong detail in the first take.
+- **Evidence:** [part5-scripts.md](part5-scripts.md), [progress-video-scripts.md](progress-video-scripts.md), [version-history.md](version-history.md); ElevenLabs flow "GainBK sizzle reel voiceover".
+
 <!-- Add new entries above this line, newest last. Template:
 ### YYYY-MM-DD · Build vX.Y · commit `abc1234`
 - **Who and work:**
@@ -91,6 +107,7 @@ The first fan round favored the compact home screen. The tester guide also asks 
 3. **Fan-driven redesign, v0.2 → v0.3 (Dec 5).** *Evidence:* in round 1, 2 fans couldn't get credit for "Malone" when both Karl and Moses were answers, found the look too Sporcle-like, and didn't notice the quiz had ended. *Decision:* a shared last name credits every match, results popup, arena look with team-color chips, stat column, Crunchtime/Shootaround modes. *Consequence:* commit `5c526fc`; matching test still 100%/0%.
 4. **Answer rule: full name or last name only (Dec 5).** *Evidence:* fans found nickname and initial answers (KD, Steph) odd. *Decision:* refuse nicknames, initials and first names; a last name always counts; the hint sits on the quiz screen. *Consequence:* commit `f4b5fb8`; 28 nicknames refused, 526/526 correct accepted, 0/680 wrong ([test log](test-logs/2026-12-05-matching-v0.4.md)).
 5. **Give up separated from the answer box (Dec 5).** *Evidence:* testers mistook Give up for an Enter button because of where it sat. *Decision:* move it to its own row, red outlined style, two-step confirm. *Consequence:* the answer line now holds only the input; ending a round takes a deliberate second tap.
+6. **Theme: keep the cream, add dark mode (Dec 8).** *Evidence:* Jackson reviewed Lovable's NBA-color pass and didn't like the cool white background. *Decision:* restore the original cream for Light, add a Light/Dark switch, use the typewriter font on stories. *Consequence:* Lovable `618f883`; the choice is saved per browser, and the logo is unchanged in both themes.
 
 ## AI log
 
@@ -106,6 +123,12 @@ The first fan round favored the compact home screen. The tester guide also asks 
 | 12-04 | Test | Claude Code | "Write a test that measures accepted correct answers and accepted wrong answers" | `tests/test_matcher.js` | Test cases are AI-written; real testers needed to confirm | test logs |
 | 12-05 | Part 4 design and implementation | ChatGPT with Figma | "Update the look and feel" while keeping Part 3 as a backup | Two editable screens, a playable quiz library and a redesigned scorecard | Jackson requested the redesign. Fan evaluation of this version is pending. | [Part 4 branch](https://github.com/jmjessup21/GainBK/tree/part-4-ux-ui) |
 | 12-05 | Part 4 illustration | OpenAI image generation | Generate a 1990s basketball almanac illustration | Local image for the featured quiz | Original decorative asset, independent of the quiz keys. Human review pending. | [Featured artwork](../web/courtside.webp) |
+| 12-05 | Learning-design pilot | ChatGPT | History lesson and transfer questions after the 1990s Finals MVP quiz | `web/history.js`, test | Answer cues removed in a second pass | `a67777e`, `e0ef8f0` |
+| 12-08 | Prompt writing | ChatGPT | Turned Jackson's requests into detailed Lovable build prompts ("Implement Jackson's latest request: …") | 8 build prompts | Jackson's own words quoted inside them; constraints (no publishing, no GitHub changes) set per prompt | Lovable chat history |
+| 12-08 | Build | Lovable | GainBK Weekly, then GainBK Daily: 24 dated challenges, blind quiz, stories, theme, Arcade, home-screen install | Web app, 62 tests | Jackson rejected the cool-white theme; Lovable rejected a fan-channel video link; Daily facts not yet hand-checked | Lovable `4797371` → `e2e5e32`; `014c3d4` |
+| 12-08 | Release | ChatGPT | Export the published Lovable app into the repo | `apps/gainbk/` | Original arcade and GitHub Pages left as they were | `014c3d4` |
+| 12-09 | Documentation | Claude | Rebuild all scripts around the version history | Part 5 and Part 1–4 scripts | Jackson to confirm PC folder mapping and prompt flow | `version-history.md` |
+| 12-09 | Sizzle audio | ElevenLabs (eleven_v4) | "This quiz has almost eight thousand plays… Ball knowledge, kept current." | 49 s VO, 2 takes, plus a 7.5 s fix line | First take said "sketch on a whiteboard… that same night", which was wrong; the fix line replaces it | ElevenLabs flow |
 
 **Featured illustration prompt**
 
@@ -128,4 +151,4 @@ Name files `YYYY-MM-DD_short-description.ext`. Mark ★ for sizzle-worthy moment
 | 12-04 | *(screenshot: matching test v0.2 passing)* | Fix works | Iteration | ★ |
 
 ## Contributions
-All work by Jackson, with AI assistance logged above. Evidence: Git history (commits authored as Jackson, co-authored with Claude), test logs, recordings in the capture index.
+All work by Jackson, with AI assistance logged above (Claude Code, ChatGPT, Lovable, ElevenLabs). Evidence: Git history (commits authored as Jackson, co-authored with Claude), test logs, recordings in the capture index.
