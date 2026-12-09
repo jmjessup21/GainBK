@@ -215,7 +215,10 @@ Name files `YYYY-MM-DD_short-description.ext`; keep large video in shared storag
 | 12-05 | [key check before](test-logs/2026-12-05-key-check-before-fix.md) → [after](test-logs/2026-12-05-key-check-after-fix.md) | 16 wrong AI slots, then 100/100 | Test / iteration | ★ |
 | 12-05 | [Figma design](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC/GainBK?node-id=2-2) | Part 4 redesign | Iteration | |
 | 12-08 | https://hardwood-history-weekly.lovable.app/ | GainBK Daily + Arcade, current outcome | Final build | ★ |
-| *(Jackson)* | *(progress videos for Parts 1–4, link each)* | | | |
+| 12-09 | [Progress video 1 (Loom, 3:52)](https://www.loom.com/share/bf5a6609f4954dbe9ddf88cc3ba68211) | Part 1: the problem, Kenny Beecham and Nick Knows Ball, the 2009 Sporcle quiz, the concept brief | Concept | ★ Sporcle at 2:08–2:50 |
+| 12-09 | [Progress video 2 (Loom, 2:34)](https://www.loom.com/share/3bbc63e0921e4f1d9d21ec80215c2f1c) | Part 2: "version 1" (v0.1) playing; Magic Johnson, Isiah Thomas and career-leader names failing; LeBron missing PHI | Early prototype / test | ★ failures at 0:24–1:17 |
+| 12-09 | [Progress video 3 (Loom, 3:54)](https://www.loom.com/share/2a80cb016da3401990268624b1845224) | Part 3: "version 2" (v0.3–v0.4): NBA.com-verified keys, name fixes, Shootaround, "Shot lights out!" popup, team colors, Westbrook 8th → 5th | Working build / iteration | ★ popup 1:55–2:30; Westbrook 3:07–3:19 |
+| 12-09 | [Progress video 4 (Loom, 1:44)](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | Part 4: "version 3" (ChatGPT + Figma redesign): library with filters; 40 more quizzes didn't change much, so a new direction | Iteration | |
 | *(Jackson)* | *(tester recordings, `YYYY-MM-DD_tester-N.mp4`)* | | Test | |
 | *(Jackson)* | *(Loom clips L1–L7 from part5-scripts.md, AI video shot, ElevenLabs VO file)* | | Documentary | |
 

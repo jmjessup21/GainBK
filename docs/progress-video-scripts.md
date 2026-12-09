@@ -8,6 +8,21 @@
 
 ---
 
+## Recorded videos (Dec 9) and review against the brief
+
+Jackson recorded all four in Loom on Dec 9, 2026. His "version 1 / 2 / 3" = v0.1–v0.2 / v0.3–v0.4 / the ChatGPT + Figma redesign in [version-history.md](version-history.md). Review is from Loom's transcripts, not the picture, so on-screen dates and labels weren't checked.
+
+| Part | Video | Length | Brief asks for | Covered | Missing or to fix |
+|---|---|---|---|---|---|
+| 1 | [Loom](https://www.loom.com/share/bf5a6609f4954dbe9ddf88cc3ba68211) | 3:52 | Dated 1–2 min; context, early artifact or research; what you'll test next | Problem, inspirations, 2009 Sporcle quiz (8,000 plays), concept brief, why Sporcle's layout is messy | **Too long** (trim to ≤2:00: keep 0:00–0:54 and 2:08–3:37). **No "what I'll test next"** line. No date on screen (unless it's in the picture). |
+| 2 | [Loom](https://www.loom.com/share/3bbc63e0921e4f1d9d21ec80215c2f1c) | 2:34 | Dated 1–2 min; prototype in use; one uncertainty or decision you're working on | v0.1 in use; real failures (Magic Johnson, Isiah Thomas, career leaders, LeBron without PHI) | **Slightly long** (cut ~35 s from the career-leaders run). Doesn't **name the decision** out loud; add one line, e.g. "Next: fix name matching and check every key against a second source." No date on screen. |
+| 3 | [Loom](https://www.loom.com/share/2a80cb016da3401990268624b1845224) | 3:54 | Dated 1–2 min; working build **and the test underway**; one decision the results will influence | Verified keys, name fixes, Shootaround, popup, team colors, Westbrook 8th → 5th | **Too long** (keep 0:00–0:28, 1:38–2:30, 2:58–3:45). **No test shown**: the two-fan test that caused these changes isn't mentioned. **No "decision the results will influence."** **Fix a claim:** "updated every week" isn't built; the refresh is run by hand. Say "can be refreshed from NBA.com." |
+| 4 | [Loom](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | 1:44 | Dated 1–2 min; current reality; what changed, why, **what's unresolved before the final test** | Library + filters, why (felt like small blocks), ChatGPT + Figma credited, the decision to change direction | **No "unresolved before the final test"** line. **Fix a claim:** the 40 quizzes were pulled from NBA.com by a script, not AI-drafted. No date on screen. |
+
+**Cheapest fix for all four:** add a title card in Loom's editor or your video editor ("GainBK · Part N · recorded Dec 9, 2026 · shows version from Dec X") and record one 10–15 s closing line for each missing item. Then trim to under 2:00.
+
+---
+
 ## Part 1 · Concept and evidence plan
 
 **Versions shown:** sketch, concept brief (both Dec 4). No code yet.

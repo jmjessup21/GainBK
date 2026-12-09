@@ -22,6 +22,8 @@
 
 ## Progress video script (1:30, dated)
 
+**Recorded video:** [Loom, recorded Dec 9, 2026](https://www.loom.com/share/3bbc63e0921e4f1d9d21ec80215c2f1c). The script below was the plan; review notes are in [progress-video-scripts.md](progress-video-scripts.md).
+
 Record: screen capture plus your voice (camera optional). Put today's date on screen at the start.
 
 | Time | On screen | You say |

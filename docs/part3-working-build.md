@@ -35,6 +35,8 @@
 
 ## Progress video script (1:30, dated)
 
+**Recorded video:** [Loom, recorded Dec 9, 2026](https://www.loom.com/share/2a80cb016da3401990268624b1845224). The script below was the plan; review notes are in [progress-video-scripts.md](progress-video-scripts.md).
+
 | Time | On screen | You say |
 |---|---|---|
 | 0:00–0:06 | Title: "GainBK · Working build and test · Dec 5, 2026" | "GainBK, working build and test update." |

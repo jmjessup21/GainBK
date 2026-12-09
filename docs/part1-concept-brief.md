@@ -76,7 +76,7 @@ Progress means meeting each gate.
 
 ## Source index and links
 
-**Progress video (dated):** add link
+**Progress video (dated):** [Loom, recorded Dec 9, 2026](https://www.loom.com/share/bf5a6609f4954dbe9ddf88cc3ba68211)
 
 **Development journal:** add link
 
