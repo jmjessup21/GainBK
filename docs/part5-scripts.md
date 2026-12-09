@@ -150,16 +150,18 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 ## Revision memo (max 500 words)
 
-**Self-review or feedback received:** **[who watched the rough cuts, or what you noticed rewatching].**
+**Rough cut:** [documentary rough cut, Loom, 10:26, recorded Dec 9, 2026](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2). **Sizzle rough cut: [not yet made]**.
+
+**Self-review (draft from rewatching the rough cut; edit into your own words):** The rough cut has the full arc: the stale Sporcle problem, the sketch and Claude's HTML mockup, version 1's failures (Isiah Thomas, LeBron without Philadelphia), version 2's hand-verified keys and fan-driven features, the ChatGPT + Figma redesign, and GainBK Daily built by prompting ChatGPT to prompt Lovable, then reflection and next steps. Rewatching showed it runs 10:26, over the 10-minute limit before credits. It never states the key-check result (16 of 100 answers wrong, all AI-drafted), the two-fan test that drove version 2, or the results against my success criteria. No AI-generated image or video is shown or labeled yet. Two lines need correcting: LeBron is 41, not 43, and Westbrook's retirement needs a source or should be cut.
 
 **Three most important final changes across both films (suggested; keep the ones that are true):**
-1. Add version tags (v0.1 → GainBK Daily) to every screen recording so viewers can tell which build they're seeing and when.
+1. Cut to about 9:00 and add the missing evidence: the 16/100 key check, the two-fan test, a results-vs-criteria card, and labeled AI image and video shots, with version tags (v0.1 → GainBK Daily) on every screen recording.
 2. Say on screen how the GainBK Daily facts were checked (through the linked sources), so the outcome doesn't look more verified than it is.
 3. Fix auto-caption errors on player names, and keep the "AI-generated" and "AI voiceover" labels on screen for the full shot in both films.
 
 **Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes not hand-checked; daily facts checked through links only, with no written log; no real-phone test; NFL not built.
 
-**Edit handoff:** Clipchamp/CapCut project at **[link]**; Loom clips at **[Loom folder link]**; ElevenLabs flow "GainBK sizzle reel voiceover"; timeline screenshots and asset list in `docs/edit-handoff/`.
+**Edit handoff:** Clipchamp/CapCut project at **[link]**; documentary rough cut at [Loom](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2); progress videos linked in the journal's capture index; ElevenLabs flow "GainBK sizzle reel voiceover"; timeline screenshots and asset list in `docs/edit-handoff/`.
 
 ---
 
@@ -169,4 +171,5 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 3. **Captions tool** and **music** (track, artist, license).
 4. **Footage links:** add your Loom clips to the capture index in `docs/journal.md`.
 5. **Revision memo:** who gave feedback, and the edit project link.
-6. **Confirm** the PC folder mapping and the ChatGPT → Lovable prompt flow in [version-history.md](version-history.md).
+6. **Confirm** the PC folder mapping in [version-history.md](version-history.md). (The ChatGPT → Lovable prompt flow is confirmed in your own words in the rough cut at 6:35.)
+7. **Sizzle rough cut:** not made yet; the brief's Dec 1 checkpoint needs one.

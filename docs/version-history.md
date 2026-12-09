@@ -2,15 +2,15 @@
 
 *One table for every script, video and memo. Times are Central (CT). Built Dec 8, 2026 from the Git history, the Lovable project's edit log, and the files in the shared project folder. Every row links to evidence you can show on screen.*
 
-**Who did what.** Jackson made the product calls and did every hand check and fan test. **Claude / Claude Code** built v0.1 to v0.4, the library and the docs. **ChatGPT** did the Part 4 redesign (with Figma and OpenAI image generation), the history-lesson pilot, wrote the build prompts for Lovable from Jackson's requests, and exported the finished Lovable app into this repo. **Lovable** built GainBK Daily. **ElevenLabs** made the sizzle-reel voiceover.
+**Who did what.** Jackson made the product calls and did every hand check and fan test. **Claude / Claude Code** built v0.1 to v0.4, the library and the docs. **ChatGPT** did the Part 4 redesign (with Figma and OpenAI image generation), the history-lesson pilot, wrote the build prompts for Lovable from Jackson's requests (Jackson: "I would prompt ChatGPT and then ChatGPT would prompt Lovable", rough cut 6:35), and exported the finished Lovable app into this repo. **Lovable** built GainBK Daily. **ElevenLabs** made the sizzle-reel voiceover.
 
-> Jackson, please check two things: (1) that ChatGPT wrote the Lovable prompts (they read "Implement Jackson's request…", which is how this table reads them), and (2) which version each of your PC folders holds. The folder column below is my best match, not checked: your PC wasn't connected to this thread.
+> Jackson, please check which version each of your PC folders holds. The folder column below is my best match, not checked: your PC wasn't connected to this thread.
 
 | # | Version | When (CT) | Made with | What changed | Evidence to show | Your folder |
 |---|---|---|---|---|---|---|
 | 0 | Sketch | Dec 4 | Jackson, by hand | Hand-drawn quiz look: type-a-name box, Stat / Player / Team rows, team names in team colors, "rows as pills, not tabular" | `Initial Draft - GainBK Quiz look.png` (project files) | — |
 | 0 | Concept brief | Dec 4 | Claude (research and draft), Jackson (edits) | Problem, scope, five success criteria | *Ball Knowledge: Concept Brief* (Claude Doc) | — |
-| 0 | 2002 MVP mockup | Dec 4–5 | AI design mockup | Static mockup of the 2002 MVP-voting quiz | `GainBK Early Artifact 2002 MVP Quiz Mockup.html` (project files) | — |
+| 0 | 2002 MVP mockup | Dec 4–5 | Claude (HTML artifact from the sketch) | Static mockup of the 2002 MVP-voting quiz | `GainBK Early Artifact 2002 MVP Quiz Mockup.html` (project files) | — |
 | 1 | **v0.1** | Dec 4, 3:34 pm | Claude Code | First playable game: 10 NBA quizzes, 3 templates, team shown by each blank, review mode, source and as-of date | commit `8ad39c2`; `test-logs/2026-12-04-matching-v0.1.md` (1.7% wrong accepted) | `GainBK` |
 | 2 | **v0.2** | Dec 4, 3:35 pm | Claude Code | Matching fixed; AI alias "Isaiah = Isiah Thomas" removed | commit `490685a`; `matching-v0.2.md` (0% wrong) | `GainBK` |
 | 3 | Key check | Dec 5, morning | Jackson, by hand | 16 of 100 slots wrong, all in AI-drafted keys; fixed to 100/100 | `key-check-before-fix.md`, `-after-fix.md`; commit `13e5465` | — |
