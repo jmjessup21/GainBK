@@ -1,0 +1,1150 @@
+/*
+ * GainBK Arcade: the original arcade's layout (home.css + style.css at the vendored commit),
+ * restyled with this app's theme tokens. Colours here must be tokens only (var(), color-mix of
+ * tokens, transparent, currentColor) so Light and Dark stay in step; a test enforces it.
+ * Team chips keep their own club colours, which come from the vendored data.
+ */
+.arcade-root {
+  --arc-line: var(--border);
+  --arc-muted: var(--muted-foreground);
+  --arc-on-navy-soft: color-mix(in oklab, var(--navy-ink) 83%, var(--navy));
+  --arc-headline: var(--font-display);
+  --arc-mono: var(--font-mono);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.arcade-root [hidden] {
+  display: none !important;
+}
+.arcade-root button,
+.arcade-root a {
+  touch-action: manipulation;
+}
+.arcade-root :focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+.arcade-root .featured :focus-visible,
+.arcade-root .quiz-banner :focus-visible {
+  outline-color: var(--ring-on-dark);
+}
+
+/* Arcade's own section links (the site header stays the only site navigation). */
+.arcade-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-bottom: 14px;
+}
+.arcade-bar-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font: 500 0.72rem var(--arc-mono);
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--foreground);
+}
+.arcade-bar-title::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--punch);
+}
+.arcade-bar nav {
+  display: flex;
+  gap: clamp(14px, 3vw, 30px);
+}
+.arcade-bar nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--primary-text);
+  font-weight: 650;
+  font-size: 0.86rem;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: color-mix(in oklab, var(--primary-text) 40%, transparent);
+}
+.arcade-bar nav a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Library */
+.arcade-root .featured {
+  background: var(--navy);
+  color: var(--navy-ink);
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  isolation: isolate;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.arc-feature-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(32px, 4vw, 60px);
+  min-width: 0;
+}
+.arcade-root .feature-label {
+  color: var(--sky);
+  font: 500 0.72rem/1.35 var(--arc-mono);
+  letter-spacing: 0.115em;
+  text-transform: uppercase;
+  display: inline-flex;
+  gap: 0.7rem;
+  align-items: center;
+  margin: 0 0 21px;
+}
+.arcade-root .feature-label::before {
+  content: "";
+  width: 26px;
+  height: 3px;
+  background: var(--punch);
+}
+.arcade-root #featureTitle {
+  font: 900 clamp(56px, 6.3vw, 93px) / 0.87 var(--arc-headline);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.arcade-root #featureTitle > span {
+  display: block;
+}
+.arcade-root #featureTitle .feature-emphasis {
+  font-style: italic;
+  color: var(--sky);
+}
+.arcade-root #featurePrompt {
+  margin: 22px 0 0;
+  color: var(--arc-on-navy-soft);
+  font-size: clamp(0.94rem, 1.2vw, 1.08rem);
+  max-width: 36ch;
+  line-height: 1.5;
+}
+.arcade-root .feature-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px 21px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+.arcade-root .play-link {
+  background: var(--navy-ink);
+  color: var(--navy);
+  padding: 11px 16px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 19px;
+  font-weight: 700;
+  min-height: 46px;
+  cursor: pointer;
+}
+.arcade-root .play-link:hover {
+  background: color-mix(in oklab, var(--navy-ink) 86%, var(--primary));
+}
+.arcade-root .link-arrow {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  position: relative;
+  flex: 0 0 auto;
+}
+.arcade-root .link-arrow::before {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 8px;
+  height: 8px;
+  border-top: 1.6px solid;
+  border-right: 1.6px solid;
+}
+.arcade-root .link-arrow::after {
+  content: "";
+  position: absolute;
+  height: 1.6px;
+  width: 13px;
+  top: 5.5px;
+  right: 0;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+.arcade-root .feature-details {
+  color: var(--arc-on-navy-soft);
+  font: 0.72rem/1.45 var(--arc-mono);
+}
+.arcade-root .feature-art {
+  min-height: 100%;
+  position: relative;
+  background: var(--secondary);
+}
+.arcade-root .court-photo {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.arcade-root .library-section {
+  margin-block: clamp(34px, 4vw, 60px) 40px;
+  scroll-margin-top: 20px;
+}
+.arcade-root .library-section:focus,
+.arcade-root .test-log:focus {
+  outline-offset: 7px;
+}
+.arc-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--arc-line);
+  padding-bottom: 13px;
+}
+.arc-section-title h2,
+.arcade-root .test-log h2 {
+  font: 800 clamp(34px, 3.5vw, 52px) / 1 var(--arc-headline);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.arcade-root #libraryCount,
+.arcade-root #logCount {
+  color: var(--arc-muted);
+  font: 0.78rem/1.4 var(--arc-mono);
+}
+.arcade-root .quiz-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 16px 0 20px;
+}
+.arcade-root .filter-button {
+  background: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  border-radius: 30px;
+  font: 650 0.84rem/1.3 var(--font-sans);
+  padding: 9px 16px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.arcade-root .filter-button:hover {
+  background: var(--secondary);
+}
+.arcade-root .filter-button[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+}
+/* Selected filter is also marked without colour. */
+.arcade-root .filter-button[aria-pressed="true"]::before {
+  content: "✓ ";
+}
+
+.arcade-root .quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.arcade-root .quiz-card {
+  color: var(--foreground);
+  background: var(--card);
+  border: 1px solid var(--arc-line);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0;
+  padding: 16px 20px 0;
+  min-width: 0;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.arcade-root .quiz-card:hover,
+.arcade-root .quiz-card:focus-visible {
+  border-color: var(--primary-text);
+  box-shadow: 0 2px 0 var(--primary-text);
+}
+.arcade-root .card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.arcade-root .card-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 500 0.66rem/1.3 var(--arc-mono);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+.arcade-root .category-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  background: var(--secondary);
+  border: 1px solid var(--arc-line);
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  color: var(--primary-text);
+}
+.arcade-root .category-mark[data-template="career-leaders"]::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background:
+    linear-gradient(currentColor, currentColor) 0 bottom / 3px 35%,
+    linear-gradient(currentColor, currentColor) 50% bottom / 3px 65%,
+    linear-gradient(currentColor, currentColor) 100% bottom / 3px 90%;
+  background-repeat: no-repeat;
+}
+.arcade-root .category-mark[data-template="champions"] {
+  color: var(--punch);
+}
+.dark .arcade-root .category-mark[data-template="champions"] {
+  color: var(--destructive);
+}
+.arcade-root .category-mark[data-template="champions"]::before {
+  content: "";
+  position: absolute;
+  inset: 3px 5px 8px;
+  border: 1.5px solid currentColor;
+  border-radius: 1px 1px 5px 5px;
+}
+.arcade-root .category-mark[data-template="champions"]::after {
+  content: "";
+  position: absolute;
+  top: 11px;
+  left: 7px;
+  width: 6px;
+  height: 5px;
+  background: linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+  border-bottom: 1.5px solid currentColor;
+}
+.arcade-root .category-mark[data-template="award-voting"]::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  background: repeating-linear-gradient(to bottom, currentColor 0 1.5px, transparent 1.5px 4.5px);
+}
+.arcade-root .key-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--arc-muted);
+  font-size: 0.7rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.arcade-root .key-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.arcade-root .key-status[data-verified="true"] {
+  color: var(--success);
+}
+.arcade-root .card-title {
+  font: 700 clamp(1.38rem, 2vw, 1.75rem) / 1.03 var(--arc-headline);
+  margin: 17px 0 7px;
+  overflow-wrap: break-word;
+}
+.arcade-root .card-facts,
+.arcade-root .card-best {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin: 0;
+  color: var(--arc-muted);
+}
+.arcade-root .card-best {
+  color: var(--primary-text);
+  font-weight: 650;
+  margin-top: 5px;
+}
+.arcade-root .card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  margin-top: auto;
+  padding: 24px 0 12px;
+  font: 0.7rem/1.4 var(--arc-mono);
+  color: var(--arc-muted);
+}
+.arcade-root .card-bottom::before {
+  content: "";
+  position: absolute;
+  top: 13px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--arc-line);
+}
+.arcade-root .card-bottom .link-arrow {
+  color: var(--primary-text);
+}
+.arcade-root .library-empty {
+  color: var(--arc-muted);
+}
+
+.arcade-root .test-log {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: clamp(22px, 3vw, 38px);
+  background: var(--secondary);
+  border: 1px solid var(--arc-line);
+  border-radius: 4px;
+  scroll-margin-top: 20px;
+}
+.arcade-root .test-log h2 {
+  font-size: 1.9rem;
+}
+.arcade-root .log-intro p {
+  color: var(--arc-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-width: 61ch;
+  margin: 8px 0 0;
+}
+.arcade-root .log-tools {
+  flex-shrink: 0;
+  text-align: right;
+}
+.arcade-root .log-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 7px;
+}
+.arcade-root .log-buttons button {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--primary);
+  border-radius: 3px;
+  padding: 8px 14px;
+  min-height: 44px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.arcade-root .log-buttons button:hover {
+  background: var(--primary-hover);
+}
+.arcade-root #clearLog {
+  background: transparent;
+  color: var(--foreground);
+  border-color: var(--input);
+}
+.arcade-root #clearLog:hover {
+  background: var(--card);
+}
+.arcade-credits {
+  margin-top: 28px;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: var(--arc-muted);
+  max-width: 82ch;
+}
+.arcade-credits a {
+  color: var(--primary-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Match room */
+.arcade-root #quiz {
+  margin: 0 0 24px;
+}
+.arcade-root .quiz-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  padding: clamp(24px, 4.2vw, 52px);
+  background: var(--navy);
+  color: var(--navy-ink);
+  border-radius: 6px 6px 0 0;
+}
+.arcade-root .quiz-kicker,
+.arcade-root .score-label,
+.arcade-root .result-stats dt {
+  margin: 0;
+  font: 600 0.73rem/1.4 var(--arc-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.arcade-root .quiz-kicker {
+  color: var(--sky);
+}
+.arcade-root #qTitle,
+.arcade-root #boardHeading,
+.arcade-root #rHead,
+.arcade-root .score-value,
+.arc-result-score {
+  font-family: var(--arc-headline);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+.arcade-root #qTitle {
+  max-width: 23ch;
+  margin: 10px 0 12px;
+  color: inherit;
+  font-size: clamp(2.3rem, 4.4vw, 3.9rem);
+  text-wrap: balance;
+}
+.arcade-root #qTitle:focus:not(:focus-visible),
+.arcade-root #boardHeading:focus:not(:focus-visible) {
+  outline: none;
+}
+.arcade-root #qPrompt {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--arc-on-navy-soft);
+  line-height: 1.5;
+}
+.arcade-root .scoreboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-self: center;
+  min-width: 236px;
+  padding: 17px 20px 14px;
+  border: 1px solid color-mix(in oklab, var(--navy-ink) 40%, transparent);
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--navy-ink) 7%, var(--navy));
+}
+.arcade-root .scoreboard > div + div {
+  border-left: 1px solid color-mix(in oklab, var(--navy-ink) 30%, transparent);
+  padding-left: 16px;
+}
+.arcade-root .scoreboard > div:first-child {
+  padding-right: 16px;
+}
+.arcade-root .score-label {
+  display: block;
+  color: var(--arc-on-navy-soft);
+  font-size: 0.68rem;
+}
+.arcade-root .score-value {
+  display: block;
+  margin-top: 7px;
+  font-size: 2.45rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.arcade-root .score-value small,
+.arc-result-score small {
+  color: var(--arc-on-navy-soft);
+  font-size: 0.45em;
+}
+.arcade-root #qTimer.low {
+  color: var(--warning);
+}
+.arcade-root #scoreProgress {
+  appearance: none;
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 4px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 1px;
+  background: color-mix(in oklab, var(--navy-ink) 28%, var(--navy));
+  color: var(--sky);
+}
+.arcade-root #scoreProgress::-webkit-progress-bar {
+  background: color-mix(in oklab, var(--navy-ink) 28%, var(--navy));
+}
+.arcade-root #scoreProgress::-webkit-progress-value {
+  background: var(--sky);
+}
+.arcade-root #scoreProgress::-moz-progress-bar {
+  background: var(--sky);
+}
+.arcade-root #sourceDetails {
+  border: 1px solid var(--arc-line);
+  border-top: 0;
+  border-radius: 0 0 6px 6px;
+  background: var(--secondary);
+  font-size: 0.82rem;
+}
+.arcade-root #sourceDetails summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  padding: 11px clamp(16px, 3vw, 32px);
+  min-height: 46px;
+  cursor: pointer;
+  color: var(--arc-muted);
+  list-style: none;
+}
+.arcade-root #sourceDetails summary::-webkit-details-marker {
+  display: none;
+}
+.arcade-root #qStatus {
+  font-weight: 700;
+  color: var(--success);
+}
+.arcade-root #qStatus.draft-key {
+  color: var(--arc-muted);
+}
+.arcade-root .source-toggle {
+  margin-left: auto;
+  color: var(--foreground);
+  font-weight: 700;
+}
+.arcade-root .source-toggle::after {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin: 0 1px 0.18em 0.65em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.arcade-root #sourceDetails[open] .source-toggle::after {
+  transform: rotate(225deg);
+  vertical-align: -0.2em;
+}
+.arcade-root #qSource {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  margin: 0;
+  padding: 12px clamp(16px, 3vw, 32px) 18px;
+  border-top: 1px solid var(--arc-line);
+}
+.arcade-root #qSource dt {
+  font-weight: 700;
+}
+.arcade-root #qSource dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.arcade-root #qSource a {
+  color: var(--primary-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.arcade-root .play-panel {
+  padding: 22px 0 18px;
+  border-bottom: 1px solid var(--arc-line);
+}
+.arcade-root #setupControls {
+  display: flex;
+  align-items: end;
+  gap: 18px;
+}
+.arcade-root .modes {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  flex: 1;
+}
+.arcade-root .modes legend,
+.arcade-root #liveControls > label {
+  display: block;
+  padding: 0;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+.arcade-root .mode-options {
+  display: flex;
+  gap: 8px;
+}
+.arcade-root .mode {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  min-height: 54px;
+  padding: 8px 15px;
+  border: 1px solid var(--input);
+  border-radius: 5px;
+  background: var(--card);
+  cursor: pointer;
+}
+.arcade-root .mode:has(input:checked) {
+  border-color: var(--primary-text);
+  background: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--primary-text);
+}
+.arcade-root .mode:has(input:focus-visible) {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+.arcade-root .mode input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--primary-text);
+}
+.arcade-root .mode strong,
+.arcade-root .mode small {
+  display: block;
+}
+.arcade-root .mode small {
+  font-size: 0.82rem;
+  color: var(--arc-muted);
+}
+.arcade-root #quiz button,
+.arcade-root #results button {
+  min-height: 44px;
+  border-radius: 4px;
+  padding: 10px 19px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.arcade-root #quiz .game-action,
+.arcade-root #results .game-action {
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.arcade-root #quiz .game-action:hover,
+.arcade-root #results .game-action:hover {
+  background: var(--primary-hover);
+}
+.arcade-root #results .game-secondary {
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  background: transparent;
+}
+.arcade-root #results .game-secondary:hover {
+  background: var(--secondary);
+}
+.arcade-root #quiz #startBtn {
+  min-width: 130px;
+  min-height: 58px;
+}
+.arcade-root #startBtn::after {
+  content: " →";
+}
+.arcade-root #guessRule,
+.arcade-root #feedback {
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.arcade-root #guessRule {
+  color: var(--arc-muted);
+  margin: 11px 0 0;
+}
+.arcade-root .guess-line {
+  display: flex;
+  gap: 10px;
+}
+.arcade-root #guess {
+  min-width: 0;
+  flex: 1;
+  height: 52px;
+  padding: 8px 14px;
+  border: 1px solid var(--input);
+  border-radius: 4px;
+  color: var(--foreground);
+  background: var(--background);
+  /* 16px or more, so phones do not zoom the page when the answer box is tapped. */
+  font-size: max(16px, 1rem);
+}
+.arcade-root #feedback {
+  margin: 7px 0 0;
+  font-weight: 650;
+}
+.arcade-root #feedback:empty {
+  margin: 0;
+}
+.arcade-root #feedback.hit {
+  color: var(--success);
+}
+.arcade-root .answer-section {
+  margin-top: 22px;
+}
+.arcade-root #boardHeading {
+  margin: 0 0 13px;
+  font-size: clamp(1.65rem, 3vw, 2.15rem);
+  scroll-margin-top: 16px;
+}
+.arcade-root .slots {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 0.96rem;
+}
+.arcade-root .slots thead {
+  background: var(--secondary);
+  border-block: 1px solid var(--arc-line);
+}
+.arcade-root .slots th {
+  color: var(--arc-muted);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.065em;
+}
+.arcade-root .slots :where(th, td) {
+  padding: 0.62rem clamp(5px, 1.25vw, 16px);
+  text-align: left;
+}
+.arcade-root .slots tbody tr {
+  border-bottom: 1px solid var(--arc-line);
+}
+.arcade-root .slots tbody tr:nth-child(even) {
+  background: var(--muted);
+}
+.arcade-root .slots td.lab,
+.arcade-root .slots td.stat {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+.arcade-root .slots td.team {
+  width: 41%;
+}
+.arcade-root .slots td.ans {
+  width: 32%;
+  font-weight: 700;
+}
+.arcade-root .slots tbody tr.got {
+  background: color-mix(in oklab, var(--success) 14%, var(--card));
+}
+.arcade-root .slots .marker {
+  display: inline-block;
+  margin-inline-end: 0.35em;
+  font-weight: 800;
+}
+.arcade-root .slots tr.got .ans {
+  color: var(--success);
+}
+.arcade-root .slots tr.miss .ans {
+  color: var(--destructive);
+}
+.arcade-root .slots .chip {
+  display: inline-block;
+  margin: 2px 3px 2px 0;
+  padding: 0.1rem 0.33rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  font: 600 0.72rem/1.35 var(--arc-mono);
+  vertical-align: middle;
+  text-decoration: none;
+}
+.arcade-root .teamname {
+  margin-left: 5px;
+  color: var(--arc-muted);
+  font-size: 0.85rem;
+}
+.arcade-root .slots .blank {
+  display: inline-block;
+  width: min(7.5rem, 80%);
+  border-bottom: 2px dotted var(--input);
+  vertical-align: middle;
+}
+.arcade-root .quiz-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Final scorecard */
+.arcade-root #results {
+  width: min(460px, calc(100% - 28px));
+  max-height: calc(100dvh - 28px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--input);
+  border-radius: 10px;
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: 0 20px 90px color-mix(in oklab, var(--navy) 45%, transparent);
+  overflow: auto;
+}
+.arcade-root #results::backdrop {
+  background: color-mix(in oklab, var(--navy) 72%, transparent);
+}
+.arcade-root .result-top {
+  padding: 27px 28px 22px;
+  border-bottom: 4px solid var(--punch);
+  background: var(--navy);
+  color: var(--navy-ink);
+}
+.arcade-root .result-top :focus-visible {
+  outline-color: var(--ring-on-dark);
+}
+.arcade-root #rHead {
+  font-size: 2.65rem;
+  margin: 10px 0 16px;
+  color: inherit;
+}
+.arc-result-score {
+  color: var(--sky);
+  font-size: 4.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.arcade-root .result-body {
+  padding: 18px 28px 24px;
+}
+.arcade-root #rLine {
+  margin: 0 0 18px;
+}
+.arcade-root .result-stats {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr 1.2fr;
+  gap: 10px;
+  padding-block: 14px;
+  margin: 0 0 18px;
+  border-block: 1px solid var(--arc-line);
+}
+.arcade-root .result-stats dt {
+  color: var(--arc-muted);
+  font-size: 0.68rem;
+}
+.arcade-root .result-stats dd {
+  margin: 5px 0 0;
+  font-weight: 700;
+}
+.arc-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.arcade-root #results .game-link {
+  background: transparent;
+  border: 0;
+  color: var(--primary-text);
+  padding-inline: 5px;
+  text-decoration: underline;
+}
+
+/* Give up: away from the answer box and red, so it can't be mistaken for Enter. */
+.arcade-root .giveup-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--arc-line);
+}
+.arcade-root #liveControls[hidden] ~ .giveup-row {
+  display: none;
+}
+.arcade-root #giveUpHint {
+  font-size: 0.8rem;
+  color: var(--arc-muted);
+}
+.arcade-root #quiz .game-giveup {
+  border: 1.5px solid var(--destructive);
+  background: transparent;
+  color: var(--destructive);
+  min-height: 44px;
+  padding: 6px 14px;
+}
+.arcade-root #quiz .game-giveup:hover {
+  background: color-mix(in oklab, var(--destructive) 12%, transparent);
+}
+.arcade-root #quiz .game-giveup.confirm {
+  background: var(--destructive);
+  color: var(--background);
+}
+.arcade-root #quiz .game-giveup:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+@media (max-width: 1050px) {
+  .arcade-root .quiz-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .arc-feature-copy {
+    padding: 33px;
+  }
+  .arcade-root .feature-actions {
+    gap: 14px;
+  }
+}
+@media (max-width: 740px) {
+  .arcade-root .featured {
+    grid-template-columns: 1fr 0.8fr;
+  }
+  .arc-feature-copy {
+    padding: 26px;
+  }
+  .arcade-root #featureTitle {
+    font-size: clamp(40px, 7vw, 55px);
+  }
+  .arcade-root .feature-label {
+    margin-bottom: 13px;
+  }
+  .arcade-root #featurePrompt {
+    margin-top: 14px;
+  }
+  .arcade-root .feature-actions {
+    margin-top: 18px;
+    gap: 8px 13px;
+  }
+  .arcade-root .quiz-card {
+    padding-inline: 14px;
+  }
+  .arcade-root .test-log {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .arcade-root .log-tools {
+    text-align: left;
+  }
+  .arcade-root .quiz-banner {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    padding: 22px;
+  }
+  .arcade-root #qTitle {
+    font-size: clamp(2.1rem, 7.5vw, 3rem);
+  }
+  .arcade-root .scoreboard {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 14px;
+  }
+  .arcade-root .scoreboard > div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .arcade-root .score-value {
+    margin-top: 0;
+    font-size: 1.85rem;
+  }
+  .arcade-root #scoreProgress {
+    margin-top: 8px;
+  }
+  .arcade-root #setupControls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .arcade-root #setupControls .modes {
+    flex-basis: 100%;
+  }
+  .arcade-root #quiz #startBtn {
+    width: 100%;
+    min-height: 48px;
+  }
+  .arcade-root .teamname {
+    display: none;
+  }
+  .arcade-root #qSourceCredit {
+    order: 1;
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 580px) {
+  .arcade-root .featured {
+    grid-template-columns: 1fr;
+  }
+  .arc-feature-copy {
+    padding: 25px 23px 23px;
+  }
+  .arcade-root #featureTitle {
+    font-size: clamp(48px, 12vw, 68px);
+  }
+  .arcade-root #featureTitle > span {
+    display: inline;
+  }
+  .arcade-root #featurePrompt {
+    max-width: 40ch;
+  }
+  .arcade-root .feature-art {
+    min-height: auto;
+    height: clamp(130px, 41vw, 205px);
+  }
+  .arcade-root .court-photo {
+    object-position: 50% 46%;
+  }
+  .arcade-root .library-section {
+    margin-top: 30px;
+  }
+  .arcade-root .quiz-filters {
+    gap: 6px;
+    margin: 12px 0 14px;
+  }
+  .arcade-root .filter-button {
+    padding: 8px 12px;
+  }
+  .arcade-root .quiz-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .arcade-root .quiz-card {
+    padding: 14px 16px 0;
+  }
+  .arcade-root .card-title {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 460px) {
+  .arcade-root .mode {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  .arcade-root .mode small {
+    font-size: 0.74rem;
+  }
+  .arcade-root .slots {
+    font-size: 0.84rem;
+  }
+  .arcade-root .slots td.team {
+    width: 34%;
+  }
+  .arcade-root .slots .chip {
+    font-size: 0.63rem;
+    padding-inline: 0.18rem;
+    margin-right: 2px;
+  }
+  .arcade-root .slots td.ans {
+    overflow-wrap: anywhere;
+  }
+  .arcade-root #sourceDetails summary {
+    gap: 4px 9px;
+    padding-inline: 12px;
+  }
+  .arcade-root #qSource {
+    display: block;
+  }
+  .arcade-root #qSource dd + dt {
+    margin-top: 8px;
+  }
+  .arcade-root .result-body,
+  .arcade-root .result-top {
+    padding-inline: 20px;
+  }
+  .arcade-root .giveup-row {
+    flex-wrap: wrap;
+  }
+}

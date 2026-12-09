@@ -1,5 +1,7 @@
 # GainBK (Ball Knowledge)
 
+**Current app:** [Play GainBK Daily](https://hardwood-history-weekly.lovable.app/) or open its [integrated Arcade](https://hardwood-history-weekly.lovable.app/arcade). The current web app source lives in [`apps/gainbk/`](apps/gainbk/). The original standalone Arcade and its GitHub Pages release remain available.
+
 GainBK is a basketball quiz game with 10 NBA quizzes (a 50-quiz library is in review on the `expand-library` branch) built from versioned data. Every quiz shows its source and an as-of date, so fans can tell whether the key is current.
 
 Course project: *Development with AI Founder Documentary*, Fall 2026. Owner: Jackson.
