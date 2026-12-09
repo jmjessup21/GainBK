@@ -86,13 +86,13 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** (1) download `archive/e0ef8f0.zip`, open `web/index.html`, finish Finals MVPs 1990s in Shootaround, click **History lesson & challenge**. (2) lovable.dev → *Hardwood History Weekly* → open the History panel and scroll Dec 8 from 10:03 am to 6:28 pm. (3) In Lovable chat history, scroll to the 3:40 pm reply that says credits ran out. (4) hardwood-history-weekly.lovable.app: Today, play a date blind (don't use Preview Mode), submit, Read the story. (5) Open the Dec 8 story to show the photo credit. (6) Click the Light/Dark switch, then **Arcade**, play one round. (7) On your phone: open the site, Share → Add to Home Screen, then launch it from the icon.
 
 ### 10 · Actual outcome (7:35–8:20)
-| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. The daily challenges are built, but I haven't hand-checked their facts yet, and nobody has tested the app on a real phone but me. And **[trust result: say honestly whether you measured it]**." |
+| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And **[trust result: say honestly whether you measured it]**." |
 
 **Runthrough:** scroll the Part 6 results table slowly, then the "What is verified and what isn't" section.
 
 ### 11 · Reflection and next (8:20–9:00)
 | 8:20–8:40 | **On camera** or voice over the journal | "I used four AI tools. They made me fast. They were also confidently wrong: a player's name, sixteen answers, a fan video passed off as the NBA's. My job turned into building the checks that catch that." |
-| 8:40–8:52 | Roadmap text | "Next: hand-check the daily challenges and the forty new quizzes, then test with fans I don't know." |
+| 8:40–8:52 | Roadmap text | "Next: check the forty new quizzes against a second source, then test with fans I don't know." |
 | 8:52–9:00+ | Credits | |
 
 **Credits card:** Created by Jackson · Built with Claude Code (Anthropic) · Part 4 redesign and history pilot: ChatGPT (OpenAI) with Figma · GainBK Daily built with Lovable · AI illustration: OpenAI image generation · AI video: **[tool]** · Sizzle voiceover: ElevenLabs (AI voice) · Captions: **[tool]**, corrected by hand · Data: NBA.com via nba_api; NBA.com history pages; manual checks against Basketball-Reference · Story photos: Wikimedia Commons, credited on each story page · Quiz examples: Sporcle (screen recordings for commentary) · Inspiration: Kenny Beecham, Nick Coutracos (@nick.knows.ball) · Music: **[track, artist, license]** · Testers: anonymous fans, recorded with consent · Generated shots are labeled on screen.
@@ -125,7 +125,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 | 1:06–1:10 | "GainBK. Ball knowledge… kept current." (0:46.5–0:49.5) | Logo | |
 | 1:10–1:16 | — music out | End card | **GainBK** · hardwood-history-weekly.lovable.app · Jackson · Fall 2026 · "Built with Claude Code, ChatGPT and Lovable. AI voiceover: ElevenLabs. Generated shots labeled." |
 
-**Truth check on the VO:** "24 daily challenges" means built, not hand-verified. That's fine for a teaser. Just don't add a "verified" label to the Daily screens.
+**Truth check on the VO:** "24 daily challenges" are built; you checked December's facts through their linked sources. Don't add a "verified" label to the Daily screens unless you say how they were checked.
 
 ### Loom recording plan for the reel
 
@@ -154,10 +154,10 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 **Three most important final changes across both films (suggested; keep the ones that are true):**
 1. Add version tags (v0.1 → GainBK Daily) to every screen recording so viewers can tell which build they're seeing and when.
-2. Say on screen that the GainBK Daily facts aren't hand-checked yet, so the outcome doesn't look more verified than it is.
+2. Say on screen how the GainBK Daily facts were checked (through the linked sources), so the outcome doesn't look more verified than it is.
 3. Fix auto-caption errors on player names, and keep the "AI-generated" and "AI voiceover" labels on screen for the full shot in both films.
 
-**Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes and 24 daily challenges not hand-checked; no real-phone test; NFL not built.
+**Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes not hand-checked; daily facts checked through links only, with no written log; no real-phone test; NFL not built.
 
 **Edit handoff:** Clipchamp/CapCut project at **[link]**; Loom clips at **[Loom folder link]**; ElevenLabs flow "GainBK sizzle reel voiceover"; timeline screenshots and asset list in `docs/edit-handoff/`.
 

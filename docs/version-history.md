@@ -35,7 +35,7 @@
 
 - **Arcade quizzes (10):** every key hand-checked against a second source, then matched by live NBA.com data. Verified.
 - **40 library quizzes:** pulled from NBA.com but not hand-checked. Draft, on the `expand-library` branch only.
-- **GainBK Daily (24 dates, 96 questions):** the facts came from ChatGPT's prompts. Lovable checked that the source links open, **not that each page supports each fact**, and Jackson hasn't hand-checked them yet. Say this on camera.
+- **GainBK Daily (24 dates, 96 questions):** the facts came from ChatGPT's prompts. Lovable checked that the source links open. **Jackson then checked the December facts through the links on each quiz page** (not against raw data files, as with the arcade keys). Say how you checked them on camera.
 - **Not tested on real phones,** Safari, Firefox or screen readers (Lovable's own report). Lovable tested in emulated iPhone and Android browsers only.
 
 ## How to open an old version for filming

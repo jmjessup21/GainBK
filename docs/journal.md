@@ -123,6 +123,13 @@ One living file, following the course's **compressed shared journal template**. 
 - **Decision/next:** Jackson fills the items marked *(Jackson: …)* and the capture index with his real recordings.
 - **AI use and judgment:** Claude reorganized existing entries only; no results, dates or evidence were added that aren't in the Git history or test logs.
 
+### 2026-12-08 · GainBK Daily facts checked (December) · no code change
+- **Who and work:** Jackson checked the December daily quizzes against the source links on each quiz page (NBA.com and the other credited pages).
+- **Evidence:** his account in [part7-reflection.md](part7-reflection.md); the links in [`daily-content.ts`](../apps/gainbk/src/lib/daily-content.ts) and [`story-media.ts`](../apps/gainbk/src/lib/story-media.ts). *(Jackson: add notes or a short log of what you checked and anything you corrected.)*
+- **Observation/test:** Checked through the linked pages, not against raw data files the way the arcade keys were checked with `check_keys.py`.
+- **Decision/next:** December Daily treated as checked via links; record any fact that didn't match.
+- **AI use and judgment:** The facts were AI-written (ChatGPT prompts, Lovable build); this was the human check.
+
 <!-- Add new entries above this line, newest last. Template (all five fields):
 ### YYYY-MM-DD · Build vX.Y · commit [`abc1234`](https://github.com/jmjessup21/GainBK/commit/abc1234) · time CT
 - **Who and work:**
@@ -163,7 +170,7 @@ Meaningful uses only, oldest first. Each row: task, tool, prompt excerpt, output
 | 12-05 | Build (data) | Claude Code | Write a generator for 40 more quizzes from NBA.com | `scripts/generate_nba_library.py` | Run on Jackson's PC; retired endpoint quizzes dropped, not guessed; kept off the live site until hand-checked | [`e8dd23c`](https://github.com/jmjessup21/GainBK/commit/e8dd23c), [`c36b568`](https://github.com/jmjessup21/GainBK/commit/c36b568) |
 | 12-05 | Learning-design pilot | ChatGPT | History lesson and transfer questions after the 1990s Finals MVP quiz | `web/history.js`, test | Answer cues removed in a second pass | [`a67777e`](https://github.com/jmjessup21/GainBK/commit/a67777e), [`e0ef8f0`](https://github.com/jmjessup21/GainBK/commit/e0ef8f0) |
 | 12-08 | Prompt writing | ChatGPT | Turned Jackson's requests into detailed Lovable build prompts ("Implement Jackson's latest request: …") | 8 build prompts | Jackson's own words quoted inside them; constraints (no publishing, no GitHub changes) set per prompt | Lovable chat history |
-| 12-08 | Build | Lovable | GainBK Weekly, then GainBK Daily: 24 dated challenges, blind quiz, stories, theme, Arcade, home-screen install | Web app, 62 tests | Jackson rejected the cool-white theme; Lovable rejected a fan-channel video link; Daily facts not yet hand-checked | Lovable `4797371` → `e2e5e32`; [`014c3d4`](https://github.com/jmjessup21/GainBK/commit/014c3d4) |
+| 12-08 | Build | Lovable | GainBK Weekly, then GainBK Daily: 24 dated challenges, blind quiz, stories, theme, Arcade, home-screen install | Web app, 62 tests | Jackson rejected the cool-white theme; Lovable rejected a fan-channel video link; Jackson later checked the December facts through the links on each quiz page | Lovable `4797371` → `e2e5e32`; [`014c3d4`](https://github.com/jmjessup21/GainBK/commit/014c3d4) |
 | 12-08 | Release | ChatGPT | Export the published Lovable app into the repo | `apps/gainbk/` | Original arcade and GitHub Pages left as they were | [`014c3d4`](https://github.com/jmjessup21/GainBK/commit/014c3d4) |
 | 12-08 | Documentation | Claude | Rebuild all scripts around the version history | Part 5 and Part 1–4 scripts | Jackson to confirm PC folder mapping and prompt flow | [`b1acd3c`](https://github.com/jmjessup21/GainBK/commit/b1acd3c) |
 | 12-08 | Sizzle audio | ElevenLabs (eleven_v4) | "This quiz has almost eight thousand plays… Ball knowledge, kept current." | 49 s VO, 2 takes, plus a 7.5 s fix line | First take said "sketch on a whiteboard… that same night", which was wrong; the fix line replaces it | ElevenLabs flow "GainBK sizzle reel voiceover" |
@@ -194,7 +201,7 @@ Title · author/organization · date · link · how it informed GainBK. Sources 
 | 12 | All-time leaders | NBA.com (via nba_api) | pulled 2026-12-05 6:40 am | https://www.nba.com/stats/alltime-leaders | Career-leader keys, stats and team histories ([snapshot](../data/snapshots/2026-12-05-alltimeleaders-summary.json)) |
 | 13 | Kenny Beecham Sporcle videos | Kenny Beecham (Enjoy Basketball, KOT4Q) | accessed 2026-12-04 | https://youtu.be/oJp-quZVAM8 | Inspiration: fans playing Sporcle quizzes |
 | 14 | Nick Knows Ball | Nick Coutracos (@nick.knows.ball) | accessed 2026-12-04 | https://www.tiktok.com/@nick.knows.ball | Inspiration: niche ball-knowledge audience |
-| 15 | GainBK Daily story media and facts | Wikimedia Commons, NBA.com, team sites (credited per item) | added 2026-12-08 | [`story-media.ts`](../apps/gainbk/src/lib/story-media.ts), [`daily-content.ts`](../apps/gainbk/src/lib/daily-content.ts) | Per-story photo credits and source links. Facts not yet hand-checked |
+| 15 | GainBK Daily story media and facts | Wikimedia Commons, NBA.com, team sites (credited per item) | added 2026-12-08 | [`story-media.ts`](../apps/gainbk/src/lib/story-media.ts), [`daily-content.ts`](../apps/gainbk/src/lib/daily-content.ts) | Per-story photo credits and source links. Jackson checked December's facts through these links |
 
 ## Documentary capture index
 
@@ -226,5 +233,5 @@ Solo project: every product decision, hand check and fan test is Jackson's. AI t
 | Jackson | Records and edits the documentary, sizzle reel and progress videos | *(capture index above)* | — |
 | Claude / Claude Code | v0.1–v0.4, scripts, tests, library generator, docs and scripts | commits co-authored "Claude" in the [Git history](https://github.com/jmjessup21/GainBK/commits/main) | Reviewed and tested by Jackson |
 | ChatGPT (+ Figma, OpenAI image gen) | Part 4 redesign, history pilot, Lovable prompts, app export | [`eef47e3`](https://github.com/jmjessup21/GainBK/commit/eef47e3), [`a67777e`](https://github.com/jmjessup21/GainBK/commit/a67777e), [`014c3d4`](https://github.com/jmjessup21/GainBK/commit/014c3d4) | Reviewed by Jackson |
-| Lovable | Built GainBK Daily and the integrated Arcade | Lovable edit history, [`apps/gainbk/`](../apps/gainbk/) | Facts pending Jackson's hand check |
+| Lovable | Built GainBK Daily and the integrated Arcade | Lovable edit history, [`apps/gainbk/`](../apps/gainbk/) | Jackson checked December's facts via the linked sources |
 | ElevenLabs | Sizzle-reel voiceover | ElevenLabs flow | Wrong first-take line replaced |
