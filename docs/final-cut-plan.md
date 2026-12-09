@@ -71,7 +71,7 @@ VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.
 | Title, key-check, results, AI-illustration, end cards (1920×1080 PNG) | Project files `final-cut/` |
 | Sketch | Project files `Initial Draft - GainBK Quiz look.png` |
 | Malone clip | [Loom, 0:14](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) |
-| Music | Clipchamp stock or YouTube Audio Library; note title and license |
+| Music | "Morning" by Scandinavianz, [Audio Library](https://www.audiolibrary.com.co/scandinavianz/morning); credit required |
 
 ## Final test
 

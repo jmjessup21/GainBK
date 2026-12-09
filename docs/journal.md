@@ -231,6 +231,7 @@ Name files `YYYY-MM-DD_short-description.ext`; keep large video in shared storag
 | *(Jackson)* | *(tester recordings, `YYYY-MM-DD_tester-N.mp4`)* | | Test | |
 | 12-09 | Project files `final-cut/` (5 PNG cards); ElevenLabs flow (VO + AI video) | Edit assets for both films | Documentary | |
 | 12-09 | [Malone clip (Loom, 0:14)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) | Arcade: "malone" fills both Malones | Sizzle | ★ |
+| 12-09 | ["Morning" by Scandinavianz (Audio Library)](https://www.audiolibrary.com.co/scandinavianz/morning) | Music for both films; free to use with credit to the author | Documentary | |
 | *(Jackson)* | *(final exports of both films)* | | Documentary | |
 
 ## Contributions
