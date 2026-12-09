@@ -23,11 +23,24 @@
 
 **Setup:** [test laptop, build version, dates]. **Limitations:** five testers known to me; automated cases written by me and AI; NBA only. **Unproven:** long-term learning benefit; whether strangers trust it; weekly refresh at scale.
 
-## Package checklist
-- [ ] Documentary (MP4) and sizzle reel (MP4), titled "GainBK · Ball Knowledge · Jackson", with captions (burned in or .srt)
-- [ ] Repo access for the instructor (Settings → Collaborators) or a zip of the repo
-- [ ] `docs/journal.md` (journal, AI log, sources, capture index, contributions) up to date
-- [ ] Test logs in `docs/test-logs/`, final results note above filled in
-- [ ] Edit project files or timeline screenshots + asset list for both films
-- [ ] Progress videos for Parts 2–4 linked in the journal
-- [ ] Individual reflection submitted separately
+## Final submission checklist (from the brief)
+
+Status as of Dec 8, 2026, 8:45 pm CT. ✅ done · 🟡 partly done · ⬜ not started. Tick each box only when it's true.
+
+| # | Brief item | What it means in plain terms | Status | What's still needed |
+|---|---|---|---|---|
+| 1 | Submitted the first four checkpoint packages and their dated 1–2 min progress videos | Parts 1–4 each get a short written update plus a dated 1–2 min video uploaded to Blackboard | 🟡 Written updates exist ([Part 1](part1-concept-brief.md), [2](part2-early-prototype.md), [3](part3-working-build.md), [4](part4-iteration-story.md)); scripts in [progress-video-scripts.md](progress-video-scripts.md) | Record the 4 progress videos, fill the Part 3/4 [brackets], submit any package not yet on Blackboard |
+| 2 | Submitted the Dec 1 rough cuts plus one combined revision memo | A watchable rough documentary, a rough sizzle reel, and a ≤500-word memo on what you'll fix | 🟡 Scripts and memo draft in [part5-scripts.md](part5-scripts.md) | Record/assemble both rough cuts; fill the memo's feedback and handoff-link blanks |
+| 3 | Built a functional project or honestly documented the tested partial outcome | Something real that works, with its limits stated | ✅ Arcade (10 verified quizzes) live; GainBK Daily live; limits in [version-history.md](version-history.md) | Keep the "what isn't verified" list honest in the films |
+| 4 | Preserved dated evidence from at least four distinct stages | Proof with dates from 4+ stages (plan, prototype, test, revision…) | ✅ Concept (Dec 4), prototype v0.1 (Dec 4), tests + key check (Dec 4–5), redesign (Dec 5), Daily (Dec 8): commits and test logs | Add your recordings to the capture index in the [journal](journal.md) |
+| 5 | Documented at least two evidence-based iteration decisions | Two changes you made because a test or feedback showed a problem | ✅ Six in the [journal](journal.md#iteration-decisions-evidence-based); #1 matching and #2 key check are the strongest | Pick the two for the statement above |
+| 6 | Completed a final test tied to stated criteria and reported result and limits | Re-test against the 5 success criteria from the concept brief and write down the real numbers | 🟡 Automated tests and key check done; results table below has blanks | Run fan round 2 (trust vs Sporcle) or say it wasn't measured; fill the table |
+| 7 | 5–10 min documentary with captions, clear audio, credits, truthful AI labels | The main film, captioned, with credits and "AI-generated" labels on generated shots | ⬜ Script ready ([part5-scripts.md](part5-scripts.md)) | Record, edit, caption, export MP4 titled with team name and title |
+| 8 | Separate 60–90 s sizzle reel with captions/labels, audio, credits, AI labels | A short standalone teaser, not a clip of the documentary | 🟡 Script and ElevenLabs voiceover done | Record clips L1–L7, assemble, caption, export MP4 |
+| 9 | AI image + AI video used appropriately, plus an AI log with task, prompt, output, judgment, result, evidence | The films must use an AI image tool and an AI video tool, and the log must show your judgment | 🟡 AI image done (`courtside.webp`); AI log complete through Dec 8 | Make the 5–8 s AI video shot; log it and the caption tool |
+| 10 | Project files, access/instructions, source assets, editable edit projects or timeline/asset handoffs | The code plus your Clipchamp/CapCut project (or timeline screenshots + asset list) for both films | 🟡 Code, README, test instructions in repo | Add `docs/edit-handoff/` with timeline screenshots and asset list, or the project link |
+| 11 | Updated the shared journal/source index and contribution evidence | The one journal file is current, with sources and who did what | ✅ [journal.md](journal.md) follows the compressed template | Fill the *(Jackson: …)* notes and capture-index rows |
+| 12 | Given the instructor private access or a reviewable offline alternative | The instructor can open everything | 🟡 Repo is public; live sites are public | Share the video/storage folder with the instructor; or attach a repo ZIP |
+| 13 | Submitted one 400–600 word individual reflection | Your own essay, submitted separately | ⬜ Outline in [part7-reflection-outline.md](part7-reflection-outline.md) | Write and submit it yourself |
+
+Also due in the package: the final project statement and results note above (≤500 words, blanks to fill).

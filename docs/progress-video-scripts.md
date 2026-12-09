@@ -1,6 +1,6 @@
 # Progress video scripts, Parts 1–4 (with version history)
 
-*GainBK · Jackson · updated Dec 9, 2026. Replaces the script sections at the bottom of the Part 2–4 docs. The documentary and sizzle reel are in [part5-scripts.md](part5-scripts.md). Versions and commits: [version-history.md](version-history.md).*
+*GainBK · Jackson · updated Dec 8, 2026. Replaces the script sections at the bottom of the Part 2–4 docs. The documentary and sizzle reel are in [part5-scripts.md](part5-scripts.md). Versions and commits: [version-history.md](version-history.md).*
 
 **Rules for all four.** 1–2 minutes each (these run 1:30). Screen recording plus your voice; camera optional. **Put the recording date on the title card**, and tag each screen with the version and the date it was made ("v0.2 · made Dec 4"). If you record today, say "recorded December [X]" rather than pretending it's the checkpoint date. Show only the version that existed at that checkpoint. Loom (screen + mic) works well for these.
 

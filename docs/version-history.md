@@ -1,6 +1,6 @@
 # GainBK version history
 
-*One table for every script, video and memo. Times are Central (CT). Built Dec 9, 2026 from the Git history, the Lovable project's edit log, and the files in the shared project folder. Every row links to evidence you can show on screen.*
+*One table for every script, video and memo. Times are Central (CT). Built Dec 8, 2026 from the Git history, the Lovable project's edit log, and the files in the shared project folder. Every row links to evidence you can show on screen.*
 
 **Who did what.** Jackson made the product calls and did every hand check and fan test. **Claude / Claude Code** built v0.1 to v0.4, the library and the docs. **ChatGPT** did the Part 4 redesign (with Figma and OpenAI image generation), the history-lesson pilot, wrote the build prompts for Lovable from Jackson's requests, and exported the finished Lovable app into this repo. **Lovable** built GainBK Daily. **ElevenLabs** made the sizzle-reel voiceover.
 
@@ -29,7 +29,7 @@
 | 16 | Light / Dark + typewriter font | Dec 8, 5:50 pm | **Lovable**, from Jackson's feedback | Jackson rejected the cool-white background: kept the cream, added a Light/Dark switch, typewriter font (IBM Plex Mono) on stories | Lovable `618f883` | — |
 | 17 | **Arcade + phones** | Dec 8, 6:28 pm | **Lovable** | The original GainBK arcade now runs inside the app at `/arcade` (code copied unchanged from commit `744c1d6`); add-to-home-screen on iPhone and Android; 62 tests pass | Lovable `e2e5e32`; live at hardwood-history-weekly.lovable.app | — |
 | 18 | Into the repo | Dec 8, 6:43 pm | **ChatGPT** | Exported the published Lovable app into `apps/gainbk/`; original arcade and GitHub Pages kept | commit `014c3d4` | — |
-| 19 | Sizzle voiceover | Dec 9 | **ElevenLabs** (eleven_v4, voice "Jacob L.") | AI voiceover for the sizzle reel | ElevenLabs flow "GainBK sizzle reel voiceover" | `sizzle-reel/` (project files) |
+| 19 | Sizzle voiceover | Dec 8 | **ElevenLabs** (eleven_v4, voice "Jacob L.") | AI voiceover for the sizzle reel | ElevenLabs flow "GainBK sizzle reel voiceover" | `sizzle-reel/` (project files) |
 
 ## What is verified and what isn't
 

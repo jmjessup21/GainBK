@@ -1,6 +1,6 @@
 # Part 5 · Documentary and sizzle scripts, revision memo
 
-*GainBK · Jackson · updated Dec 9, 2026 with the full version history, including the ChatGPT and Lovable changes ([version-history.md](version-history.md)).*
+*GainBK · Jackson · updated Dec 8, 2026 with the full version history, including the ChatGPT and Lovable changes ([version-history.md](version-history.md)).*
 
 Speak in your own words; the lines are a guide. Everything below is real unless it's in **[brackets]**: those are blanks only you can fill (list at the end). **Label every AI-generated shot on screen** for its whole duration: "AI-generated illustration", "AI-generated video" or "AI voiceover".
 

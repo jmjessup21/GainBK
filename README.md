@@ -29,7 +29,7 @@ The [Part 4 design in Figma](https://www.figma.com/design/aHfLsEI7hl776DB8d0EqPC
 | `scripts/seed_manual.py` | Writes the hand-entered quizzes (run once) |
 | `scripts/fetch_nba_leaders.py` | Refreshes career-leader quizzes from NBA.com via `nba_api` (run on your own computer) |
 | `tests/test_matcher.js` | Answer-matching test (accepts correct, rejects wrong) |
-| `docs/` | Journal, AI log, test logs, checkpoint updates |
+| `docs/` | [Journal](docs/journal.md) (build log, AI log, sources, contributions), [concept brief](docs/part1-concept-brief.md), checkpoint updates, [final checklist](docs/part6-final-package.md), test logs |
 
 ## Rebuild after editing data
 
