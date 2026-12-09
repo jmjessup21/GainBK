@@ -86,7 +86,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** (1) download `archive/e0ef8f0.zip`, open `web/index.html`, finish Finals MVPs 1990s in Shootaround, click **History lesson & challenge**. (2) lovable.dev → *Hardwood History Weekly* → open the History panel and scroll Dec 8 from 10:03 am to 6:28 pm. (3) In Lovable chat history, scroll to the 3:40 pm reply that says credits ran out. (4) hardwood-history-weekly.lovable.app: Today, play a date blind (don't use Preview Mode), submit, Read the story. (5) Open the Dec 8 story to show the photo credit. (6) Click the Light/Dark switch, then **Arcade**, play one round. (7) On your phone: open the site, Share → Add to Home Screen, then launch it from the icon.
 
 ### 10 · Actual outcome (7:35–8:20)
-| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And **[trust result: say honestly whether you measured it]**." |
+| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And all five testers I asked said the Verified label and visible sources beat Sporcle, though that was a comparison, not a trust score." |
 
 **Runthrough:** scroll the Part 6 results table slowly, then the "What is verified and what isn't" section.
 
@@ -166,7 +166,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 ---
 
 ## What's still blank (only you can fill these)
-1. **Trust vs Sporcle:** ask testers "1–5, how much do you trust each?" or say on camera it wasn't measured.
+1. ~~Trust vs Sporcle~~ **Done:** 5 of 5 testers preferred the Verified label and visible sources (qualitative). Say it that way on camera.
 2. **AI video:** make the 5–8 s shot; log its tool and prompt.
 3. **Captions tool** and **music** (track, artist, license).
 4. **Footage links:** add your Loom clips to the capture index in `docs/journal.md`.

@@ -14,12 +14,12 @@
 
 | Criterion | Target | Actual | Met? |
 |---|---|---|---|
-| Quizzes live | 30 (15/league) | [10 NBA, 0 NFL] | [No: scope cut to NBA MVP] |
-| Keys match a second source | All at release | [N/10 quizzes, N/100 slots] | |
-| Data changes reach quizzes | ≤7 days | [refresh run on DATE; manual, not scheduled] | |
-| Correct answers accepted | ≥95% | Automated 100%; fans [N%] | |
-| Wrong answers accepted | <1% | Automated 0%; fans [N] | |
-| Testers trust GainBK more than Sporcle | 4 of 5 | [N of 5] | |
+| Quizzes live | 30 (15/league) | 10 verified NBA quizzes, 0 NFL (+ 24 GainBK Daily challenges, a new format) | No: scope cut to NBA |
+| Keys match a second source | All at release | 10/10 quizzes, 100/100 slots after fixing 16 AI-drafted slots; 40 library quizzes not hand-checked | Yes, for the 10 live quizzes |
+| Data changes reach quizzes | ≤7 days | Same day: NBA.com refresh run Dec 5, 06:40 CT; run by hand, not scheduled | Once, not automated |
+| Correct answers accepted | ≥95% | Automated 526/526 (100%); fan rate not measured | Automated only |
+| Wrong answers accepted | <1% | Automated 0/680 (0%); fan rate not measured | Automated only |
+| Testers trust GainBK more than Sporcle | 4 of 5 | 5 of 5 testers said GainBK's Verified label and visible sources were better than Sporcle's (asked as a comparison, not a 1–5 trust rating) | Yes, qualitative |
 
 **Setup:** [test laptop, build version, dates]. **Limitations:** five testers known to me; automated cases written by me and AI; NBA only. **Unproven:** long-term learning benefit; whether strangers trust it; weekly refresh at scale.
 

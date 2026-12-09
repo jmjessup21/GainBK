@@ -130,6 +130,11 @@ One living file, following the course's **compressed shared journal template**. 
 - **Decision/next:** December Daily treated as checked via links; record any fact that didn't match.
 - **AI use and judgment:** The facts were AI-written (ChatGPT prompts, Lovable build); this was the human check.
 
+### 2026-12-09 · Fan test round 2 (5 testers) · trust vs Sporcle (reported Dec 9)
+- **Who and work:** Jackson ran five testers and asked them to compare GainBK with Sporcle.
+- **Observation/test:** All 5 of 5 said GainBK's Verified label and being able to see where each answer comes from were better than Sporcle. This is a qualitative comparison, not a 1–5 trust rating; no numeric scores were recorded. *(Jackson: add the date and the build they played.)*
+- **Decision/next:** Counts toward the "4 of 5 trust GainBK more" criterion as met, qualitatively. Next test: a 1–5 trust rating with fans I don't know.
+
 <!-- Add new entries above this line, newest last. Template (all five fields):
 ### YYYY-MM-DD · Build vX.Y · commit [`abc1234`](https://github.com/jmjessup21/GainBK/commit/abc1234) · time CT
 - **Who and work:**
@@ -225,7 +230,8 @@ Name files `YYYY-MM-DD_short-description.ext`; keep large video in shared storag
 | 12-09 | [Progress video 4 (Loom, 1:44)](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | Part 4: "version 3" (ChatGPT + Figma redesign): library with filters; 40 more quizzes didn't change much, so a new direction | Iteration | |
 | *(Jackson)* | *(tester recordings, `YYYY-MM-DD_tester-N.mp4`)* | | Test | |
 | 12-09 | Project files `final-cut/` (5 PNG cards); ElevenLabs flow (VO + AI video) | Edit assets for both films | Documentary | |
-| *(Jackson)* | *(Malone clip, final exports of both films)* | | Documentary | |
+| 12-09 | [Malone clip (Loom, 0:14)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) | Arcade: "malone" fills both Malones | Sizzle | ★ |
+| *(Jackson)* | *(final exports of both films)* | | Documentary | |
 
 ## Contributions
 

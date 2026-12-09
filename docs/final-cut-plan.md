@@ -4,9 +4,9 @@
 
 ## Your to-do list, in order
 
-1. **Final test decision (10 min).** Either run fan round 2 (below) or use the "not measured" wording. Don't invent a trust score.
+1. ~~Final test~~ **Done:** 5 of 5 testers preferred the Verified label and visible sources to Sporcle (qualitative).
 2. **Download assets (15 min):** the Loom MP4s (Download button on each Loom), plus from the ElevenLabs flow *"GainBK sizzle reel voiceover"* the VO take, the fix line and the AI video. Put them in one folder with the cards from `final-cut/` in the project files.
-3. **Record one 6-second clip (5 min):** live Arcade → Career Rebounds → type "malone" so both Malones fill. The sizzle VO needs it.
+3. ~~Malone clip~~ **Done** ([Loom](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142)).
 4. **Sizzle rough → final (45 min)** in Clipchamp, using the edit plan below.
 5. **Documentary final (1–2 h)** in Clipchamp: import the rough cut, apply the trim/insert list, add the cards.
 6. **Captions:** Clipchamp auto-captions on both films, then fix player names by hand. Log the tool in the AI log.
@@ -52,7 +52,7 @@ VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.
 | 0:10–0:15 | "So I built GainBK. An NBA quiz that knows what year it is." | PV3 2:58–3:07 (LeBron now shows Philly) | "v0.4 · Dec 5" |
 | 0:15–0:23 | Fix line: "December fourth: a hand-drawn sketch and a concept brief…" | Sketch PNG 3 s → RC 2:54–3:05 (Claude's HTML mockup) | "Built with Claude Code" |
 | 0:23–0:31 | "Then I checked the AI's answer keys by hand… caught and fixed." | `card-keycheck.png` 4 s → PV3 3:07–3:19 (Westbrook 8th → 5th) | |
-| 0:31–0:37 | "Fans played it… both Malones count." | **New clip:** Arcade, "malone" fills both | "Built from fan feedback" |
+| 0:31–0:37 | "Fans played it… both Malones count." | [Malone clip (Loom)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142), trim to 6 s | "Built from fan feedback" |
 | 0:37–0:40 | "ChatGPT redesigned the look." | PV4 0:00–0:27 (old blocks → library with filters), sped up | "ChatGPT + Figma" |
 | 0:40–0:44 | music | AI video | **"AI-generated video"** |
 | 0:44–0:54 | "Lovable turned it into GainBK Daily… built right in." | RC 6:49–7:20 (daily story, clip, 4/4 quiz) | "GainBK Daily · built with Lovable" |
@@ -70,7 +70,7 @@ VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.
 | AI video (6 s) | Same ElevenLabs flow, LTX-2 node → Download |
 | Title, key-check, results, AI-illustration, end cards (1920×1080 PNG) | Project files `final-cut/` |
 | Sketch | Project files `Initial Draft - GainBK Quiz look.png` |
-| Malone clip | You record it (to-do 3) |
+| Malone clip | [Loom, 0:14](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) |
 | Music | Clipchamp stock or YouTube Audio Library; note title and license |
 
 ## Final test
