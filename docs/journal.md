@@ -130,9 +130,9 @@ One living file, following the course's **compressed shared journal template**. 
 - **Decision/next:** December Daily treated as checked via links; record any fact that didn't match.
 - **AI use and judgment:** The facts were AI-written (ChatGPT prompts, Lovable build); this was the human check.
 
-### 2026-12-09 · Fan test round 2 (5 testers) · trust vs Sporcle (reported Dec 9)
-- **Who and work:** Jackson ran five testers and asked them to compare GainBK with Sporcle.
-- **Observation/test:** All 5 of 5 said GainBK's Verified label and being able to see where each answer comes from were better than Sporcle. This is a qualitative comparison, not a 1–5 trust rating; no numeric scores were recorded. *(Jackson: add the date and the build they played.)*
+### Dec 5–9 · Fan test round 2 (5 testers): Version 2, then the published app (reported Dec 9)
+- **Who and work:** Jackson ran five testers. They first played **Version 2** (v0.3–v0.4, Jackson's numbering; see [version-history.md](version-history.md)); their feedback fed the changes from Version 2 to the **published app** (GainBK Daily + Arcade). They then played the published app and compared it with Sporcle.
+- **Observation/test:** All 5 of 5 said GainBK's Verified label and being able to see where each answer comes from were better than Sporcle. This is a qualitative comparison, not a 1–5 trust rating; no numeric scores were recorded. *(Jackson: add the date of each session.)*
 - **Decision/next:** Counts toward the "4 of 5 trust GainBK more" criterion as met, qualitatively. Next test: a 1–5 trust rating with fans I don't know.
 
 <!-- Add new entries above this line, newest last. Template (all five fields):
