@@ -19,7 +19,7 @@
 | Data changes reach quizzes | ≤7 days | Same day: NBA.com refresh run Dec 5, 06:40 CT; run by hand, not scheduled | Once, not automated |
 | Correct answers accepted | ≥95% | Automated 526/526 (100%); fan rate not measured | Automated only |
 | Wrong answers accepted | <1% | Automated 0/680 (0%); fan rate not measured | Automated only |
-| Testers trust GainBK more than Sporcle | 4 of 5 | 5 of 5 testers, after playing Version 2 and then the published app, said GainBK's Verified label and visible sources were better than Sporcle's (asked as a comparison, not a 1–5 trust rating) | Yes, qualitative |
+| Testers trust GainBK more than Sporcle | 4 of 5 | 5 of 5 testers, on Dec 9 after playing the published app (they had tested an earlier build on Dec 4), said GainBK's Verified label and visible sources were better than Sporcle's (asked as a comparison, not a 1–5 trust rating) | Yes, qualitative |
 
 **Setup:** [test laptop, build version, dates]. **Limitations:** five testers known to me; automated cases written by me and AI; NBA only. **Unproven:** long-term learning benefit; whether strangers trust it; weekly refresh at scale.
 
