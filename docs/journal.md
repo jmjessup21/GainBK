@@ -125,7 +125,7 @@ One living file, following the course's **compressed shared journal template**. 
 
 ### 2026-12-08 · GainBK Daily facts checked (December) · no code change
 - **Who and work:** Jackson checked the December daily quizzes against the source links on each quiz page (NBA.com and the other credited pages).
-- **Evidence:** his account in [part7-reflection.md](part7-reflection.md); the links in [`daily-content.ts`](../apps/gainbk/src/lib/daily-content.ts) and [`story-media.ts`](../apps/gainbk/src/lib/story-media.ts). *(Jackson: add notes or a short log of what you checked and anything you corrected.)*
+- **Evidence:** his account in [part7-reflection.md](part7-reflection.md); the links in [`daily-content.ts`](../apps/gainbk/src/lib/daily-content.ts) and [`story-media.ts`](../apps/gainbk/src/lib/story-media.ts). *(Jackson: I did not have to correct any link as they all had present information from the article or subreading from the page linked as well as source-imaging correlating to the correct link as well - no harmful links)*
 - **Observation/test:** Checked through the linked pages, not against raw data files the way the arcade keys were checked with `check_keys.py`.
 - **Decision/next:** December Daily treated as checked via links; record any fact that didn't match.
 - **AI use and judgment:** The facts were AI-written (ChatGPT prompts, Lovable build); this was the human check.
