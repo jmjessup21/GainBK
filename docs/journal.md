@@ -174,6 +174,9 @@ Meaningful uses only, oldest first. Each row: task, tool, prompt excerpt, output
 | 12-08 | Release | ChatGPT | Export the published Lovable app into the repo | `apps/gainbk/` | Original arcade and GitHub Pages left as they were | [`014c3d4`](https://github.com/jmjessup21/GainBK/commit/014c3d4) |
 | 12-08 | Documentation | Claude | Rebuild all scripts around the version history | Part 5 and Part 1–4 scripts | Jackson to confirm PC folder mapping and prompt flow | [`b1acd3c`](https://github.com/jmjessup21/GainBK/commit/b1acd3c) |
 | 12-08 | Sizzle audio | ElevenLabs (eleven_v4) | "This quiz has almost eight thousand plays… Ball knowledge, kept current." | 49 s VO, 2 takes, plus a 7.5 s fix line | First take said "sketch on a whiteboard… that same night", which was wrong; the fix line replaces it | ElevenLabs flow "GainBK sizzle reel voiceover" |
+| 12-09 | AI video shot | ElevenLabs (LTX-2 video) | "Slow push-in over a dark navy surface: glowing cream and orange basketball statistics drift upward like particles, then snap into rounded pill-shaped rows of an empty quiz grid… No logos, no readable words, no people." | One 6 s clip (one take) | Illustrative only, labeled "AI-generated video" in both films; shows no real data. LTX-2 chosen over Seedance on cost (2,182 vs 6,497 credits) | ElevenLabs flow "GainBK sizzle reel voiceover" |
+| 12-09 | Edit prep | Claude | Results card, key-check card, title/end cards; documentary trim list; sizzle edit plan | 5 PNG cards, [final-cut-plan.md](final-cut-plan.md) | Results card uses only logged results; trust row says "Not measured" | project files `final-cut/` |
+| 12-09 | Captions | **[Clipchamp auto-captions, or the tool you use]** | Auto-captions for both films | Caption track | Jackson corrects player names by hand | **[export]** |
 | *(to add)* | Documentary (AI video) | *(tool)* | *(prompt)* | *(clip)* | *(what you kept or cut)* | *(file in capture index)* |
 | *(to add)* | Documentary (captions) | *(tool)* | Auto-captions | Caption track | *(names fixed by hand)* | *(.srt file)* |
 
@@ -221,7 +224,8 @@ Name files `YYYY-MM-DD_short-description.ext`; keep large video in shared storag
 | 12-09 | [Documentary rough cut (Loom, 10:26)](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2) | Full arc from Sporcle to GainBK Daily, reflection and next steps; no sizzle cut yet | Rough cut | ★ Daily demo 6:49–7:50 |
 | 12-09 | [Progress video 4 (Loom, 1:44)](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | Part 4: "version 3" (ChatGPT + Figma redesign): library with filters; 40 more quizzes didn't change much, so a new direction | Iteration | |
 | *(Jackson)* | *(tester recordings, `YYYY-MM-DD_tester-N.mp4`)* | | Test | |
-| *(Jackson)* | *(Loom clips L1–L7 from part5-scripts.md, AI video shot, ElevenLabs VO file)* | | Documentary | |
+| 12-09 | Project files `final-cut/` (5 PNG cards); ElevenLabs flow (VO + AI video) | Edit assets for both films | Documentary | |
+| *(Jackson)* | *(Malone clip, final exports of both films)* | | Documentary | |
 
 ## Contributions
 
