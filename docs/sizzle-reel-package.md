@@ -1,6 +1,6 @@
 # GainBK sizzle reel: complete package
 
-**Finished reel (Dec 10): [Loom, 1:18](https://www.loom.com/share/9d299607705841dd8be4f29de9376be8). File: project files `sizzle-reel/gainbk-sizzle-reel.mp4`.** Assembled with ffmpeg from the Looms, ElevenLabs VO + fix line + AI video, the cards and "Morning". Final timings differ slightly from the plan below (AI illustration card 0:37–0:39, Figma 0:39–0:41, AI video 0:41–0:44, credits 1:10–1:18). Everything below is kept so you can recut it in Clipchamp.
+**Finished reel (Dec 10): [Loom, 1:18](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4). File: project files `sizzle-reel/gainbk-sizzle-reel.mp4`.** Assembled with ffmpeg from the Looms, ElevenLabs VO + fix line + AI video, the cards and "Morning". Final timings differ slightly from the plan below (AI illustration card 0:37–0:39, Figma 0:39–0:41, AI video 0:41–0:44, credits 1:10–1:18). Everything below is kept so you can recut it in Clipchamp.
 
 Everything for the 60–90 s sizzle reel in one place. Target length is about 1:16. Edit in Clipchamp at 1920×1080.
 
