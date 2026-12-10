@@ -4,7 +4,7 @@
 
 ## Your to-do list, in order
 
-1. ~~Final test~~ **Done:** 5 of 5 testers preferred the Verified label and visible sources to Sporcle (qualitative).
+1. ~~Final test~~ **Done:** all 4 testers (3 friends + me) preferred the Verified label and visible sources to Sporcle (qualitative).
 2. **Download assets (15 min):** the Loom MP4s (Download button on each Loom), plus from the ElevenLabs flow *"GainBK sizzle reel voiceover"* the VO take, the fix line and the AI video. Put them in one folder with the cards from `final-cut/` in the project files.
 3. ~~Malone clip~~ **Done** ([Loom](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142)).
 4. **Sizzle rough → final (45 min)** in Clipchamp, using the edit plan below.
@@ -26,7 +26,7 @@
 | 2:19–3:15 | Sketch, Claude's HTML mockup | Keep. Tag: "Dec 4" |
 | 3:15–4:17 | Version 1 failures | Keep. Tag: "v0.1 · Dec 4". At 4:04 **cut "who just retired"** unless you have a source |
 | after 4:17 | — | **Insert** `card-keycheck.png`, 12 s. Say: "I hand-checked every key. Sixteen of a hundred were wrong, all in lists the AI drafted from memory." |
-| after 4:17 | — | **Insert** 10 s: "Four friends and I tested it. They couldn't get credit for 'Malone', it looked like Sporcle, and they missed that the quiz ended. Version 2 fixed all three." |
+| after 4:17 | — | **Insert** 10 s: "Three friends and I tested it. They couldn't get credit for 'Malone', it looked like Sporcle, and they missed that the quiz ended. Version 2 fixed all three." |
 | 4:17–5:21 | Version 2: verified keys, popup, modes | Keep. Tag: "v0.3–v0.4 · Dec 5" |
 | 5:21–5:55 | Team colors, UTH/UTA | **Cut to ~5 s** (−29 s) |
 | 5:55–6:05 | LeBron PHI, Westbrook SAC | Keep |

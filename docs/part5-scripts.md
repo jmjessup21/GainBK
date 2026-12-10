@@ -56,7 +56,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** open `data/second_source/nba-career-points.csv` in Excel beside nba.com/stats/alltime-leaders and type one row. Then the two key-check logs on GitHub, then `data/snapshots/2026-12-05-alltimeleaders-summary.json`.
 
 ### 6 · Fans play it: v0.3 and v0.4 (3:30–4:30)
-| 3:30–3:50 | Tester recordings (consented, no names) on v0.2 | "Four friends and I played it. Typing 'Malone' didn't work when Karl and Moses were both answers. It looked too much like Sporcle. And they didn't notice when the quiz ended." |
+| 3:30–3:50 | Tester recordings (consented, no names) on v0.2 | "Three friends and I played it. Typing 'Malone' didn't work when Karl and Moses were both answers. It looked too much like Sporcle. And they didn't notice when the quiz ended." |
 | 3:50–4:15 | v0.3: "malone" fills both; results popup; team colors; Crunchtime/Shootaround. Tag: **v0.3 · Dec 5** | "So version 0.3: Malone fills both, a results screen, team colors, and two modes, Crunchtime and Shootaround." |
 | 4:15–4:30 | v0.4: "KD" rejected, "Durant" accepted. Tag: **v0.4** | "They thought nicknames like KD felt like cheating. New rule: full name or last name only." |
 
@@ -86,7 +86,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** (1) download `archive/e0ef8f0.zip`, open `web/index.html`, finish Finals MVPs 1990s in Shootaround, click **History lesson & challenge**. (2) lovable.dev → *Hardwood History Weekly* → open the History panel and scroll Dec 8 from 10:03 am to 6:28 pm. (3) In Lovable chat history, scroll to the 3:40 pm reply that says credits ran out. (4) hardwood-history-weekly.lovable.app: Today, play a date blind (don't use Preview Mode), submit, Read the story. (5) Open the Dec 8 story to show the photo credit. (6) Click the Light/Dark switch, then **Arcade**, play one round. (7) On your phone: open the site, Share → Add to Home Screen, then launch it from the icon.
 
 ### 10 · Actual outcome (7:35–8:20)
-| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And all five testers I asked said the Verified label and visible sources beat Sporcle, though that was a comparison, not a trust score." |
+| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And all four testers, three friends and me, said the Verified label and visible sources beat Sporcle. That was a comparison, not a trust score, and only three of them were independent." |
 
 **Runthrough:** scroll the Part 6 results table slowly, then the "What is verified and what isn't" section.
 
@@ -95,7 +95,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 | 8:40–8:52 | Roadmap text | "Next: check the forty new quizzes against a second source, then test with fans I don't know." |
 | 8:52–9:00+ | Credits | |
 
-**Credits card:** Created by Jackson · Built with Claude Code (Anthropic) · Part 4 redesign and history pilot: ChatGPT (OpenAI) with Figma · GainBK Daily built with Lovable · AI illustration: OpenAI image generation · AI video: ElevenLabs (LTX-2) · Sizzle voiceover: ElevenLabs (AI voice) · Captions: **[tool]**, corrected by hand · Data: NBA.com via nba_api; NBA.com history pages; manual checks against Basketball-Reference · Story photos: Wikimedia Commons, credited on each story page · Quiz examples: Sporcle (screen recordings for commentary) · Inspiration: Kenny Beecham, Nick Coutracos (@nick.knows.ball) · Music: Morning by Scandinavianz https://soundcloud.com/scandinavianz · License: Creative Commons — Attribution 3.0 Unported — CC BY 3.0 · Free Download / Stream: https://links.al/21R · Music promoted by Audio Library: https://links.al/youtube · Testers: four friends (unnamed, recorded with consent) and Jackson · Generated shots are labeled on screen.
+**Credits card:** Created by Jackson · Built with Claude Code (Anthropic) · Part 4 redesign and history pilot: ChatGPT (OpenAI) with Figma · GainBK Daily built with Lovable · AI illustration: OpenAI image generation · AI video: ElevenLabs (LTX-2) · Sizzle voiceover: ElevenLabs (AI voice) · Captions: **[tool]**, corrected by hand · Data: NBA.com via nba_api; NBA.com history pages; manual checks against Basketball-Reference · Story photos: Wikimedia Commons, credited on each story page · Quiz examples: Sporcle (screen recordings for commentary) · Inspiration: Kenny Beecham, Nick Coutracos (@nick.knows.ball) · Music: Morning by Scandinavianz https://soundcloud.com/scandinavianz · License: Creative Commons — Attribution 3.0 Unported — CC BY 3.0 · Free Download / Stream: https://links.al/21R · Music promoted by Audio Library: https://links.al/youtube · Testers: three friends (unnamed, recorded with consent) and Jackson · Generated shots are labeled on screen.
 
 ---
 
@@ -155,7 +155,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 **Self-review (draft from rewatching the rough cut; edit into your own words):** The rough cut has the full arc: the stale Sporcle problem, the sketch and Claude's HTML mockup, version 1's failures (Isiah Thomas, LeBron without Philadelphia), version 2's hand-verified keys and fan-driven features, the ChatGPT + Figma redesign, and GainBK Daily built by prompting ChatGPT to prompt Lovable, then reflection and next steps. Rewatching showed it runs 10:26, over the 10-minute limit before credits. It never states the key-check result (16 of 100 answers wrong, all AI-drafted), the first fan test that drove version 2, or the results against my success criteria. No AI-generated image or video is shown or labeled yet. Two lines need correcting: LeBron is 41, not 43, and Westbrook's retirement needs a source or should be cut.
 
 **Three most important final changes across both films (suggested; keep the ones that are true):**
-1. Cut to about 9:00 and add the missing evidence: the 16/100 key check, the first fan test (4 friends + me), a results-vs-criteria card, and labeled AI image and video shots, with version tags (v0.1 → GainBK Daily) on every screen recording.
+1. Cut to about 9:00 and add the missing evidence: the 16/100 key check, the first fan test (3 friends + me), a results-vs-criteria card, and labeled AI image and video shots, with version tags (v0.1 → GainBK Daily) on every screen recording.
 2. Say on screen how the GainBK Daily facts were checked (through the linked sources), so the outcome doesn't look more verified than it is.
 3. Fix auto-caption errors on player names, and keep the "AI-generated" and "AI voiceover" labels on screen for the full shot in both films.
 
@@ -166,7 +166,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 ---
 
 ## What's still blank (only you can fill these)
-1. ~~Trust vs Sporcle~~ **Done:** 5 of 5 testers preferred the Verified label and visible sources (qualitative). Say it that way on camera.
+1. ~~Trust vs Sporcle~~ **Done:** all 4 testers (3 friends + me) preferred the Verified label and visible sources (qualitative). Say it that way on camera.
 2. **AI video:** make the 5–8 s shot; log its tool and prompt.
 3. **Captions tool** and **music** (track, artist, license).
 4. **Footage links:** add your Loom clips to the capture index in `docs/journal.md`.
