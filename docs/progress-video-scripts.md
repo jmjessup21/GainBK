@@ -8,6 +8,23 @@
 
 ---
 
+## Revised videos and final documentary: review (Dec 10)
+
+From Loom transcripts, so on-screen dates, labels, captions and credits weren't checked.
+
+| Video | Length | Fixed since first take | Still to fix |
+|---|---|---|---|
+| [Part 1](https://www.loom.com/share/4b25b7820f7c463cb7c4aee03464700b) | 1:38 ✅ | Length; Sporcle, concept brief, sketch, Claude's mockup | No "what I'll test next" line. Date card? |
+| [Part 2](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) | 1:17 ✅ | Length; testers' name problems (Thomas, Malone); next step named (hand-verify all 10) | Date card? |
+| [Part 3](https://www.loom.com/share/761bfd2165764db48dab689c6a45697a) | 2:17 ⚠️ | Modes, name fixes, popup, hand-verified keys; "every week" claim gone; next decision named (UI) | 17 s over 2:00. Doesn't say the 16/100 result or the fan test. |
+| [Part 4](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68) | 1:41 ✅ | ChatGPT → Figma credited; "daily game" direction; 40 quizzes held back until verified | No explicit "unresolved before the final test" line (e.g. trust not yet measured, 40 quizzes unverified). |
+| [Final iteration](https://www.loom.com/share/c5626987b9a64e07961fde89f86bb213) | 3:28 | — | Not a required part. If you submit it as a progress video, it's over 2:00. |
+| [Final documentary](https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935) | 9:22 ✅ | Under 10:00; 16/100 key check (3:01); Malone fix; LeBron 43 and "Westbrook retired" lines gone; Claude, ChatGPT + Figma, Lovable credited; next step | **No fan test** (neither round). **No results vs success criteria** in the narration: show `card-results.png` and say it. **No limits** (Daily facts checked through links, small tester group, no real-phone test). **No explicit rejected AI output.** Check AI-image/video labels, captions and credits (with the music line) fit inside 10:00. |
+
+**Loom titles:** several auto-titles say "GameBK". Rename them to GainBK before submitting.
+
+---
+
 ## Recorded videos (Dec 9) and review against the brief
 
 Jackson recorded all four in Loom on Dec 9, 2026. His "version 1 / 2 / 3" = v0.1–v0.2 / v0.3–v0.4 / the ChatGPT + Figma redesign in [version-history.md](version-history.md). Review is from Loom's transcripts, not the picture, so on-screen dates and labels weren't checked.

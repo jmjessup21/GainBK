@@ -41,7 +41,7 @@ All clips live in `[shared folder link]`, indexed in `docs/journal.md` → Docum
 
 ## Progress video script (1:30, dated)
 
-**Recorded video:** [Loom, recorded Dec 9, 2026](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90). The script below was the plan; review notes are in [progress-video-scripts.md](progress-video-scripts.md).
+**Recorded video:** [Loom, revised Dec 9, 2026 (1:41)](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68) · [first take](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) · [all four, playlist](https://www.loom.com/playlists/b5b31e8e-44b0-4c93-ba95-c4363be0b9f9/view). The script below was the plan; review notes are in [progress-video-scripts.md](progress-video-scripts.md).
 
 | Time | On screen | You say |
 |---|---|---|
