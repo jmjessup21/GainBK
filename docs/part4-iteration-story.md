@@ -41,9 +41,11 @@ All clips live in `[shared folder link]`, indexed in `docs/journal.md` → Docum
 
 ## Progress video script (1:30, dated)
 
+**Recorded video:** [Loom, revised Dec 9, 2026 (1:41)](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68) · [first take](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) · [all four, playlist](https://www.loom.com/playlists/b5b31e8e-44b0-4c93-ba95-c4363be0b9f9/view). The script below was the plan; review notes are in [progress-video-scripts.md](progress-video-scripts.md).
+
 | Time | On screen | You say |
 |---|---|---|
-| 0:00–0:06 | Title: "GainBK · Iteration and story · [date]" | "GainBK, iteration and story update." |
+| 0:00–0:06 | Title: "GainBK · Iteration and story · recorded Dec 9, 2026" | "GainBK, iteration and story update." |
 | 0:06–0:35 | v0.1 test log next to v0.2 | "Two things changed because of evidence. First, matching: wrong answers were slipping through, so I rewrote the rules. Now zero do." |
 | 0:35–1:00 | Key-check reports, then the quiz setup screen | "The first check found sixteen mistakes in a hundred slots. After correcting them, I wanted fans to see what they were playing against. The source and date now sit above the game controls." |
 | 1:00–1:20 | Beat sheet on screen | "This is the documentary's structure, and the sizzle reel opens on that 2009 date." |

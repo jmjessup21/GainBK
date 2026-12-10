@@ -8,7 +8,7 @@ Speak in your own words; the lines are a guide. Everything below is real unless 
 - **AI image (made):** `web/courtside.webp`, made with OpenAI image generation during the ChatGPT redesign (prompt in the AI log).
 - **AI video ([to make]):** one 5–8 s generated shot, "stat numbers flowing into a quiz grid" (Runway, Veo, Sora or Kling). Log the tool and prompt.
 - **AI voice (made):** the sizzle-reel voiceover, ElevenLabs eleven_v4, voice "Jacob L." (below).
-- **AI editing ([to do]):** auto-captions in Loom, Clipchamp or CapCut, then fix player names by hand (Olajuwon, Jokić, Gilgeous-Alexander, Wembanyama).
+- **AI editing ([to do]):** Loom auto-captions on the documentary; the sizzle's captions are burned in, timed with ElevenLabs Scribe. Fix player names by hand (Olajuwon, Jokić, Gilgeous-Alexander, Wembanyama).
 
 **Version labels.** Put a small corner tag on every screen recording naming the version you're showing, e.g. "v0.2 · Dec 4" or "GainBK Daily · Dec 8". The brief wants viewers to tell what's real and when, and the tags do that. To film an old version, download it with `https://github.com/jmjessup21/GainBK/archive/<commit>.zip` (commits in [version-history.md](version-history.md)).
 
@@ -56,7 +56,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** open `data/second_source/nba-career-points.csv` in Excel beside nba.com/stats/alltime-leaders and type one row. Then the two key-check logs on GitHub, then `data/snapshots/2026-12-05-alltimeleaders-summary.json`.
 
 ### 6 · Fans play it: v0.3 and v0.4 (3:30–4:30)
-| 3:30–3:50 | Tester recordings (consented, no names) on v0.2 | "Two fans played it. Typing 'Malone' didn't work when Karl and Moses were both answers. It looked too much like Sporcle. And they didn't notice when the quiz ended." |
+| 3:30–3:50 | Tester recordings (consented, no names) on v0.2 | "Three friends and I played it. Typing 'Malone' didn't work when Karl and Moses were both answers. It looked too much like Sporcle. And they didn't notice when the quiz ended." |
 | 3:50–4:15 | v0.3: "malone" fills both; results popup; team colors; Crunchtime/Shootaround. Tag: **v0.3 · Dec 5** | "So version 0.3: Malone fills both, a results screen, team colors, and two modes, Crunchtime and Shootaround." |
 | 4:15–4:30 | v0.4: "KD" rejected, "Durant" accepted. Tag: **v0.4** | "They thought nicknames like KD felt like cheating. New rule: full name or last name only." |
 
@@ -86,7 +86,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 **Runthrough:** (1) download `archive/e0ef8f0.zip`, open `web/index.html`, finish Finals MVPs 1990s in Shootaround, click **History lesson & challenge**. (2) lovable.dev → *Hardwood History Weekly* → open the History panel and scroll Dec 8 from 10:03 am to 6:28 pm. (3) In Lovable chat history, scroll to the 3:40 pm reply that says credits ran out. (4) hardwood-history-weekly.lovable.app: Today, play a date blind (don't use Preview Mode), submit, Read the story. (5) Open the Dec 8 story to show the photo credit. (6) Click the Light/Dark switch, then **Arcade**, play one round. (7) On your phone: open the site, Share → Add to Home Screen, then launch it from the icon.
 
 ### 10 · Actual outcome (7:35–8:20)
-| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And **[trust result: say honestly whether you measured it]**." |
+| 7:35–8:20 | Results table (Part 6), then `version-history.md` "What is verified" | "Against my criteria: answer matching passed, every arcade key matches a second source, and NBA.com data reached the quizzes the same day. But I have ten verified quizzes, not thirty. NBA only. I checked the December daily challenges through their linked sources, not raw data like the arcade, and nobody has tested the app on a real phone but me. And all four testers, three friends and me, said the Verified label and visible sources beat Sporcle. That was a comparison, not a trust score, and only three of them were independent." |
 
 **Runthrough:** scroll the Part 6 results table slowly, then the "What is verified and what isn't" section.
 
@@ -95,7 +95,7 @@ Each section has the script table and a **Runthrough**: exactly what to open and
 | 8:40–8:52 | Roadmap text | "Next: check the forty new quizzes against a second source, then test with fans I don't know." |
 | 8:52–9:00+ | Credits | |
 
-**Credits card:** Created by Jackson · Built with Claude Code (Anthropic) · Part 4 redesign and history pilot: ChatGPT (OpenAI) with Figma · GainBK Daily built with Lovable · AI illustration: OpenAI image generation · AI video: **[tool]** · Sizzle voiceover: ElevenLabs (AI voice) · Captions: **[tool]**, corrected by hand · Data: NBA.com via nba_api; NBA.com history pages; manual checks against Basketball-Reference · Story photos: Wikimedia Commons, credited on each story page · Quiz examples: Sporcle (screen recordings for commentary) · Inspiration: Kenny Beecham, Nick Coutracos (@nick.knows.ball) · Music: **[track, artist, license]** · Testers: anonymous fans, recorded with consent · Generated shots are labeled on screen.
+**Credits card:** Created by Jackson · Built with Claude Code (Anthropic) · Part 4 redesign and history pilot: ChatGPT (OpenAI) with Figma · GainBK Daily built with Lovable · AI illustration: OpenAI image generation · AI video: ElevenLabs (LTX-2) · Sizzle voiceover: ElevenLabs (AI voice) · Captions: **[tool]**, corrected by hand · Data: NBA.com via nba_api; NBA.com history pages; manual checks against Basketball-Reference · Story photos: Wikimedia Commons, credited on each story page · Quiz examples: Sporcle (screen recordings for commentary) · Inspiration: Kenny Beecham, Nick Coutracos (@nick.knows.ball) · Music: Morning by Scandinavianz https://soundcloud.com/scandinavianz · License: Creative Commons — Attribution 3.0 Unported — CC BY 3.0 · Free Download / Stream: https://links.al/21R · Music promoted by Audio Library: https://links.al/youtube · Testers: three friends (unnamed, recorded with consent) and Jackson · Generated shots are labeled on screen.
 
 ---
 
@@ -129,7 +129,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 ### Loom recording plan for the reel
 
-**What I couldn't automate:** this thread has no Loom connection that can record or edit videos (only a read-only one), so you'll record and edit yourself. Loom's editor can trim, stitch clips and make captions ([Loom help](https://support.atlassian.com/loom/docs/edit-your-loom-video/), [stitching](https://www.atlassian.com/blog/loom/video-stitching)). As far as I can tell from its docs, it can't lay a separate voiceover or music track under the picture. So do the final mix in **Clipchamp** (free on Windows 11) or CapCut.
+**What I couldn't automate:** this thread has no Loom connection that can record or edit videos (only a read-only one), so you'll record and edit yourself. Loom's editor can trim, stitch clips and make captions ([Loom help](https://support.atlassian.com/loom/docs/edit-your-loom-video/), [stitching](https://www.atlassian.com/blog/loom/video-stitching)). As far as I can tell from its docs, it can't lay a separate voiceover or music track under the picture. *(Update Dec 10: the final mix was done with ffmpeg and uploaded to Loom. See [edit-handoff/](edit-handoff/README.md).)*
 
 **Setup:** Loom desktop app → **Screen only** (camera off) → Full screen, 1080p. Mic off for the reel clips, since the ElevenLabs VO carries the sound. Browser zoom 125%, bookmarks bar hidden, notifications off. For L7, use Loom's phone app or your phone's screen recorder.
 
@@ -144,29 +144,34 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 | L6 | hardwood-history-weekly.lovable.app → Today → answer 1 question → Archive → Dec 8 story → Arcade |
 | L7 | Phone: home-screen icon → Daily → Light/Dark switch → Arcade round ending in the results popup |
 
-**Assemble:** in Loom, trim each clip and download the MP4s. In Clipchamp: drop the clips in table order → add the VO MP3 (with the fix line spliced in at 0:15) → music under it at about −18 dB, louder in the 0:07, 0:40 and 0:54 gaps → text overlays from the table → auto-captions, then fix names → export 1080p. Log Loom, ElevenLabs, the AI video tool and the caption tool in the AI log.
+**Assemble:** in Loom, trim each clip and download the MP4s. Then (done Dec 10 with ffmpeg): drop the clips in table order → add the VO MP3 (with the fix line spliced in at 0:15) → music under it at about −18 dB, louder in the 0:07, 0:40 and 0:54 gaps → text overlays from the table → auto-captions, then fix names → export 1080p. Log Loom, ElevenLabs, the AI video tool and the caption tool in the AI log.
 
 ---
 
 ## Revision memo (max 500 words)
 
-**Self-review or feedback received:** **[who watched the rough cuts, or what you noticed rewatching].**
+**Rough cut:** [documentary rough cut, Loom, 10:26, recorded Dec 9, 2026](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2). **Sizzle rough cut: [Loom, 1:18, Dec 10](https://www.loom.com/share/9d299607705841dd8be4f29de9376be8)**.
 
-**Three most important final changes across both films (suggested; keep the ones that are true):**
-1. Add version tags (v0.1 → GainBK Daily) to every screen recording so viewers can tell which build they're seeing and when.
-2. Say on screen how the GainBK Daily facts were checked (through the linked sources), so the outcome doesn't look more verified than it is.
-3. Fix auto-caption errors on player names, and keep the "AI-generated" and "AI voiceover" labels on screen for the full shot in both films.
+*Written by Jackson; cleaned for dictation and grammar only (Dec 10).*
 
-**Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes not hand-checked; daily facts checked through links only, with no written log; no real-phone test; NFL not built.
+**Self-review.** When I watched the rough cuts of my documentary and sizzle reel, I noticed I had forgotten to include a rejected AI output, along with some small details I wanted to showcase. I also spent too much time on things that did not matter as much. I completed several quizzes on camera instead of sticking to one, or showing one already finished, which would have saved time.
 
-**Edit handoff:** Clipchamp/CapCut project at **[link]**; Loom clips at **[Loom folder link]**; ElevenLabs flow "GainBK sizzle reel voiceover"; timeline screenshots and asset list in `docs/edit-handoff/`.
+**Three most important final changes.**
+1. Keep the documentary under 10 minutes. I kept running well over 10 minutes, so I cut repeated explanations and long stretches of watching me play a quiz, and spent that time explaining what the app does.
+2. Show who tested the app. Three friends and I tested it. The testers helped me find problems I hadn't seen before, like the Give Up button and typing "Malone," which wasn't credited correctly for some players.
+3. Add captions and credits for each tool and source I used, including the music credit, ElevenLabs, and Loom, which I used to make the documentary and sizzle reel.
+
+**Remaining evidence gaps.** The Daily challenges are only verified through their links, not checked against a second source like the quizzes are. I also had only four testers. If I expanded testing to many more people, I would get much more input on what this project should become.
+
+**Edit handoff:** both films were made in Loom (no project file), so the handoff is [edit-handoff/](edit-handoff/README.md): documentary breakdown, sizzle shot list and CSV, timeline screenshots, asset list. Documentary rough cut at [Loom](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2); progress videos linked in the journal's capture index; ElevenLabs flow "GainBK sizzle reel voiceover"; final sizzle at [Loom](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4).
 
 ---
 
 ## What's still blank (only you can fill these)
-1. **Trust vs Sporcle:** ask testers "1–5, how much do you trust each?" or say on camera it wasn't measured.
+1. ~~Trust vs Sporcle~~ **Done:** all 4 testers (3 friends + me) preferred the Verified label and visible sources (qualitative). Say it that way on camera.
 2. **AI video:** make the 5–8 s shot; log its tool and prompt.
 3. **Captions tool** and **music** (track, artist, license).
 4. **Footage links:** add your Loom clips to the capture index in `docs/journal.md`.
 5. **Revision memo:** who gave feedback, and the edit project link.
-6. **Confirm** the PC folder mapping and the ChatGPT → Lovable prompt flow in [version-history.md](version-history.md).
+6. **Confirm** the PC folder mapping in [version-history.md](version-history.md). (The ChatGPT → Lovable prompt flow is confirmed in your own words in the rough cut at 6:35.)
+7. **Sizzle rough cut:** not made yet; the brief's Dec 1 checkpoint needs one.

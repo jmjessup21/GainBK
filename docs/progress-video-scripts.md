@@ -8,6 +8,38 @@
 
 ---
 
+## Revised videos and final documentary: review (Dec 10)
+
+From Loom transcripts, so on-screen dates, labels, captions and credits weren't checked.
+
+| Video | Length | Fixed since first take | Still to fix |
+|---|---|---|---|
+| [Part 1](https://www.loom.com/share/4b25b7820f7c463cb7c4aee03464700b) | 1:38 ✅ | Length; Sporcle, concept brief, sketch, Claude's mockup | No "what I'll test next" line. Date card? |
+| [Part 2](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) | 1:17 ✅ | Length; testers' name problems (Thomas, Malone); next step named (hand-verify all 10) | Date card? |
+| [Part 3](https://www.loom.com/share/761bfd2165764db48dab689c6a45697a) | 2:17 ⚠️ | Modes, name fixes, popup, hand-verified keys; "every week" claim gone; next decision named (UI) | 17 s over 2:00. Doesn't say the 16/100 result or the fan test. |
+| [Part 4](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68) | 1:41 ✅ | ChatGPT → Figma credited; "daily game" direction; 40 quizzes held back until verified | No explicit "unresolved before the final test" line (e.g. trust not yet measured, 40 quizzes unverified). |
+| [Final iteration](https://www.loom.com/share/c5626987b9a64e07961fde89f86bb213) | 3:28 | — | Not a required part. If you submit it as a progress video, it's over 2:00. |
+| [Final documentary](https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935) | 9:22 ✅ | Under 10:00; 16/100 key check (3:01); Malone fix; LeBron 43 and "Westbrook retired" lines gone; Claude, ChatGPT + Figma, Lovable credited; next step | **No fan test** (neither round). **No results vs success criteria** in the narration: show `card-results.png` and say it. **No limits** (Daily facts checked through links, small tester group, no real-phone test). **No explicit rejected AI output.** Check AI-image/video labels, captions and credits (with the music line) fit inside 10:00. |
+
+**Loom titles:** several auto-titles say "GameBK". Rename them to GainBK before submitting.
+
+---
+
+## Recorded videos (Dec 9) and review against the brief
+
+Jackson recorded all four in Loom on Dec 9, 2026. His "version 1 / 2 / 3" = v0.1–v0.2 / v0.3–v0.4 / the ChatGPT + Figma redesign in [version-history.md](version-history.md). Review is from Loom's transcripts, not the picture, so on-screen dates and labels weren't checked.
+
+| Part | Video | Length | Brief asks for | Covered | Missing or to fix |
+|---|---|---|---|---|---|
+| 1 | [Loom](https://www.loom.com/share/bf5a6609f4954dbe9ddf88cc3ba68211) | 3:52 | Dated 1–2 min; context, early artifact or research; what you'll test next | Problem, inspirations, 2009 Sporcle quiz (8,000 plays), concept brief, why Sporcle's layout is messy | **Too long** (trim to ≤2:00: keep 0:00–0:54 and 2:08–3:37). **No "what I'll test next"** line. No date on screen (unless it's in the picture). |
+| 2 | [Loom](https://www.loom.com/share/3bbc63e0921e4f1d9d21ec80215c2f1c) | 2:34 | Dated 1–2 min; prototype in use; one uncertainty or decision you're working on | v0.1 in use; real failures (Magic Johnson, Isiah Thomas, career leaders, LeBron without PHI) | **Slightly long** (cut ~35 s from the career-leaders run). Doesn't **name the decision** out loud; add one line, e.g. "Next: fix name matching and check every key against a second source." No date on screen. |
+| 3 | [Loom](https://www.loom.com/share/2a80cb016da3401990268624b1845224) | 3:54 | Dated 1–2 min; working build **and the test underway**; one decision the results will influence | Verified keys, name fixes, Shootaround, popup, team colors, Westbrook 8th → 5th | **Too long** (keep 0:00–0:28, 1:38–2:30, 2:58–3:45). **No test shown**: the first fan test (3 friends + you) that caused these changes isn't mentioned. **No "decision the results will influence."** **Fix a claim:** "updated every week" isn't built; the refresh is run by hand. Say "can be refreshed from NBA.com." |
+| 4 | [Loom](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | 1:44 | Dated 1–2 min; current reality; what changed, why, **what's unresolved before the final test** | Library + filters, why (felt like small blocks), ChatGPT + Figma credited, the decision to change direction | **No "unresolved before the final test"** line. **Fix a claim:** the 40 quizzes were pulled from NBA.com by a script, not AI-drafted. No date on screen. |
+
+**Cheapest fix for all four:** add a title card in Loom's editor or your video editor ("GainBK · Part N · recorded Dec 9, 2026 · shows version from Dec X") and record one 10–15 s closing line for each missing item. Then trim to under 2:00.
+
+---
+
 ## Part 1 · Concept and evidence plan
 
 **Versions shown:** sketch, concept brief (both Dec 4). No code yet.
@@ -49,7 +81,7 @@
 |---|---|---|
 | 0:00–0:06 | Title: "GainBK · Working build and test · recorded [date] · v0.3–v0.4 built Dec 5" | "GainBK, working build and test update." |
 | 0:06–0:28 | Second-source CSV beside the career points quiz; `key-check-before-fix.md` | "I checked every key by hand. 16 of 100 answers were wrong, every one in a list the AI drafted from memory: LeBron, Durant and Harden ranked too low, and the 2002 MVP vote out of order. After fixing: 100 out of 100. Live NBA.com data matched my fixes exactly." |
-| 0:28–0:50 | v0.2: type "malone", nothing; finish a quiz, no popup. Tag: **v0.2** | "Then two fans tested it. 'Malone' didn't work when Karl and Moses were both on the list, it looked too much like Sporcle, and they didn't notice the quiz ended." |
+| 0:28–0:50 | v0.2: type "malone", nothing; finish a quiz, no popup. Tag: **v0.2** | "Then three friends and I tested it. 'Malone' didn't work when Karl and Moses were both on the list, it looked too much like Sporcle, and they didn't notice the quiz ended." |
 | 0:50–1:15 | v0.3/v0.4: "malone" fills both; team-color chips; results popup; Crunchtime/Shootaround; "KD" rejected. Tag: **v0.4** | "So here's the new version. Full name or last name, no nicknames. 'Malone' credits both. Teams show in their colors, there's a results screen, and two modes: Crunchtime against the clock, or Shootaround with no clock." |
 | 1:15–1:30 | You or the journal | "The decision my next test will drive: whether the new look and modes make fans trust and replay GainBK more than Sporcle." |
 

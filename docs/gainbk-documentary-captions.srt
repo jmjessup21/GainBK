@@ -1,0 +1,531 @@
+1
+00:00:00,200 --> 00:00:05,000
+Hi, so one of the issues that I see with one of the applications
+
+2
+00:00:05,000 --> 00:00:08,975
+I use a lot is that being Sporcle, is having back-end
+
+3
+00:00:08,975 --> 00:00:10,700
+quizzes not be updated.
+
+4
+00:00:13,200 --> 00:00:16,500
+for instance, this quiz, has data from 2009,
+
+5
+00:00:16,500 --> 00:00:19,800
+and this has been, played about 8,000 times.
+
+6
+00:00:19,800 --> 00:00:23,775
+While that's not a lot for Sporcle, there are tons of
+
+7
+00:00:23,775 --> 00:00:27,825
+quizzes similar to this that, are user-created but not
+
+8
+00:00:27,825 --> 00:00:30,975
+user-maintained, to the point where, Like,
+
+9
+00:00:30,975 --> 00:00:35,325
+this quiz was updated in 2017, the title's not updated, we
+
+10
+00:00:37,200 --> 00:00:40,500
+don't know if any of the points are updated.
+
+11
+00:00:40,500 --> 00:00:44,925
+And so there's just a difference in, in data that is shown.
+
+12
+00:00:46,200 --> 00:00:50,400
+Now, a lot of the NBA quizzes are updated for more newer
+
+13
+00:00:50,400 --> 00:00:54,600
+gen type of quizzes, but it. There's such a big backlog.
+
+14
+00:00:58,200 --> 00:01:02,250
+Like this one was, this one's good. This one was 2017,
+
+15
+00:01:02,250 --> 00:01:06,225
+but it's about the 90s. All-time international teams,
+
+16
+00:01:06,225 --> 00:01:07,650
+this was last year.
+
+17
+00:01:08,200 --> 00:01:12,400
+Update in 2017. And I got this idea of trying to better.
+
+18
+00:01:12,400 --> 00:01:15,325
+Like, how quiz quizzes should be taken,
+
+19
+00:01:15,325 --> 00:01:17,875
+to help retain basketball players.
+
+20
+00:01:20,200 --> 00:01:23,243
+And I got that idea from, one of the more popular,
+
+21
+00:01:23,243 --> 00:01:26,348
+basketball creators on YouTube. young social media,
+
+22
+00:01:26,348 --> 00:01:29,757
+would be Kenny Beecham, who does a lot of these quizzes,
+
+23
+00:01:29,757 --> 00:01:32,922
+and then, Nick Knows Ball, who, popularizes the term
+
+24
+00:01:32,922 --> 00:01:33,950
+elite ball knowledge.
+
+25
+00:01:34,200 --> 00:01:38,025
+And so, helping retain the knowledge that is shown,
+
+26
+00:01:38,025 --> 00:01:42,525
+I wanted to create GainBK, so you're gaining ball knowledge.
+
+27
+00:01:42,525 --> 00:01:46,500
+every day, and this is my early sketch and prototype,
+
+28
+00:01:46,500 --> 00:01:47,925
+er, little mock-up.
+
+29
+00:01:52,200 --> 00:01:56,400
+So I wanted it to look very similar to what Sporcle has,
+
+30
+00:01:56,400 --> 00:01:59,325
+because I think there is value in that,
+
+31
+00:01:59,325 --> 00:02:03,375
+but separating it to make it better distinguish who is
+
+32
+00:02:03,375 --> 00:02:07,275
+where, having more, having points instead of it just
+
+33
+00:02:07,275 --> 00:02:11,025
+being ranked 1, 2, 3, 4, 5, was very instrumental,
+
+34
+00:02:11,025 --> 00:02:13,575
+as well as having better, visuals.
+
+35
+00:02:15,200 --> 00:02:18,950
+Like, if you go here, we have, purple and magenta.
+
+36
+00:02:18,950 --> 00:02:21,875
+If you go back to the previous quizzes,
+
+37
+00:02:21,875 --> 00:02:22,950
+it was like cyan.
+
+38
+00:02:23,200 --> 00:02:27,250
+And so I wanted to create something, it's a little bit
+
+39
+00:02:27,250 --> 00:02:31,375
+more cohesive of everything. So we have the first draft
+
+40
+00:02:31,375 --> 00:02:32,575
+of GainBK.
+
+41
+00:02:33,200 --> 00:02:35,020
+These are all all, AI drafted quizzes,
+
+42
+00:02:35,020 --> 00:02:36,984
+that were, filled in for, from AI memory,
+
+43
+00:02:36,984 --> 00:02:39,523
+so that's why we have the draft key, in which we have
+
+44
+00:02:39,523 --> 00:02:40,950
+to check against the second source.
+
+45
+00:02:41,200 --> 00:02:44,500
+But if I were to go through, type in, names,
+
+46
+00:02:44,500 --> 00:02:48,025
+boom. Done. But, it didn't feel quite done yet.
+
+47
+00:02:48,025 --> 00:02:52,000
+So in the, next stage, I went through and I verified,
+
+48
+00:02:52,000 --> 00:02:53,200
+all ten quizzes.
+
+49
+00:03:01,200 --> 00:03:05,175
+after, in finding, there were 16 of the 100 that were
+
+50
+00:03:05,175 --> 00:03:09,825
+mismatched, To current data, that being mainly active players.
+
+51
+00:03:14,200 --> 00:03:18,175
+Players like LeBron or Russell Westbrook who moved up
+
+52
+00:03:18,175 --> 00:03:21,850
+spots and thus moving down. anyone ahead of them.
+
+53
+00:03:21,850 --> 00:03:25,450
+And then, this also helped with name mismatches.
+
+54
+00:03:30,200 --> 00:03:33,125
+if you go here, to the Career Rebounds,
+
+55
+00:03:33,125 --> 00:03:37,100
+we have Malone on the- First one, if we were to go in
+
+56
+00:03:37,100 --> 00:03:40,025
+and type Malone, it wouldn't accept it.
+
+57
+00:03:43,200 --> 00:03:47,264
+But there's two Malones. And so, it had a bit of a name
+
+58
+00:03:47,264 --> 00:03:50,737
+mismatch error, and so we fixed that. And then,
+
+59
+00:03:50,737 --> 00:03:54,432
+we added, as well, a Crunchtime and a Shootaround,
+
+60
+00:03:54,432 --> 00:03:57,950
+very similar to the timer practice mode on Sporcle.
+
+61
+00:03:58,200 --> 00:04:01,125
+Then I wanted to spice it up with some,
+
+62
+00:04:01,125 --> 00:04:05,250
+Basketball, little tidbits, like, oh, tip off to begin,
+
+63
+00:04:05,250 --> 00:04:07,950
+and we'll see after this quiz is over.
+
+64
+00:04:08,200 --> 00:04:12,100
+Quiz done, Shot lights out. which is different than,
+
+65
+00:04:12,100 --> 00:04:15,775
+remember, it was just a little green line saying,
+
+66
+00:04:15,775 --> 00:04:17,650
+oh, yeah. you got all 10.
+
+67
+00:04:22,200 --> 00:04:26,400
+So, to build off of this, these were built using Claude,
+
+68
+00:04:26,400 --> 00:04:29,400
+and then, connecting to the NBA API for,
+
+69
+00:04:29,400 --> 00:04:32,625
+to keep it, versus the source of the truth,
+
+70
+00:04:32,625 --> 00:04:37,275
+which is that second source that I mentioned in the first one.
+
+71
+00:04:39,200 --> 00:04:42,800
+And then, and that is part of that manual check.
+
+72
+00:04:42,800 --> 00:04:45,725
+Then, on to the third version, we have,
+
+73
+00:04:45,725 --> 00:04:50,600
+the ChatGPT and Figma, user experience and user interface update.
+
+74
+00:04:54,200 --> 00:04:58,400
+It's just to update how this looks visually because this
+
+75
+00:04:58,400 --> 00:05:01,325
+looked very bland. And so this was not,
+
+76
+00:05:01,325 --> 00:05:02,600
+not the end goal.
+
+77
+00:05:07,200 --> 00:05:10,125
+I also wanted to add in 40 new quizzes.
+
+78
+00:05:10,125 --> 00:05:14,100
+that, would be helpful. Verified, but I couldn't even
+
+79
+00:05:14,100 --> 00:05:17,100
+verify them in time, so I removed those.
+
+80
+00:05:34,200 --> 00:05:37,575
+Actually happened to help create connections.
+
+81
+00:05:37,575 --> 00:05:42,000
+to an article or to a game that happened in that particular
+
+82
+00:05:42,000 --> 00:05:43,200
+day in history.
+
+83
+00:05:44,200 --> 00:05:47,000
+So, like, today, we can go in and practice this edition.
+
+84
+00:05:47,000 --> 00:05:49,800
+it's going to say reread because I've done this multiple
+
+85
+00:05:49,800 --> 00:05:51,950
+times, but for the first one, it would say read.
+
+86
+00:05:52,200 --> 00:05:55,650
+And you can read the story, and then practice,
+
+87
+00:05:55,650 --> 00:06:00,300
+and also go. into any links. All of these links go to nba.com.
+
+88
+00:06:06,200 --> 00:06:09,070
+So if we wanted to practice. Be like, oh,
+
+89
+00:06:09,070 --> 00:06:12,950
+who took over in the final stretch? We know it was McGrady.
+
+90
+00:06:13,200 --> 00:06:17,250
+Who was defending the lead? Spurs. How many points did
+
+91
+00:06:17,250 --> 00:06:21,300
+he put up? 13. Now you know this as the three-pointer.
+
+92
+00:06:24,200 --> 00:06:27,924
+Four out of four correct. You can continue to read the
+
+93
+00:06:27,924 --> 00:06:31,950
+story, and it's very ambiguous if you try to do it without it.
+
+94
+00:06:32,200 --> 00:06:35,725
+So we can show this with the, with yesterday's.
+
+95
+00:06:35,725 --> 00:06:39,100
+if you ask the person, they're gonna be like,
+
+96
+00:06:39,100 --> 00:06:41,650
+who? And that's kind of the point.
+
+97
+00:06:45,200 --> 00:06:49,250
+And it's like. How can we as a basketball community be
+
+98
+00:06:49,250 --> 00:06:53,000
+able to. Learn and keep it in our mind being like,
+
+99
+00:06:53,000 --> 00:06:55,250
+oh, you think rookie December.
+
+100
+00:07:03,200 --> 00:07:06,950
+Of 2023, you're like, oh, okay, Victor Wembanyama.
+
+101
+00:07:06,950 --> 00:07:11,000
+And then. We know it's going to be points in rebounds,
+
+102
+00:07:11,000 --> 00:07:13,775
+since he is a seven foot four center.
+
+103
+00:07:16,200 --> 00:07:20,475
+But which opponent spoiled? Not a lot of people are going
+
+104
+00:07:20,475 --> 00:07:23,700
+to know that. And, again, that's the point.
+
+105
+00:07:23,700 --> 00:07:27,825
+And so it's just to make it harder and also to help you
+
+106
+00:07:27,825 --> 00:07:30,950
+read the story and also just interact with.
+
+107
+00:07:31,200 --> 00:07:34,875
+NBA history. And not the quizzes are not lost to,
+
+108
+00:07:34,875 --> 00:07:39,225
+lost to history, funnily enough. I kept these in an arcade
+
+109
+00:07:39,225 --> 00:07:42,525
+so, if you wanted to kind of test different,
+
+110
+00:07:42,525 --> 00:07:45,000
+quiz types, you can do that here.
+
+111
+00:07:51,200 --> 00:07:54,037
+And then there's a weekly bonus. Lesson.
+
+112
+00:07:54,037 --> 00:07:57,796
+hold on. Where you can do a very similar challenge to
+
+113
+00:07:57,796 --> 00:08:00,950
+the daily, but this would be a weekly challenge.
+
+114
+00:08:01,200 --> 00:08:04,275
+And, whenever you do click on the lesson,
+
+115
+00:08:04,275 --> 00:08:08,475
+this is what this would look like. You have three little
+
+116
+00:08:08,475 --> 00:08:12,675
+points, and then you can close the lesson and start your
+
+117
+00:08:12,675 --> 00:08:13,875
+correction of.
+
+118
+00:08:17,200 --> 00:08:20,950
+The headline. Which, we already went through that.
+
+119
+00:08:20,950 --> 00:08:25,375
+Then there's a progress tab. to show you your dates played,
+
+120
+00:08:25,375 --> 00:08:26,950
+first result answers.
+
+121
+00:08:27,200 --> 00:08:30,212
+So if you were to go into daily challenge blind,
+
+122
+00:08:30,212 --> 00:08:33,537
+how many times you've done that, which would be like,
+
+123
+00:08:33,537 --> 00:08:37,176
+Oh, you're a certified, ball knower or if you need unaided
+
+124
+00:08:37,176 --> 00:08:40,188
+recall, this is to help with, your memory stats,
+
+125
+00:08:40,188 --> 00:08:42,950
+like how well you're retaining your information.
+
+126
+00:08:43,200 --> 00:08:47,250
+And then, your open dates, that you, and your results,
+
+127
+00:08:47,250 --> 00:08:51,225
+and then your bonus lesson as well. If I had to re-do
+
+128
+00:08:51,225 --> 00:08:54,975
+this again, I would first connect Lovable earlier,
+
+129
+00:08:54,975 --> 00:08:57,675
+and then, as well as, set up an API.
+
+130
+00:09:03,200 --> 00:09:07,250
+API that will always update, or, that can consistently
+
+131
+00:09:07,250 --> 00:09:11,675
+update information correctly, and, from the nba.com website
+
+132
+00:09:11,675 --> 00:09:14,300
+that I was not able to develop yet.
+
+133
+00:09:16,200 --> 00:09:17,400
+Yeah.
