@@ -152,14 +152,16 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 **Rough cut:** [documentary rough cut, Loom, 10:26, recorded Dec 9, 2026](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2). **Sizzle rough cut: [Loom, 1:18, Dec 10](https://www.loom.com/share/9d299607705841dd8be4f29de9376be8)**.
 
-**Self-review (draft from rewatching the rough cut; edit into your own words):** The rough cut has the full arc: the stale Sporcle problem, the sketch and Claude's HTML mockup, version 1's failures (Isiah Thomas, LeBron without Philadelphia), version 2's hand-verified keys and fan-driven features, the ChatGPT + Figma redesign, and GainBK Daily built by prompting ChatGPT to prompt Lovable, then reflection and next steps. Rewatching showed it runs 10:26, over the 10-minute limit before credits. It never states the key-check result (16 of 100 answers wrong, all AI-drafted), the first fan test that drove version 2, or the results against my success criteria. No AI-generated image or video is shown or labeled yet. Two lines need correcting: LeBron is 41, not 43, and Westbrook's retirement needs a source or should be cut.
+*Written by Jackson; cleaned for dictation and grammar only (Dec 10).*
 
-**Three most important final changes across both films (suggested; keep the ones that are true):**
-1. Cut to about 9:00 and add the missing evidence: the 16/100 key check, the first fan test (3 friends + me), a results-vs-criteria card, and labeled AI image and video shots, with version tags (v0.1 → GainBK Daily) on every screen recording.
-2. Say on screen how the GainBK Daily facts were checked (through the linked sources), so the outcome doesn't look more verified than it is.
-3. Fix auto-caption errors on player names, and keep the "AI-generated" and "AI voiceover" labels on screen for the full shot in both films.
+**Self-review.** When I watched the rough cuts of my documentary and sizzle reel, I noticed I had forgotten to include a rejected AI output, along with some small details I wanted to showcase. I also spent too much time on things that did not matter as much. I completed several quizzes on camera instead of sticking to one, or showing one already finished, which would have saved time.
 
-**Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes not hand-checked; daily facts checked through links only, with no written log; no real-phone test; NFL not built.
+**Three most important final changes.**
+1. Keep the documentary under 10 minutes. I kept running well over 10 minutes, so I cut repeated explanations and long stretches of watching me play a quiz, and spent that time explaining what the app does.
+2. Show who tested the app. Three friends and I tested it. The testers helped me find problems I hadn't seen before, like the Give Up button and typing "Malone," which wasn't credited correctly for some players.
+3. Add captions and credits for each tool and source I used, including the music credit, ElevenLabs, and Loom, which I used to make the documentary and sizzle reel.
+
+**Remaining evidence gaps.** The Daily challenges are only verified through their links, not checked against a second source like the quizzes are. I also had only four testers. If I expanded testing to many more people, I would get much more input on what this project should become.
 
 **Edit handoff:** both films were made in Loom (no project file), so the handoff is [edit-handoff/](edit-handoff/README.md): documentary breakdown, sizzle shot list and CSV, timeline screenshots, asset list. Documentary rough cut at [Loom](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2); progress videos linked in the journal's capture index; ElevenLabs flow "GainBK sizzle reel voiceover"; final sizzle at [Loom](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4).
 
