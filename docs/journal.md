@@ -182,7 +182,7 @@ Meaningful uses only, oldest first. Each row: task, tool, prompt excerpt, output
 | 12-09 | AI video shot | ElevenLabs (LTX-2 video) | "Slow push-in over a dark navy surface: glowing cream and orange basketball statistics drift upward like particles, then snap into rounded pill-shaped rows of an empty quiz grid… No logos, no readable words, no people." | One 6 s clip (one take) | Illustrative only, labeled "AI-generated video" in both films; shows no real data. LTX-2 chosen over Seedance on cost (2,182 vs 6,497 credits) | ElevenLabs flow "GainBK sizzle reel voiceover" |
 | 12-09 | Edit prep | Claude | Results card, key-check card, title/end cards; documentary trim list; sizzle edit plan | 5 PNG cards, [final-cut-plan.md](final-cut-plan.md) | Results card uses only logged results; trust row says "Not measured" | project files `final-cut/` |
 | 12-10 | Sizzle assembly | Claude (ffmpeg) + ElevenLabs Scribe | Assemble the reel from the Looms, VO, fix line, AI video, cards and music; transcribe the VO for caption timing | 1:18 MP4 with burned-in captions, shot labels, ducked music and full credits | Scribe transcript used only for word timings; captions follow the approved script | [Loom: sizzle reel](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4) |
-| 12-09 | Captions | **[Clipchamp auto-captions, or the tool you use]** | Auto-captions for both films | Caption track | Jackson corrects player names by hand | **[export]** |
+| 12-10 | Captions | Loom auto-captions (documentary); ElevenLabs Scribe word timings (sizzle) | Captions for both films | Loom caption track; sizzle captions burned in from the approved script | Jackson checks player names in the documentary captions | [gainbk-sizzle-captions.srt](gainbk-sizzle-captions.srt) |
 | *(to add)* | Documentary (AI video) | *(tool)* | *(prompt)* | *(clip)* | *(what you kept or cut)* | *(file in capture index)* |
 | *(to add)* | Documentary (captions) | *(tool)* | Auto-captions | Caption track | *(names fixed by hand)* | *(.srt file)* |
 
@@ -236,7 +236,7 @@ Name files `YYYY-MM-DD_short-description.ext`; keep large video in shared storag
 | 12-09 | [Progress video 4 (Loom, 1:44)](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | Part 4: "version 3" (ChatGPT + Figma redesign): library with filters; 40 more quizzes didn't change much, so a new direction | Iteration | |
 | *(Jackson)* | *(tester recordings, `YYYY-MM-DD_tester-N.mp4`)* | | Test | |
 | 12-09 | Project files `final-cut/` (5 PNG cards); ElevenLabs flow (VO + AI video) | Edit assets for both films | Documentary | |
-| 12-09 | [Malone clip (Loom, 0:14)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) | Arcade: "malone" fills both Malones | Sizzle | ★ |
+| 12-09 | [Malone clip (Loom, 0:14)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) | v0.2-era quiz: "Malone" refused, then Moses and Karl Malone typed in full (the bug fans found) | Sizzle | ★ |
 | 12-09 | ["Morning" by Scandinavianz (Audio Library)](https://www.audiolibrary.com.co/scandinavianz/morning) | Music for both films; CC BY 3.0, credit line in part5-scripts.md | Documentary | |
 | *(Jackson)* | *(final exports of both films)* | | Documentary | |
 

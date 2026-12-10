@@ -1,8 +1,8 @@
 # GainBK sizzle reel: complete package
 
-**Finished reel (Dec 10): [Loom, 1:18](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4). File: project files `sizzle-reel/gainbk-sizzle-reel.mp4`.** Assembled with ffmpeg from the Looms, ElevenLabs VO + fix line + AI video, the cards and "Morning". Final timings differ slightly from the plan below (AI illustration card 0:37–0:39, Figma 0:39–0:41, AI video 0:41–0:44, credits 1:10–1:18). Everything below is kept so you can recut it in Clipchamp.
+**Finished reel (Dec 10): [Loom, 1:18](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4). File: project files `sizzle-reel/gainbk-sizzle-reel.mp4`.** Assembled with ffmpeg from the Looms, ElevenLabs VO + fix line + AI video, the cards and "Morning". Final timings differ slightly from the plan below (AI illustration card 0:37–0:39, Figma 0:39–0:41, AI video 0:41–0:44, credits 1:10–1:18). Everything below is kept so the reel can be recut.
 
-Everything for the 60–90 s sizzle reel in one place. Target length is about 1:16. Edit in Clipchamp at 1920×1080.
+Everything for the 60–90 s sizzle reel in one place. Target length is about 1:16. Assembled at 1920×1080.
 
 ## 1. Files
 
@@ -57,8 +57,7 @@ Optional: card-results.png (4 of 4 testers preferred Verified labels) can replac
 
 ## 5. Captions
 
-- Import gainbk-sizzle-captions.srt in Clipchamp (Captions → Upload), then nudge the cues if your VO gaps differ.
-- Or use Clipchamp auto-captions and fix by hand: GainBK, Claude Code, Malone, ChatGPT, Lovable, Sporcle.
+- Burned into the final reel from gainbk-sizzle-captions.srt, timed with ElevenLabs Scribe word timings.
 
 ## 6. Labels and credits (required by the brief)
 

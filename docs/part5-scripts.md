@@ -8,7 +8,7 @@ Speak in your own words; the lines are a guide. Everything below is real unless 
 - **AI image (made):** `web/courtside.webp`, made with OpenAI image generation during the ChatGPT redesign (prompt in the AI log).
 - **AI video ([to make]):** one 5–8 s generated shot, "stat numbers flowing into a quiz grid" (Runway, Veo, Sora or Kling). Log the tool and prompt.
 - **AI voice (made):** the sizzle-reel voiceover, ElevenLabs eleven_v4, voice "Jacob L." (below).
-- **AI editing ([to do]):** auto-captions in Loom, Clipchamp or CapCut, then fix player names by hand (Olajuwon, Jokić, Gilgeous-Alexander, Wembanyama).
+- **AI editing ([to do]):** Loom auto-captions on the documentary; the sizzle's captions are burned in, timed with ElevenLabs Scribe. Fix player names by hand (Olajuwon, Jokić, Gilgeous-Alexander, Wembanyama).
 
 **Version labels.** Put a small corner tag on every screen recording naming the version you're showing, e.g. "v0.2 · Dec 4" or "GainBK Daily · Dec 8". The brief wants viewers to tell what's real and when, and the tags do that. To film an old version, download it with `https://github.com/jmjessup21/GainBK/archive/<commit>.zip` (commits in [version-history.md](version-history.md)).
 
@@ -129,7 +129,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 ### Loom recording plan for the reel
 
-**What I couldn't automate:** this thread has no Loom connection that can record or edit videos (only a read-only one), so you'll record and edit yourself. Loom's editor can trim, stitch clips and make captions ([Loom help](https://support.atlassian.com/loom/docs/edit-your-loom-video/), [stitching](https://www.atlassian.com/blog/loom/video-stitching)). As far as I can tell from its docs, it can't lay a separate voiceover or music track under the picture. So do the final mix in **Clipchamp** (free on Windows 11) or CapCut.
+**What I couldn't automate:** this thread has no Loom connection that can record or edit videos (only a read-only one), so you'll record and edit yourself. Loom's editor can trim, stitch clips and make captions ([Loom help](https://support.atlassian.com/loom/docs/edit-your-loom-video/), [stitching](https://www.atlassian.com/blog/loom/video-stitching)). As far as I can tell from its docs, it can't lay a separate voiceover or music track under the picture. *(Update Dec 10: the final mix was done with ffmpeg and uploaded to Loom. See [edit-handoff/](edit-handoff/README.md).)*
 
 **Setup:** Loom desktop app → **Screen only** (camera off) → Full screen, 1080p. Mic off for the reel clips, since the ElevenLabs VO carries the sound. Browser zoom 125%, bookmarks bar hidden, notifications off. For L7, use Loom's phone app or your phone's screen recorder.
 
@@ -144,13 +144,13 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 | L6 | hardwood-history-weekly.lovable.app → Today → answer 1 question → Archive → Dec 8 story → Arcade |
 | L7 | Phone: home-screen icon → Daily → Light/Dark switch → Arcade round ending in the results popup |
 
-**Assemble:** in Loom, trim each clip and download the MP4s. In Clipchamp: drop the clips in table order → add the VO MP3 (with the fix line spliced in at 0:15) → music under it at about −18 dB, louder in the 0:07, 0:40 and 0:54 gaps → text overlays from the table → auto-captions, then fix names → export 1080p. Log Loom, ElevenLabs, the AI video tool and the caption tool in the AI log.
+**Assemble:** in Loom, trim each clip and download the MP4s. Then (done Dec 10 with ffmpeg): drop the clips in table order → add the VO MP3 (with the fix line spliced in at 0:15) → music under it at about −18 dB, louder in the 0:07, 0:40 and 0:54 gaps → text overlays from the table → auto-captions, then fix names → export 1080p. Log Loom, ElevenLabs, the AI video tool and the caption tool in the AI log.
 
 ---
 
 ## Revision memo (max 500 words)
 
-**Rough cut:** [documentary rough cut, Loom, 10:26, recorded Dec 9, 2026](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2). **Sizzle rough cut: [not yet made]**.
+**Rough cut:** [documentary rough cut, Loom, 10:26, recorded Dec 9, 2026](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2). **Sizzle rough cut: [Loom, 1:18, Dec 10](https://www.loom.com/share/9d299607705841dd8be4f29de9376be8)**.
 
 **Self-review (draft from rewatching the rough cut; edit into your own words):** The rough cut has the full arc: the stale Sporcle problem, the sketch and Claude's HTML mockup, version 1's failures (Isiah Thomas, LeBron without Philadelphia), version 2's hand-verified keys and fan-driven features, the ChatGPT + Figma redesign, and GainBK Daily built by prompting ChatGPT to prompt Lovable, then reflection and next steps. Rewatching showed it runs 10:26, over the 10-minute limit before credits. It never states the key-check result (16 of 100 answers wrong, all AI-drafted), the first fan test that drove version 2, or the results against my success criteria. No AI-generated image or video is shown or labeled yet. Two lines need correcting: LeBron is 41, not 43, and Westbrook's retirement needs a source or should be cut.
 
@@ -161,7 +161,7 @@ Download each take as MP3 (the ⋯ menu on each take in the flow) into `sizzle-r
 
 **Remaining evidence gaps:** no trust score vs Sporcle; second tester round not run; 40 library quizzes not hand-checked; daily facts checked through links only, with no written log; no real-phone test; NFL not built.
 
-**Edit handoff:** Clipchamp/CapCut project at **[link]**; documentary rough cut at [Loom](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2); progress videos linked in the journal's capture index; ElevenLabs flow "GainBK sizzle reel voiceover"; timeline screenshots and asset list in `docs/edit-handoff/`.
+**Edit handoff:** both films were made in Loom (no project file), so the handoff is [edit-handoff/](edit-handoff/README.md): documentary breakdown, sizzle shot list and CSV, timeline screenshots, asset list. Documentary rough cut at [Loom](https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2); progress videos linked in the journal's capture index; ElevenLabs flow "GainBK sizzle reel voiceover"; final sizzle at [Loom](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4).
 
 ---
 

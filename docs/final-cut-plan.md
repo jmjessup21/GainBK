@@ -5,12 +5,12 @@
 ## Your to-do list, in order
 
 1. ~~Final test~~ **Done:** all 4 testers (3 friends + me) preferred the Verified label and visible sources to Sporcle (qualitative).
-2. **Download assets (15 min):** the Loom MP4s (Download button on each Loom), plus from the ElevenLabs flow *"GainBK sizzle reel voiceover"* the VO take, the fix line and the AI video. Put them in one folder with the cards from `final-cut/` in the project files.
+2. ~~Download assets~~ **Done** (pulled from Loom and ElevenLabs for the sizzle assembly).
 3. ~~Malone clip~~ **Done** ([Loom](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142)).
-4. **Sizzle rough → final (45 min)** in Clipchamp, using the edit plan below.
-5. **Documentary final (1–2 h)** in Clipchamp: import the rough cut, apply the trim/insert list, add the cards.
-6. **Captions:** Clipchamp auto-captions on both films, then fix player names by hand. Log the tool in the AI log.
-7. **Music:** pick a track from Clipchamp's stock library or the YouTube Audio Library, and put its title and license in the credits.
+4. ~~Sizzle rough → final~~ **Done:** [rough cut](https://www.loom.com/share/9d299607705841dd8be4f29de9376be8) and [final](https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4) on Loom. Shot list in [edit-handoff/](edit-handoff/README.md).
+5. ~~Documentary final~~ **Recorded in Loom** ([9:22](https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935)). Breakdown in [edit-handoff/](edit-handoff/README.md).
+6. **Captions:** the sizzle has burned-in captions. For the documentary, check that Loom's automatic captions are on and that player names are right.
+7. ~~Music~~ **Done:** "Morning" by Scandinavianz (CC BY 3.0), credited in the sizzle.
 8. **Finish the docs:** revision memo in your words (part5-scripts.md), the Part 6 statement and results blanks, the reflection.
 9. **Export and submit:** both MP4s titled "GainBK · Ball Knowledge · documentary" and "· sizzle reel", plus the links.
 
@@ -62,7 +62,7 @@ VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.
 
 Every shot now has footage. Nothing else needs recording for the sizzle reel.
 
-## Clipchamp asset list
+## Asset list (full version in [edit-handoff/](edit-handoff/README.md))
 
 | Asset | Where it is |
 |---|---|

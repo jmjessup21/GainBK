@@ -1,0 +1,19 @@
+timeline_in,timeline_out,source,source_in,source_out,speed,label
+0:00.0,0:06.5,Outdated Sporcle (Loom 7af88039),0:00.0,0:06.5,1.0,"~8,000 plays · answers from 2009"
+0:06.5,0:10.0,card-title.png,still,,,
+0:10.0,0:15.0,Updated Player Teams (Loom 1d5a9b34),0:10.0,0:15.0,1.0,Current teams: LeBron's chips end in PHI
+0:15.0,0:23.0,Sketch and Mock Up (Loom 2a113a53),0:00.0,0:15.2,1.9,Dec 4 · hand sketch → Claude mockup
+0:23.0,0:27.0,card-keycheck.png,still,,,
+0:27.0,0:31.0,Progress video 3 (Loom 2a80cb01),0:03.0,0:07.0,1.0,Draft key had Westbrook 8th · fixed to 5th
+0:31.0,0:37.0,Malone clip (Loom 85b5a39b),0:05.0,0:14.0,1.5,"Fan test, v0.2: ""Malone"" rejected · fixed to count both"
+0:37.0,0:39.0,card-aiillus.png,still,,,AI-generated illustration (OpenAI image generation)
+0:39.0,0:41.0,ChatGPT/Figma UX/UI update (Loom 3c6384f5),0:01.5,0:03.5,1.0,Redesign: ChatGPT + Figma
+0:41.0,0:44.0,ElevenLabs LTX-2 AI video,0:00.0,0:03.0,1.0,AI-generated video (ElevenLabs · LTX-2)
+0:44.0,0:47.5,Final iteration walkthrough (Loom c5626987),0:02.0,0:05.5,1.0,GainBK Daily · built with Lovable
+0:47.5,0:51.0,Final iteration walkthrough (Loom c5626987),1:00.0,1:03.5,1.0,GainBK Daily · built with Lovable
+0:51.0,0:54.0,Final iteration walkthrough (Loom c5626987),3:00.0,3:03.0,1.0,GainBK Daily · built with Lovable
+0:54.0,0:58.0,Shot Lights Out! Progress Page (Loom c7ed2c06),0:09.0,0:13.0,1.0,10/10 · results + progress page
+0:58.0,1:02.5,Shot Lights Out! Progress Page (Loom c7ed2c06),0:17.5,0:22.0,1.0,10/10 · results + progress page
+1:02.5,1:05.9,Shot Lights Out! Progress Page (Loom c7ed2c06),0:26.5,0:29.9,1.0,10/10 · results + progress page
+1:05.9,1:09.9,card-endcard.png,still,,,
+1:09.9,1:17.9,card-credits-full.png,still,,,
