@@ -43,29 +43,30 @@ Net: about −2:10 cut, +1:40 added, so ≈ 9:55 at most. Trim the tightened row
 
 ## Sizzle rough cut: edit plan (76 s)
 
-VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.9. Mute all Loom audio. PV = progress video, RC = rough cut.
+VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.9. **Mute all Loom audio.** Clip times are inside each Loom; check cut points by eye. Most shots now come from your short silent sizzle clips (Dec 9–10).
 
-| Reel | VO | Picture (source, in → out) | Text on screen |
+| Reel | VO | Picture (Loom clip, in → out) | Text on screen |
 |---|---|---|---|
-| 0:00–0:07 | "This quiz has almost eight thousand plays… from 2009." | RC 0:44–1:02 (2009 Sporcle quiz) | "7,939 plays" · "Answers from 2009" |
+| 0:00–0:07 | "This quiz has almost eight thousand plays… from 2009." | [Outdated Sporcle](https://www.loom.com/share/7af880392d724687ac4f43f53a5167c6) (0:10), all of it, slow zoom on the date | "7,939 plays" · "Answers from 2009" |
 | 0:07–0:10 | music hit | `card-title.png` | |
-| 0:10–0:15 | "So I built GainBK. An NBA quiz that knows what year it is." | PV3 2:58–3:07 (LeBron now shows Philly) | "v0.4 · Dec 5" |
-| 0:15–0:23 | Fix line: "December fourth: a hand-drawn sketch and a concept brief…" | Sketch PNG 3 s → RC 2:54–3:05 (Claude's HTML mockup) | "Built with Claude Code" |
-| 0:23–0:31 | "Then I checked the AI's answer keys by hand… caught and fixed." | `card-keycheck.png` 4 s → PV3 3:07–3:19 (Westbrook 8th → 5th) | |
-| 0:31–0:37 | "Fans played it… both Malones count." | [Malone clip (Loom)](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142), trim to 6 s | "Built from fan feedback" |
-| 0:37–0:40 | "ChatGPT redesigned the look." | PV4 0:00–0:27 (old blocks → library with filters), sped up | "ChatGPT + Figma" |
-| 0:40–0:44 | music | AI video | **"AI-generated video"** |
-| 0:44–0:54 | "Lovable turned it into GainBK Daily… built right in." | RC 6:49–7:20 (daily story, clip, 4/4 quiz) | "GainBK Daily · built with Lovable" |
-| 0:54–1:00 | music | PV3 1:55–2:30 ("Shot lights out!" popup) → RC 7:20–7:29 (archive) | |
-| 1:00–1:06 | "Ten verified quizzes. Twenty-four daily challenges…" | RC 7:42–7:50 (progress page) | "10 verified quizzes · 24 daily challenges" |
+| 0:10–0:15 | "So I built GainBK. An NBA quiz that knows what year it is." | [Updated Player Teams](https://www.loom.com/share/1d5a9b34b1344eb7ae2ca80d72d6ec71) (0:19): pick the 5 s where LeBron's PHI appears | "Current teams, from NBA.com" |
+| 0:15–0:23 | Fix line: "December fourth: a hand-drawn sketch and a concept brief…" | [Sketch and Mock Up](https://www.loom.com/share/2a113a534ffb4f8d9d98c948cf76cd19) (0:15), trim to 8 s | "Dec 4 · built with Claude Code" |
+| 0:23–0:31 | "Then I checked the AI's answer keys by hand… caught and fixed." | `card-keycheck.png` 4 s → [original Part 3 video](https://www.loom.com/share/2a80cb016da3401990268624b1845224) 3:07–3:11 (Westbrook moves 8th → 5th) | |
+| 0:31–0:37 | "Fans played it… both Malones count." | [Malone clip](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) (0:14), trim to 6 s | "Built from fan feedback" |
+| 0:37–0:40 | "ChatGPT redesigned the look." | [ChatGPT/Figma UX/UI update](https://www.loom.com/share/3c6384f5d8f4427f9431f0e676c4abad) (0:07), first 3 s or sped up | "ChatGPT + Figma" |
+| 0:40–0:44 | music | AI video (ElevenLabs flow) | **"AI-generated video"** |
+| 0:44–0:54 | "Lovable turned it into GainBK Daily… built right in." | [Final iteration walkthrough](https://www.loom.com/share/c5626987b9a64e07961fde89f86bb213) 1:11–1:48 (story → quiz → 4/4), sped up to 10 s | "GainBK Daily · built with Lovable" |
+| 0:54–1:06 | music, then "Ten verified quizzes. Twenty-four daily challenges…" | [Shot Lights Out! Progress Page](https://www.loom.com/share/c7ed2c06beb542c2942e6ee4cf15b634) (0:30): popup for 0:54–1:00, progress page for 1:00–1:06 | "10 verified quizzes · 24 daily challenges" |
 | 1:06–1:10 | "GainBK. Ball knowledge… kept current." | `card-endcard.png` (logo half) | |
-| 1:10–1:16 | music out | `card-endcard.png` | credits line on card |
+| 1:10–1:16 | music out | `card-endcard.png` | credits line on card (includes the music credit) |
+
+Every shot now has footage. Nothing else needs recording for the sizzle reel.
 
 ## Clipchamp asset list
 
 | Asset | Where it is |
 |---|---|
-| Rough cut, PV1–PV4 MP4s | Loom → Download on each link in the journal capture index |
+| Sizzle clips and the walkthrough | Loom → Download on each link in the edit plan above |
 | Sizzle VO (main take + fix line) | ElevenLabs flow "GainBK sizzle reel voiceover" → ⋯ → Download |
 | AI video (6 s) | Same ElevenLabs flow, LTX-2 node → Download |
 | Title, key-check, results, AI-illustration, end cards (1920×1080 PNG) | Project files `final-cut/` |
