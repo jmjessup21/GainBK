@@ -26,7 +26,7 @@
 | 2:19–3:15 | Sketch, Claude's HTML mockup | Keep. Tag: "Dec 4" |
 | 3:15–4:17 | Version 1 failures | Keep. Tag: "v0.1 · Dec 4". At 4:04 **cut "who just retired"** unless you have a source |
 | after 4:17 | — | **Insert** `card-keycheck.png`, 12 s. Say: "I hand-checked every key. Sixteen of a hundred were wrong, all in lists the AI drafted from memory." |
-| after 4:17 | — | **Insert** 10 s: "Two fans tested it. They couldn't get credit for 'Malone', it looked like Sporcle, and they missed that the quiz ended. Version 2 fixed all three." |
+| after 4:17 | — | **Insert** 10 s: "Four friends and I tested it. They couldn't get credit for 'Malone', it looked like Sporcle, and they missed that the quiz ended. Version 2 fixed all three." |
 | 4:17–5:21 | Version 2: verified keys, popup, modes | Keep. Tag: "v0.3–v0.4 · Dec 5" |
 | 5:21–5:55 | Team colors, UTH/UTA | **Cut to ~5 s** (−29 s) |
 | 5:55–6:05 | LeBron PHI, Westbrook SAC | Keep |
@@ -71,7 +71,7 @@ VO times are from the main ElevenLabs take; the fix line replaces 0:10.7–0:16.
 | Title, key-check, results, AI-illustration, end cards (1920×1080 PNG) | Project files `final-cut/` |
 | Sketch | Project files `Initial Draft - GainBK Quiz look.png` |
 | Malone clip | [Loom, 0:14](https://www.loom.com/share/85b5a39b4da84f01b54b63c7bb61f142) |
-| Music | "Morning" by Scandinavianz, [Audio Library](https://www.audiolibrary.com.co/scandinavianz/morning); credit required |
+| Music | "Morning" by Scandinavianz, CC BY 3.0. Put this in both films' credits: *Music: Morning by Scandinavianz https://soundcloud.com/scandinavianz · License: Creative Commons — Attribution 3.0 Unported — CC BY 3.0 · Free Download / Stream: https://links.al/21R · Music promoted by Audio Library: https://links.al/youtube* |
 
 ## Final test
 
