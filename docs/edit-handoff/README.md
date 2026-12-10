@@ -1,18 +1,32 @@
 # Edit handoff: documentary and sizzle reel
 
-Both films were made in **Loom**, with no separate editing project. The sizzle reel was assembled from Loom clips with ffmpeg and uploaded back to Loom. Loom has no exportable project file, so this folder follows the brief's fallback: a timeline you can export (the tables and the CSV), timeline screenshots, and an asset list complete enough to understand how both films were edited.
+Both films were recorded in **Loom**, with no separate editing project. The sizzle reel, the final documentary cards/captions and the progress-video fixes were done with ffmpeg on Dec 10 and uploaded back to Loom. Loom has no exportable project file, so this folder follows the brief's fallback: a timeline you can export (the tables and the CSV), timeline screenshots, and an asset list complete enough to understand how both films were edited.
 
 | File | What it is |
 |---|---|
 | [documentary-timeline.jpg](documentary-timeline.jpg) | Final documentary, one frame every 10 s, each stamped with its time |
+| [../gainbk-documentary-captions.srt](../gainbk-documentary-captions.srt) | Documentary captions (burned into the final video) |
 | [sizzle-timeline.jpg](sizzle-timeline.jpg) | Final sizzle reel, one frame per shot, each stamped with its start time |
 | [sizzle-edl.csv](sizzle-edl.csv) | Sizzle shot list as a CSV: timeline in/out, source, source in/out, speed, label |
 | [../gainbk-sizzle-captions.srt](../gainbk-sizzle-captions.srt) | Sizzle captions (also burned into the video) |
 | [../sizzle-reel-package.md](../sizzle-reel-package.md) | VO script, music levels, labels and credits text |
 
-## 1. Final documentary: [Loom, 9:22](https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935)
+## 1. Final documentary: [Loom, 9:30](https://www.loom.com/share/3bd22d9b03bb4047a3c0a13982123c72)
 
-The documentary is one continuous screen recording with live narration, made in Loom. Each section below is a stretch of that recording, not a separate clip. Times come from Loom's transcript and the frames in `documentary-timeline.jpg`.
+The documentary is one continuous screen recording with live narration, recorded in Loom ([source recording, 9:22](https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935)). The final adds cards laid over the picture while Jackson's narration keeps playing, burned-in captions, and an 8 s credits card at the end. Times come from Loom's transcript and the frames in `documentary-timeline.jpg`.
+
+**Cards added over the picture (Dec 10, ffmpeg):**
+
+| Time | Card | Covers |
+|---|---|---|
+| 3:01–3:11 | `card-keycheck.png` + red label "Rejected AI output: answer keys drafted from AI memory" | The 16/100 key check and the rejected AI output |
+| 3:43–3:54 | Fan-test card (round 1 Dec 5, v0.2: Malone, Thomas, Give up; round 2 Dec 9: all 4 preferred Verified labels) | Who tested it and what they found |
+| 4:48–4:54 | `card-aiillus.png` (labeled "AI-generated illustration") | AI image |
+| 5:00–5:05 | ElevenLabs LTX-2 clip, labeled "AI-generated video (ElevenLabs · LTX-2)" | AI video |
+| 8:50–9:02 | `card-results.png` | Results vs success criteria |
+| 9:22–9:30 | Credits card (tools, AI labels, testers, sources) | Credits |
+
+**Captions:** burned in, built from Loom's transcript with names corrected by hand (Sporcle, GainBK, Kenny Beecham, Nick Knows Ball, Claude, ChatGPT, Lovable, Career Rebounds, Wembanyama).
 
 | Time | Section | What is on screen (source) |
 |---|---|---|
@@ -32,7 +46,6 @@ The documentary is one continuous screen recording with live narration, made in 
 | 8:20–8:50 | Progress tab | "A record, not a race": dates played, first-try answers, memory stats |
 | 8:50–9:22 | Reflection | Daily home; what he'd do differently (connect Lovable earlier, build an always-updating NBA.com API) |
 
-**Cards and AI shots in the documentary:** none are cut in. The documentary is only the screen recording and Jackson's voice. **Captions:** Loom's automatic captions, which viewers turn on with CC. Check that they're on and that player names are right.
 
 ## 2. Sizzle reel
 
@@ -58,13 +71,25 @@ The documentary is one continuous screen recording with live narration, made in 
 
 **Audio:** the ElevenLabs VO main take, with the 0:10.6–0:17.0 "whiteboard / same night" line replaced by the fix line, placed shot by shot. "Morning" runs under the whole reel, ducked under the voice with a sidechain compressor and faded out over the last 3 s. Loudness is about −15 LUFS. **Captions:** burned in from the approved script, timed to the VO with ElevenLabs Scribe word timings. **Crops:** each app clip is cropped and scaled up to 1080p so the app fills the frame.
 
-## 3. Asset list
+## 3. Progress videos (fixed Dec 10)
+
+| Part | Final | Change | Source |
+|---|---|---|---|
+| 1 · Concept (1:45) | [Loom](https://www.loom.com/share/e38c20411c444677966f5a33656a87cb) | Added a 7 s closing card: "What I'll test next" | [revised take, 1:38](https://www.loom.com/share/4b25b7820f7c463cb7c4aee03464700b) |
+| 2 · Early prototype (1:17) | [Loom](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) | Title fixed only | same |
+| 3 · Version 2 (1:53) | [Loom](https://www.loom.com/share/e7dbbd6d13074da19c64fd6b766e81f7) | Cut 24 s by shortening every pause longer than 1.2 s to 0.4 s and trimming 2.5 s of dead air at the end | [revised take, 2:17](https://www.loom.com/share/761bfd2165764db48dab689c6a45697a) |
+| 4 · Version 3 (1:48) | [Loom](https://www.loom.com/share/f2f418720e714d368b1e6af3478bdf31) | Added a 7 s closing card: "Still unresolved" | [revised take, 1:41](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68) |
+
+Loom titles that said "GameBK" were renamed to GainBK.
+
+## 4. Asset list
 
 **Loom recordings (all Jackson's)**
 
 | Asset | Link | Used in |
 |---|---|---|
-| Final documentary (9:22) | https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935 | Documentary |
+| Final documentary (9:30) | https://www.loom.com/share/3bd22d9b03bb4047a3c0a13982123c72 | Documentary |
+| Documentary source recording (9:22) | https://www.loom.com/share/983f04cc4c8b4c6fa565f662a0beb935 | Documentary (base) |
 | Documentary rough cut (10:26) | https://www.loom.com/share/e28b8fd7efdf46ce8ef5826da9d02fb2 | Rough cut |
 | Sizzle reel, final (1:18) | https://www.loom.com/share/4602c6be79bd4b6b9d1c77bc388248b4 | Sizzle |
 | Sizzle reel, rough cut (1:18) | https://www.loom.com/share/9d299607705841dd8be4f29de9376be8 | Sizzle rough cut |
@@ -76,10 +101,11 @@ The documentary is one continuous screen recording with live narration, made in 
 | ChatGPT/Figma UX/UI update | https://www.loom.com/share/3c6384f5d8f4427f9431f0e676c4abad | Sizzle 0:39 |
 | Final iteration walkthrough (3:28) | https://www.loom.com/share/c5626987b9a64e07961fde89f86bb213 | Sizzle 0:44 |
 | Shot Lights Out! Progress Page | https://www.loom.com/share/c7ed2c06beb542c2942e6ee4cf15b634 | Sizzle 0:54 |
-| Progress videos 1–4, revised (playlist) | https://www.loom.com/playlists/b5b31e8e-44b0-4c93-ba95-c4363be0b9f9/view ([1](https://www.loom.com/share/4b25b7820f7c463cb7c4aee03464700b) · [2](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) · [3](https://www.loom.com/share/761bfd2165764db48dab689c6a45697a) · [4](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68)) | Progress videos |
+| Progress videos, final | [1](https://www.loom.com/share/e38c20411c444677966f5a33656a87cb) · [2](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) · [3](https://www.loom.com/share/e7dbbd6d13074da19c64fd6b766e81f7) · [4](https://www.loom.com/share/f2f418720e714d368b1e6af3478bdf31) | Progress videos |
+| Progress videos 1–4, revised takes (playlist) | https://www.loom.com/playlists/b5b31e8e-44b0-4c93-ba95-c4363be0b9f9/view ([1](https://www.loom.com/share/4b25b7820f7c463cb7c4aee03464700b) · [2](https://www.loom.com/share/9f698e7c6e654395a163f278585db5fa) · [3](https://www.loom.com/share/761bfd2165764db48dab689c6a45697a) · [4](https://www.loom.com/share/9a0f60af547a4b00845ae281f0056d68)) | Progress videos |
 | Progress videos 1, 2, 4 (first takes) | [1](https://www.loom.com/share/bf5a6609f4954dbe9ddf88cc3ba68211) · [2](https://www.loom.com/share/3bbc63e0921e4f1d9d21ec80215c2f1c) · [4](https://www.loom.com/share/18acdbb31500420c8bf6573f4e1ceb90) | Progress videos |
 
-**Cards (1920×1080 PNG, project files `sizzle-reel/`):** `card-title.png`, `card-keycheck.png`, `card-results.png` (not used in the final reel), `card-aiillus.png`, `card-endcard.png`, `card-credits-full.png`.
+**Cards (1920×1080 PNG, project files `sizzle-reel/`):** `card-title.png`, `card-keycheck.png`, `card-results.png` (not used in the final reel), `card-aiillus.png`, `card-endcard.png`, `card-credits-full.png`; documentary-only cards (fan tests, credits) in project files `final-videos/`.
 
 **AI-generated media (labeled on screen)**
 
