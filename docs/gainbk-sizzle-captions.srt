@@ -1,0 +1,79 @@
+1
+00:00:00,400 --> 00:00:03,600
+This quiz has almost eight thousand plays…
+
+2
+00:00:03,800 --> 00:00:06,400
+Its answers are from 2009.
+
+3
+00:00:10,030 --> 00:00:11,980
+So I built GainBK.
+
+4
+00:00:11,980 --> 00:00:14,600
+An NBA quiz that knows what year it is.
+
+5
+00:00:15,030 --> 00:00:18,430
+December fourth: a hand-drawn sketch and a concept brief.
+
+6
+00:00:18,630 --> 00:00:22,580
+That same day, Claude Code turned them into ten playable quizzes.
+
+7
+00:00:23,030 --> 00:00:25,780
+Then I checked the AI's answer keys by hand.
+
+8
+00:00:25,780 --> 00:00:28,380
+Sixteen out of a hundred were wrong.
+
+9
+00:00:28,380 --> 00:00:30,480
+Every one, caught and fixed.
+
+10
+00:00:31,030 --> 00:00:33,180
+Fans played it, and told me what broke.
+
+11
+00:00:33,180 --> 00:00:35,680
+Type "Malone"… and both Malones count.
+
+12
+00:00:37,030 --> 00:00:39,230
+ChatGPT redesigned the look.
+
+13
+00:00:44,030 --> 00:00:46,630
+Lovable turned it into GainBK Daily:
+
+14
+00:00:46,630 --> 00:00:49,130
+a new piece of NBA history every day,
+
+15
+00:00:49,130 --> 00:00:50,930
+the story behind every answer,
+
+16
+00:00:50,930 --> 00:00:53,630
+and the original arcade, built right in.
+
+17
+00:00:58,530 --> 00:01:00,230
+Ten verified quizzes.
+
+18
+00:01:00,230 --> 00:01:02,180
+Twenty-four daily challenges.
+
+19
+00:01:02,180 --> 00:01:04,330
+One app, on the web or your phone.
+
+20
+00:01:06,230 --> 00:01:09,380
+GainBK. Ball knowledge… kept current.
